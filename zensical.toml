@@ -18,17 +18,33 @@ extra_javascript = [
 # can be defined using TOML syntax.
 #
 # Read more: https://zensical.org/docs/setup/navigation/
-# nav = [
-#   { "Accueil" = "index.md" },
-#   { "Fiches" = ["fiches/index.md", "fiches/coeur.md", "fiches/recursivite.md"] },
-#   { "Projets" = ["projets/reines.md"] },
-#   { "Ressources" = [
-#     "ressources/index.md",
-#     "ressources/snt.md",
-#     "ressources/premiere.md",
-#     "ressources/terminale.md",
-#   ] },
-# ]
+
+nav = [
+  { "Accueil" = "index.md" },
+  { "Mémo" = "memo.md" },
+  { "Annales" = [
+    "annales/index.md",
+    "annales/exercices/26-NSIJ1AN1.md",
+    "annales/exercices/26-NSIJ2AN1.md",
+  ] },
+  { "Fiches" = [
+    "fiches/index.md",
+    "fiches/coeur.md",
+    "fiches/dac.md",
+    "fiches/lineaire.md",
+    "fiches/poo.md",
+    "fiches/recursivite.md",
+    "fiches/sql.md",
+  ] },
+  { "Projets" = [
+    "projets/index.md",
+    "projets/agario.md",
+    "projets/reines.md",
+  ] },
+  { "SNT" = "ressources/snt.md" },
+  { "1ère NSI" = "ressources/premiere.md" },
+  { "Tle NSI" = "ressources/terminale.md" },
+]
 
 
 # ----------------------------------------------------------------------------

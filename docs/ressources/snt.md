@@ -1,5 +1,6 @@
 ---
 title: Seconde SNT
+icon: lucide/sprout
 ---
 
 # Seconde SNT

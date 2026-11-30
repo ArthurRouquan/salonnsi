@@ -1,5 +1,6 @@
 ---
 title: Terminale NSI
+icon: lucide/tree-pine
 ---
 
 # Terminale NSI
