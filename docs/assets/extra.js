@@ -309,3 +309,70 @@ document$.subscribe(function () {
         creerSchemaVecteur(conteneur);
     });
 });
+
+/* Réponse floutée : bloc `/// html | div.reponse`.
+   Le contenu est flouté ; un clic le dévoile, un nouveau clic l'enroule. */
+(function () {
+    var SVG = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">';
+    var OEIL = SVG + '<path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0"/><circle cx="12" cy="12" r="3"/></svg>';
+
+    function initialiser(bloc) {
+        var contenu = document.createElement('div');
+        contenu.className = 'reponse-contenu';
+        while (bloc.firstChild) contenu.appendChild(bloc.firstChild);
+        var bouton = document.createElement('button');
+        bouton.type = 'button';
+        bouton.className = 'reponse-bouton';
+        bloc.appendChild(bouton);
+        bloc.appendChild(contenu);
+
+        // Déroule / enroule le bloc en animant sa hauteur (de px à px)
+        var fin = null;
+        function animer(visible) {
+            if (fin) bloc.removeEventListener('transitionend', fin);
+            var depart = bloc.getBoundingClientRect().height;
+            bloc.classList.toggle('visible', visible);
+            bloc.style.height = 'auto';
+            var arrivee = visible ? bloc.getBoundingClientRect().height : null;
+            bloc.style.height = depart + 'px';
+            bloc.offsetHeight;  // fige la hauteur de départ avant la transition
+            bloc.style.height = visible ? arrivee + 'px' : '';
+            fin = function (e) {
+                if (e.target !== bloc || e.propertyName !== 'height') return;
+                bloc.removeEventListener('transitionend', fin);
+                fin = null;
+                if (visible) bloc.style.height = '';  // redevient auto
+            };
+            bloc.addEventListener('transitionend', fin);
+        }
+
+        function afficher(visible, anime) {
+            if (anime) animer(visible); else bloc.classList.toggle('visible', visible);
+            contenu.inert = !visible;
+            bouton.setAttribute('aria-expanded', visible);
+            bouton.hidden = visible;
+        }
+        bouton.title = 'Voir la réponse';
+        bouton.setAttribute('aria-label', bouton.title);
+        bouton.innerHTML = OEIL;
+        afficher(false);
+        bouton.addEventListener('click', function (e) {
+            e.stopPropagation();
+            afficher(!bloc.classList.contains('visible'), true);
+        });
+        // Un clic sur le bloc le déroule ou l'enroule, sauf sur un lien, un bouton
+        // (copie du code…) ou pendant une sélection de texte
+        bloc.addEventListener('click', function (e) {
+            if (e.target.closest('a, button, input, label, .md-clipboard')) return;
+            if (String(window.getSelection())) return;
+            afficher(!bloc.classList.contains('visible'), true);
+        });
+    }
+
+    document$.subscribe(function () {
+        document.querySelectorAll('.reponse:not([data-reponse])').forEach(function (bloc) {
+            bloc.setAttribute('data-reponse', '');
+            initialiser(bloc);
+        });
+    });
+})();

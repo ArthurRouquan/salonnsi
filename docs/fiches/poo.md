@@ -1,6 +1,6 @@
 ---
 title: POO
-icon: lucide/boxes
+icon: lucide/box
 ---
 
 ## Vocabulaire

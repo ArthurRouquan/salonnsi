@@ -194,7 +194,7 @@
 
 .md-typeset table:not([class]) th,
 .md-typeset table:not([class]) td {
-    padding: .15rem .6rem;
+    padding: .15rem .4rem;
     vertical-align: middle;
 }
 
@@ -566,6 +566,39 @@ mark {
     padding: calc(.8203125em - var(--code-border-width)) calc(1.25em - var(--code-border-width));
 }
 
+/* Bloc avec numéros de ligne (tableau : colonne des numéros + colonne du
+   code) : la bordure entoure l'ensemble, pas chaque colonne. Les numéros ont
+   la bordure à gauche, le code à droite ; le trait entre les deux (celui du
+   thème) prend la couleur de la bordure. */
+.md-typeset .highlighttable .linenos {
+    border: var(--code-border-width) solid var(--code-border-color);
+    border-right: 0;
+    padding: calc(.8203125em - var(--code-border-width)) 0 calc(.8203125em - var(--code-border-width)) calc(1.25em - var(--code-border-width));
+}
+
+.md-typeset .highlighttable .linenodiv {
+    box-shadow: calc(-1 * var(--code-border-width)) 0 var(--code-border-color) inset;
+}
+
+.md-typeset .highlighttable .code > div > pre > code {
+    border-left: 0;
+    padding-left: 1.25em;
+}
+
+/* avec un titre au-dessus (ligne d'en-tête du tableau) : pas de double trait */
+.md-typeset .highlighttable:has(th.filename) .linenos,
+.md-typeset .highlighttable:has(th.filename) .code > div > pre > code {
+    border-top: 0;
+}
+
+.md-typeset .highlighttable:has(th.filename) .linenos {
+    padding-top: .8203125em;
+}
+
+.md-typeset .highlighttable:has(th.filename) .code > div > pre > code {
+    padding-top: .8203125em;
+}
+
 /* Code inline : même bordure. Ombre intérieure (une seule, sur les 4 côtés) :
    la taille ne change pas, donc pas de décalage dans le texte. */
 .md-typeset :not(pre) > code {
@@ -688,13 +721,24 @@ mark {
     margin-left: 0;
 }
 
+/* L'icône est sortie du flux (position absolue, dans la marge gauche) : sinon
+   l'espace qui la suit dans le texte s'étire avec text-align: justify quand
+   l'élément tient sur plusieurs lignes. Hors flux, cet espace se retrouve en
+   début de ligne et disparaît ; le texte qui passe à la ligne s'aligne aussi
+   sous le premier mot. */
 .md-typeset .check-list li {
+    position: relative;
     margin-left: 0;
+    padding-left: calc(1.125em + .4em);
     color: var(--md-default-fg-color);
 }
 
-.md-typeset .check-list li .twemoji {
-    margin-right: .4em;
+/* Hors flux, vertical-align ne s'applique plus : on centre l'icône sur la
+   hauteur de la première ligne (1lh = hauteur de ligne du li). */
+.md-typeset .check-list li > .twemoji:first-child {
+    position: absolute;
+    left: -.3em;
+    top: calc((1lh - 1.125em) / 2);
 }
 
 .md-typeset .check-list li a {
@@ -711,10 +755,12 @@ mark {
 }
 
 /* ---------- Code dans les callouts : couleurs du callout ----------
-   --admo-color : couleur de l'icône du callout. Son fond (--admo-bg) est cette
-   couleur à 10 % sur le fond de la page. Le code part de ce fond, assombri
-   (clair) ou éclairci (sombre) comme le code l'est par rapport à la page :
-   +4 % pour le fond, +12 % pour la bordure. */
+   --admo-color : couleur du callout (celle de son icône). Le fond du callout
+   en contient 10 % sur le fond de la page. Le code en contient moins (2 %) :
+   il paraît presque blanc, comme une carte posée sur le callout, avec un
+   reflet de sa teinte. La bordure (14 %), juste un peu plus soutenue que le
+   fond du callout, garde le lien avec lui sans être vive.
+   On ne mélange pas avec du noir, qui ternirait la couleur. */
 .md-typeset :is(.admonition, details)            { --admo-color: #448aff; }
 .md-typeset :is(.admonition, details).abstract   { --admo-color: #00b0ff; }
 .md-typeset :is(.admonition, details).info       { --admo-color: #00b8d4; }
@@ -729,12 +775,260 @@ mark {
 .md-typeset :is(.admonition, details).quote      { --admo-color: #9e9e9e; }
 
 .md-typeset :is(.admonition, details) {
-    --admo-shade: black;
-    --admo-bg: color-mix(in srgb, var(--admo-color) 10%, var(--md-default-bg-color));
-    --md-code-bg-color: color-mix(in srgb, var(--admo-bg), var(--admo-shade) 4%);
-    --code-border-color: color-mix(in srgb, var(--admo-bg), var(--admo-shade) 12%);
+    --md-code-bg-color: color-mix(in srgb, var(--admo-color) 2%, var(--md-default-bg-color));
+    --code-border-color: color-mix(in srgb, var(--admo-color) 14%, var(--md-default-bg-color));
 }
 
-[data-md-color-scheme="slate"] .md-typeset :is(.admonition, details) {
-    --admo-shade: white;
+/* ---------- Liens de téléchargement PDF (pages de sujets) ----------
+   Usage :
+   /// html | div.pdf-links
+   [:lucide-file-down: Sujet complet](../pdfs/XX.pdf){ download }
+   ///
+   Petits boutons dans le style du code inline : fond et bordure du code. */
+.md-typeset .pdf-links p {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem;
 }
+
+.md-typeset .pdf-links a {
+    display: inline-flex;
+    align-items: center;
+    gap: .35em;
+    padding: .25em .7em;
+    font-size: .85em;
+    color: var(--md-default-fg-color--light);
+    text-decoration: none;
+    background-color: var(--md-code-bg-color);
+    border-radius: .4rem;
+    box-shadow: inset 0 0 0 var(--code-border-width) var(--code-border-color);
+    transition: color 125ms, box-shadow 125ms;
+}
+
+.md-typeset .pdf-links a:is(:hover, :focus-visible) {
+    color: var(--md-accent-fg-color);
+    box-shadow: inset 0 0 0 var(--code-border-width) var(--md-accent-fg-color);
+}
+
+.md-typeset .pdf-links a .twemoji {
+    height: 1.1em;
+}
+
+.md-typeset .pdf-links a .twemoji svg {
+    width: 1.1em;
+    height: 1.1em;
+}
+
+/* ---------- Table des annales : <table class="annales"> ---------- */
+.md-typeset table.annales {
+    display: table;
+    width: 100%;
+    margin: 1em 0;
+    font-size: .7rem;
+    line-height: 1.35;
+    border-collapse: separate;
+    border-spacing: 0;
+    border: .05rem solid var(--code-border-color);
+    border-radius: .5rem;
+    overflow: hidden;
+}
+.md-typeset table.annales th {
+    padding: .4rem .6rem;
+    font-size: .6rem;
+    font-weight: 600;
+    letter-spacing: .05em;
+    text-transform: uppercase;
+    text-align: left;
+    color: var(--md-default-fg-color--light);
+    background: var(--md-code-bg-color);
+    border-bottom: .05rem solid var(--code-border-color);
+}
+.md-typeset table.annales td {
+    padding: .12rem .6rem;
+    vertical-align: middle;
+    border: 0;
+}
+/* séparateurs : trait entre centres, pointillé entre J1 et J2 */
+.md-typeset table.annales tr.c td { border-top: .05rem solid var(--code-border-color); }
+.md-typeset table.annales tr.j td { border-top: .05rem dashed var(--code-border-color); }
+.md-typeset table.annales tbody tr:first-child td { border-top: 0; }
+/* survol de la ligne (hors cellules fusionnées) */
+.md-typeset table.annales tbody tr:hover td:not(.centre, .jour) {
+    background: var(--md-typeset-table-color--light);
+}
+
+/* centre : texte vertical, de bas en haut, sur une bande teintée */
+.md-typeset table.annales td.centre {
+    width: 1.5rem;
+    padding: .5rem 0;
+    text-align: center;
+    background: var(--md-code-bg-color);
+    border-right: .05rem solid var(--code-border-color);
+}
+.md-typeset table.annales td.centre > span {
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+    font-size: .58rem;
+    font-weight: 700;
+    letter-spacing: .06em;
+    text-transform: uppercase;
+    white-space: nowrap;
+    color: var(--md-default-fg-color--light);
+}
+/* jour : J1 / J2 en haut de la case, icône du sujet centrée */
+.md-typeset table.annales td.jour {
+    position: relative;
+    width: 2rem;
+    padding: .3rem 0 0;
+    text-align: center;
+    vertical-align: top;
+    border-right: .05rem dashed var(--code-border-color);
+}
+.md-typeset table.annales td.jour > .v {
+    display: block;
+    font-weight: 700;
+    color: var(--md-default-fg-color--light);
+}
+.md-typeset table.annales td.jour > a.dl {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+.md-typeset table.annales td.jour a:not(.dl) { color: var(--md-typeset-a-color); }
+/* icônes de téléchargement */
+.md-typeset table.annales a.dl {
+    color: var(--md-default-fg-color--lighter);
+    text-decoration: none;
+}
+.md-typeset table.annales a.dl:hover { color: var(--md-accent-fg-color); }
+.md-typeset table.annales a.dl .twemoji { vertical-align: -.15em; }
+.md-typeset table.annales td:not(.jour) a.dl { margin-right: .3em; }
+.md-typeset table.annales .num {
+    display: inline-block;
+    width: 1.1em;
+    color: var(--md-default-fg-color--lighter);
+    font-variant-numeric: tabular-nums;
+}
+.md-typeset table.annales tbody tr:first-child td,
+.md-typeset table.annales tr.c td,
+.md-typeset table.annales tr.j td { padding-top: .3rem; }
+.md-typeset table.annales tbody tr:has(+ tr.c) td,
+.md-typeset table.annales tbody tr:has(+ tr.j) td,
+.md-typeset table.annales tbody tr:last-child td { padding-bottom: .3rem; }
+.md-typeset table.annales code.tag { line-height: 1.45; }
+.md-typeset table.annales a { text-decoration: none; }
+.md-typeset table.annales a:hover { text-decoration: underline; }
+
+/* étiquettes de thèmes, colorées par domaine du programme */
+.md-typeset code.tag {
+    --tag: #448aff;
+    display: inline-block;
+    margin: 0 .1em 0 0;
+    padding: 0 .5em;
+    line-height: 1.6;
+    vertical-align: middle;
+    border-radius: 1em;
+    font-family: var(--md-text-font-family);
+    font-size: .8em;
+    font-weight: 500;
+    white-space: nowrap;
+    color: color-mix(in srgb, var(--tag) 70%, var(--md-default-fg-color));
+    background: color-mix(in srgb, var(--tag) 9%, var(--md-default-bg-color));
+    box-shadow: inset 0 0 0 .05rem color-mix(in srgb, var(--tag) 22%, var(--md-default-bg-color));
+}
+.md-typeset code.tag.sd   { --tag: #448aff; }
+.md-typeset code.tag.bdd  { --tag: #ff9100; }
+.md-typeset code.tag.arch { --tag: #00a88f; }
+.md-typeset code.tag.prog { --tag: #7c4dff; }
+.md-typeset code.tag.algo { --tag: #e91e63; }
+/* complexités dans les tableaux : même boîte que le code inline du thème
+   modern (taille, padding, arrondi), teintée, avec le rendu LaTeX conservé.
+   <span class="cx ok">$O(1)$</span> en vert, <span class="cx ko">$O(n)$</span> en rouge */
+.md-typeset .cx    { --cx: var(--clr-grey); }
+.md-typeset .cx.ok { --cx: var(--clr-green-a700); }
+.md-typeset .cx.ko { --cx: var(--clr-red-a400); }
+.md-typeset .cx {
+    font-size: .8533333333em;
+    padding: .2em .4em;
+    border-radius: .2rem;
+    -webkit-box-decoration-break: clone;
+    box-decoration-break: clone;
+    white-space: nowrap;
+    color: color-mix(in srgb, var(--cx) 75%, var(--md-default-fg-color));
+    background-color: color-mix(in srgb, var(--cx) 9%, var(--md-default-bg-color));
+    box-shadow: inset 0 0 0 var(--code-border-width) color-mix(in srgb, var(--cx) 28%, var(--md-default-bg-color));
+}
+.md-typeset .tag-legend { margin: 0 0 .6em; font-size: .65rem; }
+
+/* ---------- Réponse floutée : /// html | div.reponse ---------- */
+.md-typeset .reponse {
+    position: relative;
+    margin: .8em 0;
+    padding: .1rem .9rem;
+    min-height: 3rem;
+    border: .05rem solid var(--code-border-color);
+    border-radius: .4rem;
+    overflow: hidden;
+    transition: height .4s cubic-bezier(.4, 0, .2, 1);
+}
+.md-typeset .reponse-contenu > :first-child { margin-top: .6rem; }
+.md-typeset .reponse-contenu > :last-child { margin-bottom: .6rem; }
+.md-typeset .reponse-contenu {
+    transition: filter .4s cubic-bezier(.4, 0, .2, 1),
+                opacity .4s cubic-bezier(.4, 0, .2, 1);
+}
+/* fondu vers le fond, sur toute la largeur du bloc (le flou n'est pas coupé) */
+.md-typeset .reponse::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to bottom, transparent 20%, var(--md-default-bg-color));
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity .4s cubic-bezier(.4, 0, .2, 1);
+}
+/* masquée : même hauteur pour tous les blocs, contenu flouté */
+.md-typeset .reponse:not(.visible) { height: 3rem; cursor: pointer; }
+.md-typeset .reponse:not(.visible)::after { opacity: 1; }
+.md-typeset .reponse:not(.visible) .reponse-contenu {
+    filter: blur(.25rem);
+    opacity: .75;
+    user-select: none;
+    pointer-events: none;
+}
+/* œil centré, visible seulement au survol */
+.md-typeset .reponse-bouton {
+    position: absolute;
+    top: 1.5rem;
+    left: 50%;
+    z-index: 1;
+    transform: translate(-50%, -50%);
+    padding: 0;
+    color: var(--md-default-fg-color--light);
+    background: none;
+    cursor: pointer;
+    opacity: 0;
+    transition: opacity .15s, color .15s;
+}
+.md-typeset .reponse-bouton svg { display: block; width: 1.05rem; height: 1.05rem; }
+.md-typeset .reponse:hover .reponse-bouton,
+.md-typeset .reponse-bouton:focus-visible { opacity: 1; color: var(--md-accent-fg-color); }
+.md-typeset .reponse-bouton[hidden] { display: none; }
+@media print {
+    .md-typeset .reponse { height: auto !important; }
+    .md-typeset .reponse::after, .md-typeset .reponse-bouton { display: none; }
+    .md-typeset .reponse .reponse-contenu { filter: none; opacity: 1; }
+}
+
+/* Lien « Retour aux sujets » en haut des pages de sujets */
+.md-typeset a.retour {
+    display: inline-flex;
+    align-items: center;
+    gap: .3em;
+    font-size: .75rem;
+    color: var(--md-default-fg-color--light);
+    text-decoration: none;
+}
+.md-typeset a.retour:hover { color: var(--md-accent-fg-color); }
+.md-typeset p:has(> a.retour:only-child) { margin: 0 0 .4rem; }
