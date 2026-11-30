@@ -192,6 +192,13 @@
     text-align: initial;
 }
 
+/* Tableau étiré sur toute la largeur du contenu */
+.md-typeset .full-width-table .md-typeset__table,
+.md-typeset .full-width-table table:not([class]) {
+    display: table;
+    width: 100%;
+}
+
 .md-typeset table:not([class]) th,
 .md-typeset table:not([class]) td {
     padding: .15rem .4rem;
@@ -1032,3 +1039,81 @@ mark {
 }
 .md-typeset a.retour:hover { color: var(--md-accent-fg-color); }
 .md-typeset p:has(> a.retour:only-child) { margin: 0 0 .4rem; }
+
+/* ----------------------------------------------------------------------------
+   Tableau compact : <div class="table-compacte" markdown> autour du tableau.
+   Police réduite, cellules serrées, contenu centré verticalement. Le thème
+   impose une largeur minimale de 5rem aux en-têtes : elle est retirée pour
+   que chaque colonne prenne la largeur de son contenu.
+   ------------------------------------------------------------------------- */
+.md-typeset .table-compacte table:not([class]) {
+    font-size: .7rem;
+    line-height: 1.6;
+}
+
+.md-typeset .table-compacte table:not([class]) :is(th, td) {
+    padding: .2rem .5rem;
+    vertical-align: middle;
+}
+
+.md-typeset .table-compacte table:not([class]) th {
+    min-width: 0;
+    white-space: nowrap;
+}
+
+.md-typeset .table-compacte table:not([class]) td code {
+    padding: 0 .25em;
+    white-space: nowrap;
+    vertical-align: baseline;
+}
+
+/* Case vide : tiret fin, gris clair */
+.md-typeset .vide {
+    color: var(--md-default-fg-color--lighter);
+    font-weight: 300;
+}
+
+/* Formules LaTeX : réduites et ramenées à la hauteur d'une ligne de texte,
+   pour ne pas agrandir les lignes du tableau. */
+.md-typeset .table-compacte td .arithmatex {
+    display: inline-block;
+    height: 1em;
+    line-height: 1em;
+    font-size: .85em;
+    vertical-align: -.1em;
+    overflow: visible;
+    position: relative;
+    top: .15em;
+}
+
+.md-typeset .table-compacte td .arithmatex mjx-container {
+    margin: 0 !important;
+    vertical-align: top !important;
+}
+
+/* ----------------------------------------------------------------------------
+   Mémo Python (docs/memo.md)
+   - onglet « Mémo » poussé à droite de la barre d'onglets ;
+   - barres latérales masquées via `hide` dans le front matter ;
+   - tableaux d'opérateurs côte à côte (memo-tableaux).
+   ------------------------------------------------------------------------- */
+.md-tabs__item:has(> a[href$="memo/"]) {
+    order: 1;
+    margin-left: auto;
+}
+
+/* Tableaux côte à côte, chacun à sa largeur naturelle */
+.md-typeset .memo-tableaux {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: .8rem;
+    margin: 1em 0;
+}
+
+.md-typeset .memo-tableaux > *,
+.md-typeset .memo-tableaux .md-typeset__table,
+.md-typeset .memo-tableaux table:not([class]) {
+    margin: 0;
+    padding: 0;
+}
