@@ -48,6 +48,8 @@ icon: lucide/tree-pine
 
 /// html | div.check-list
 * :lucide-circle: [TP Capytale – Dernier arrivé, premier servi (piles)](https://capytale2.ac-paris.fr/web/c/7c96-13219161/atr) Les éléments s'empilent comme des assiettes : le dernier posé est le premier retiré.
+* :lucide-circle: [TP Capytale – Les listes chaînées](https://capytale2.ac-paris.fr/web/c/46a1-13264235/atr) Les éléments ne sont plus côte à côte en mémoire, chacun indique où trouver le suivant en mémoire.
+
 ///
 
 ## Hors-Programme
