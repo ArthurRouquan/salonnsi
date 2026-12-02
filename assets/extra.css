@@ -1,0 +1,1127 @@
+/* Police de code : Maple Mono, auto-hébergée (WOFF2, sous-ensemble Latin).
+   font-display: swap => le texte n'est jamais invisible pendant le chargement ;
+   la graisse Regular est en plus préchargée dans overrides/main.html. */
+@font-face {
+    font-family: "Maple Mono";
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src: url("fonts/MapleMono-Regular.woff2") format("woff2");
+}
+
+@font-face {
+    font-family: "Maple Mono";
+    font-style: italic;
+    font-weight: 400;
+    font-display: swap;
+    src: url("fonts/MapleMono-Italic.woff2") format("woff2");
+}
+
+@font-face {
+    font-family: "Maple Mono";
+    font-style: normal;
+    font-weight: 700;
+    font-display: swap;
+    src: url("fonts/MapleMono-Bold.woff2") format("woff2");
+}
+
+@font-face {
+    font-family: "Maple Mono";
+    font-style: italic;
+    font-weight: 700;
+    font-display: swap;
+    src: url("fonts/MapleMono-BoldItalic.woff2") format("woff2");
+}
+
+:root {
+    --clr-blue-a200: #448aff;
+    --clr-light-blue-a400: #26c6da;
+    --clr-cyan-a700: #00b8d4;
+    --clr-teal-a700: #00bfa5;
+    --clr-green-a700: #00c853;
+    --clr-light-green-a700: #64dd17;
+    --clr-orange-a400: #ff9100;
+    --clr-red-a200: #ff5252;
+    --clr-red-a400: #ff1744;
+    --clr-pink-a400: #f50057;
+    --clr-deep-purple-a200: #7c4dff;
+    --clr-grey: #9e9e9e;
+}
+
+.green-text {
+    color: var(--clr-green-a700);
+}
+
+.red-text {
+    color: var(--clr-red-a400);
+}
+
+.cyan-text {
+    color: var(--clr-cyan-a700);
+}
+
+.md-typeset p,
+.md-typeset li {
+    text-align: justify;
+}
+
+.center-img {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.md-typeset figcaption,
+.md-typeset figcaption p {
+    text-align: center;
+}
+
+.md-typeset .icon-list dl {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    align-items: center;
+    gap: 0.3em 0.7em;
+    margin-left: .625em;
+}
+
+.md-typeset .icon-list dd {
+    margin: 0;
+}
+
+/* Numbered steps: <div class="sl-steps" markdown> wrapping an ordered list */
+.md-typeset .sl-steps {
+    --sl-bullet-size: calc(var(--md-typeset-line-height, 1.3) * 1rem);
+    --sl-bullet-margin: 0.375rem;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+}
+
+.md-typeset .sl-steps>ol {
+    list-style: none;
+    counter-reset: steps-counter var(--sl-steps-start, 0);
+    padding-inline-start: 0;
+
+}
+
+.md-typeset .sl-steps>ol>li {
+    counter-increment: steps-counter;
+    position: relative;
+    padding-inline-start: calc(var(--sl-bullet-size) + 1rem);
+    padding-bottom: 0.75rem;
+    margin-bottom: 0;
+    margin-left: 0;
+    min-height: calc(var(--sl-bullet-size) + var(--sl-bullet-margin));
+}
+
+.md-typeset .sl-steps>ol>li>p {
+    margin-top: 0;
+}
+
+.md-typeset .sl-steps>ol>li::before {
+    content: counter(steps-counter);
+    position: absolute;
+    top: 0;
+    inset-inline-start: 0;
+    width: var(--sl-bullet-size);
+    height: var(--sl-bullet-size);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.65rem;
+    font-weight: 600;
+    border: 0.05rem solid var(--md-typeset-table-color);
+    border-radius: 99rem;
+    background-color: var(--md-code-bg-color);
+}
+
+.md-typeset .sl-steps>ol>li::after {
+    content: '';
+    position: absolute;
+    top: calc(var(--sl-bullet-size) + var(--sl-bullet-margin));
+    bottom: var(--sl-bullet-margin);
+    inset-inline-start: calc(var(--sl-bullet-size) / 2);
+    width: 0.05rem;
+    background-color: var(--md-typeset-table-color);
+}
+
+/* remove background from code block buttons toolbar */
+.md-code__nav,
+:hover>.md-code__nav {
+    background-color: transparent;
+}
+
+/* match admonition font size to normal text */
+/* .md-typeset .admonition,
+.md-typeset details {
+    font-size: inherit;
+} */
+
+/* macOS window recording */
+.rounded-video {
+    border-radius: .4rem;
+}
+
+.rounded-img {
+    border-radius: .4rem;
+}
+
+/* Pixel art (captures Pyxel…) : agrandie sans flou, pixels nets */
+.pixel-img {
+    image-rendering: pixelated;
+}
+
+/* Séparateur --- : même espace visible au-dessus et au-dessous.
+   Un paragraphe a un interligne de 1.8 : il y a 0.4em de vide au-dessus des
+   lettres, qu'on retire de la marge du bas. */
+.md-typeset hr:has(+ p) {
+    margin-bottom: 1.1em;
+}
+
+/* --- sert seulement à espacer : pas de trait */
+.md-typeset hr {
+    border-bottom: none;
+}
+
+/* table */
+
+.center-table {
+    text-align: center;
+}
+
+.md-typeset .center-table :is(td, th):not([align]) {
+    text-align: initial;
+}
+
+/* Tableau étiré sur toute la largeur du contenu */
+.md-typeset .full-width-table .md-typeset__table,
+.md-typeset .full-width-table table:not([class]) {
+    display: table;
+    width: 100%;
+}
+
+.md-typeset table:not([class]) th,
+.md-typeset table:not([class]) td {
+    padding: .15rem .4rem;
+    vertical-align: middle;
+}
+
+/* code inline centré sur la ligne (sinon il paraît trop haut) */
+.md-typeset table:not([class]) td > code {
+    vertical-align: middle;
+}
+
+/* coins arrondis comme les blocs de code */
+.md-typeset table:not([class]) {
+    border-radius: .4rem;
+    overflow: hidden;
+}
+
+mark {
+    background: color-mix(in srgb, #ffcc00 35%, transparent) !important;
+    padding: .1em .25em;
+    border-radius: .2em;
+    font-weight: 600;
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+}
+
+.home-grid {
+    display: grid;
+    grid-template-columns: auto minmax(0, 32rem) auto;
+    justify-content: center;
+    align-items: start;
+    gap: 5rem;
+}
+
+.home-grid>p {
+    margin: 0;
+    line-height: 0;
+}
+
+.flag {
+    width: 5rem;
+    height: auto;
+    opacity: 0.95;
+    pointer-events: none;
+}
+
+@media screen and (max-width: 76.234375em) {
+    .home-grid {
+        display: block;
+    }
+
+    .flag {
+        display: none;
+    }
+}
+
+/* Rangée de boutons centrés : <div class="center-buttons" markdown> */
+.md-typeset .center-buttons,
+.md-typeset .center-buttons p {
+    text-align: center;
+}
+
+.md-typeset .center-buttons {
+    margin: 1.5em 0;
+}
+
+.md-typeset .center-buttons .md-button {
+    margin: .3rem;
+}
+
+/* Icônes dans les onglets de navigation (overrides/partials/tabs-item.html) */
+.md-tabs__link {
+    align-items: center;
+}
+
+.md-tabs__link svg {
+    flex-shrink: 0;
+    width: 1.2em;
+    height: 1.2em;
+    margin-right: .4em;
+    fill: currentcolor;
+}
+
+/* extra.css est chargé après le thème : sans cette règle, le `fill` ci-dessus
+   remplirait les icônes Lucide, qui sont dessinées au trait. */
+.md-tabs__link svg.lucide {
+    fill: none;
+}
+/* Schéma interactif « avancer vers la cible » (docs/assets/extra.js) */
+.md-typeset .schema-vecteur {
+    --sv-bleu: var(--clr-blue-a200);
+    --sv-orange: var(--clr-orange-a400);
+    --sv-rouge: var(--clr-red-a400);
+    --sv-vert: var(--clr-green-a700);
+    max-width: 30rem;
+    margin: .8em auto;
+    border: 1px solid var(--md-default-fg-color--lightest);
+    border-radius: .4rem;
+    background-color: var(--md-default-bg-color);
+}
+
+.schema-vecteur .sv-figure {
+    position: relative;
+}
+
+.schema-vecteur svg {
+    display: block;
+    width: 100%;
+    touch-action: none;
+}
+
+/* Tous les traits ont des bouts arrondis */
+.schema-vecteur line,
+.schema-vecteur path {
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+/* Grille de points, très légère */
+.schema-vecteur .sv-point-grille {
+    fill: var(--md-default-fg-color--lighter);
+    fill-opacity: .28;
+}
+
+.schema-vecteur .sv-pointille {
+    stroke: var(--md-default-fg-color--lighter);
+    stroke-width: 1;
+    stroke-dasharray: 3 4;
+}
+
+.schema-vecteur .sv-angle {
+    fill: none;
+    stroke: var(--md-default-fg-color--lighter);
+    stroke-width: 1;
+}
+
+/* Vecteurs : même épaisseur, sauf le vecteur unité, un peu plus épais */
+.schema-vecteur .sv-vecteur {
+    stroke: var(--md-default-fg-color--light);
+    stroke-width: 2;
+}
+
+.schema-vecteur .sv-deplacement {
+    stroke: var(--sv-orange);
+    stroke-width: 2;
+}
+
+.schema-vecteur .sv-unite {
+    stroke: var(--sv-bleu);
+    stroke-width: 3;
+}
+
+.schema-vecteur .sv-tete-gris {
+    fill: var(--md-default-fg-color--light);
+}
+
+.schema-vecteur .sv-tete-vitesse {
+    fill: var(--sv-orange);
+}
+
+.schema-vecteur .sv-tete-unite {
+    fill: var(--sv-bleu);
+}
+
+.schema-vecteur .sv-cellule {
+    fill: var(--sv-vert);
+    fill-opacity: .2;
+    stroke: var(--sv-vert);
+    stroke-width: 1.5;
+}
+
+.schema-vecteur .sv-fantome {
+    fill: var(--sv-vert);
+    fill-opacity: .2;
+    stroke: var(--sv-vert);
+    stroke-width: 1.5;
+    opacity: .35;
+}
+
+.schema-vecteur .sv-cible {
+    fill: var(--sv-rouge);
+    stroke: var(--sv-rouge);
+    stroke-width: 1;
+}
+
+/* Étiquettes LaTeX posées par-dessus le SVG */
+.schema-vecteur .sv-etiquette {
+    position: absolute;
+    color: var(--md-default-fg-color--light);
+    font-size: .85rem;
+    line-height: 1;
+    white-space: nowrap;
+    pointer-events: none;
+    user-select: none;
+}
+
+/* Légendes en texte normal, dans la police du site */
+.schema-vecteur .sv-legende {
+    font-family: var(--md-text-font-family);
+    font-size: .65rem;
+}
+
+.schema-vecteur .sv-legende-cellule {
+    color: var(--sv-vert);
+}
+
+.schema-vecteur .sv-legende-cible {
+    color: var(--sv-rouge);
+}
+
+.schema-vecteur .sv-legende-nouvelle {
+    color: var(--sv-vert);
+}
+
+
+.schema-vecteur .sv-bleu {
+    color: var(--sv-bleu);
+}
+
+.schema-vecteur .sv-orange {
+    color: var(--sv-orange);
+}
+
+.schema-vecteur .sv-avertissement {
+    color: var(--sv-rouge);
+}
+
+/* Glissière de la vitesse : rail fin, bouton rond orange */
+.md-typeset .schema-vecteur .sv-controle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: .8em;
+    padding: .4em .8em;
+    border-top: 1px solid var(--md-default-fg-color--lightest);
+    font-size: .75rem;
+    color: var(--md-default-fg-color--light);
+}
+
+.schema-vecteur .sv-controle input[type="range"] {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 12em;
+    height: 16px;
+    margin: 0;
+    background: transparent;
+    cursor: pointer;
+}
+
+.schema-vecteur .sv-controle input[type="range"]:focus {
+    outline: none;
+}
+
+.schema-vecteur .sv-controle input[type="range"]::-webkit-slider-runnable-track {
+    height: 3px;
+    border-radius: 2px;
+    background: var(--md-default-fg-color--lightest);
+}
+
+.schema-vecteur .sv-controle input[type="range"]::-moz-range-track {
+    height: 3px;
+    border-radius: 2px;
+    background: var(--md-default-fg-color--lightest);
+}
+
+.schema-vecteur .sv-controle input[type="range"]::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 14px;
+    height: 14px;
+    margin-top: -5.5px;
+    border: none;
+    border-radius: 50%;
+    background: var(--sv-orange);
+    transition: box-shadow .15s;
+}
+
+.schema-vecteur .sv-controle input[type="range"]::-moz-range-thumb {
+    width: 14px;
+    height: 14px;
+    border: none;
+    border-radius: 50%;
+    background: var(--sv-orange);
+    transition: box-shadow .15s;
+}
+
+.schema-vecteur .sv-controle input[type="range"]:hover::-webkit-slider-thumb,
+.schema-vecteur .sv-controle input[type="range"]:focus-visible::-webkit-slider-thumb {
+    box-shadow: 0 0 0 5px color-mix(in srgb, var(--sv-orange) 20%, transparent);
+}
+
+.schema-vecteur .sv-controle input[type="range"]:hover::-moz-range-thumb,
+.schema-vecteur .sv-controle input[type="range"]:focus-visible::-moz-range-thumb {
+    box-shadow: 0 0 0 5px color-mix(in srgb, var(--sv-orange) 20%, transparent);
+}
+
+/* Ligne de calcul */
+.md-typeset .schema-vecteur .sv-lecture {
+    margin: 0;
+    padding: .5em .8em;
+    border-top: 1px solid var(--md-default-fg-color--lightest);
+    text-align: center;
+    font-size: .8rem;
+    line-height: 2;
+    color: var(--md-default-fg-color--light);
+}
+
+/* Deuxième ligne : passe à la ligne si la place manque */
+.schema-vecteur .sv-ligne {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    column-gap: 1.5em;
+}
+
+/* Échantillons de trait dans la ligne de calcul (légende) */
+.schema-vecteur .sv-puce {
+    display: inline-block;
+    width: 1.6em;
+    margin-right: .5em;
+    vertical-align: middle;
+    border-radius: 2px;
+}
+
+.schema-vecteur .sv-bleu .sv-puce {
+    height: 3px;
+    background-color: var(--sv-bleu);
+}
+
+.schema-vecteur .sv-orange .sv-puce {
+    height: 2px;
+    background-color: var(--sv-orange);
+}
+
+/* ---------- Diagrammes Mermaid : couleurs du site ---------- */
+
+/* Variables sur :root, pour que Mermaid mesure le texte avec la bonne police. */
+:root,
+[data-md-color-scheme] {
+    --md-mermaid-font-family: var(--md-code-font-family), monospace;
+    --md-mermaid-node-bg-color: color-mix(in srgb, var(--clr-blue-a200) 8%, transparent);
+    --md-mermaid-node-fg-color: var(--clr-blue-a200);
+    --md-mermaid-edge-color: var(--md-default-fg-color--light);
+    --md-mermaid-label-bg-color: var(--md-default-bg-color);
+    --md-mermaid-label-fg-color: var(--md-default-fg-color);
+}
+
+.md-typeset .mermaid {
+    width: 12rem;
+    max-width: 100%;
+    margin: 1.2em auto;
+}
+
+/* ---------- Blocs de code : bordure fine ----------
+   --code-border-color : couleur de bordure du code (celle des tables).
+   En mode sombre, elle est semi-transparente et ne rendrait pas pareil sur le
+   fond du code et sur le fond noir de la console : on la précalcule en opaque.
+   Vraie bordure (pas d'ombre, qui se superpose dans les coins arrondis), et
+   padding réduit d'autant pour que le texte ne bouge pas. */
+:root {
+    --code-border-color: var(--md-typeset-table-color);
+    --code-border-width: 0.05rem;
+}
+
+[data-md-color-scheme="slate"] {
+    --code-border-color: color-mix(in srgb, hsl(var(--md-hue) 15% 95%) 12%, var(--md-code-bg-color));
+}
+
+.md-typeset .highlight pre > code,
+.md-typeset pre.console > code {
+    border: var(--code-border-width) solid var(--code-border-color);
+    padding: calc(.8203125em - var(--code-border-width)) calc(1.25em - var(--code-border-width));
+}
+
+/* Bloc avec numéros de ligne (tableau : colonne des numéros + colonne du
+   code) : la bordure entoure l'ensemble, pas chaque colonne. Les numéros ont
+   la bordure à gauche, le code à droite ; le trait entre les deux (celui du
+   thème) prend la couleur de la bordure. */
+.md-typeset .highlighttable .linenos {
+    border: var(--code-border-width) solid var(--code-border-color);
+    border-right: 0;
+    padding: calc(.8203125em - var(--code-border-width)) 0 calc(.8203125em - var(--code-border-width)) calc(1.25em - var(--code-border-width));
+}
+
+.md-typeset .highlighttable .linenodiv {
+    box-shadow: calc(-1 * var(--code-border-width)) 0 var(--code-border-color) inset;
+}
+
+.md-typeset .highlighttable .code > div > pre > code {
+    border-left: 0;
+    padding-left: 1.25em;
+}
+
+/* avec un titre au-dessus (ligne d'en-tête du tableau) : pas de double trait */
+.md-typeset .highlighttable:has(th.filename) .linenos,
+.md-typeset .highlighttable:has(th.filename) .code > div > pre > code {
+    border-top: 0;
+}
+
+.md-typeset .highlighttable:has(th.filename) .linenos {
+    padding-top: .8203125em;
+}
+
+.md-typeset .highlighttable:has(th.filename) .code > div > pre > code {
+    padding-top: .8203125em;
+}
+
+/* Code inline : même bordure. Ombre intérieure (une seule, sur les 4 côtés) :
+   la taille ne change pas, donc pas de décalage dans le texte. */
+.md-typeset :not(pre) > code {
+    box-shadow: inset 0 0 0 var(--code-border-width) var(--code-border-color);
+}
+
+/* Bloc de code avec titre : la bordure entoure titre + code, et le trait sous
+   le titre reprend la même couleur */
+.md-typeset .highlight span.filename {
+    border: var(--code-border-width) solid var(--code-border-color);
+    padding: calc(.6617647059em - var(--code-border-width)) calc(1.1764705882em - var(--code-border-width)) .6617647059em;
+}
+
+.md-typeset .highlight span.filename + pre > code {
+    border-top: 0;
+    padding-top: .8203125em;
+}
+
+/* Ligne sous les onglets : même couleur que la bordure du code */
+.md-typeset .tabbed-labels {
+    box-shadow: 0 calc(-1 * var(--code-border-width)) var(--code-border-color) inset;
+}
+
+/* Bloc de code en tête d'un onglet : la ligne des onglets sert déjà de trait
+   du haut, pas de double bordure */
+.md-typeset .tabbed-block > .highlight:first-child > pre > code {
+    border-top: 0;
+    padding-top: .8203125em;
+}
+
+.md-typeset .tabbed-block > .highlight:first-child > span.filename {
+    border-top: 0;
+    padding-top: .6617647059em;
+}
+
+/* ---------- Bloc « console » : affichage d'un programme ----------
+   Usage en Markdown : une fence ```console placée juste après un bloc de code.
+   Fond noir dans les deux thèmes (teinte --md-hue du site), accroché au bloc
+   précédent. */
+.md-typeset pre.console > code {
+    background-color: hsla(var(--md-hue, 225deg), 15%, 6%, 1);
+    color: hsla(var(--md-hue, 225deg), 15%, 90%, 0.85);
+    /* texte clair sur fond noir : sans ça macOS l'affiche plus gras */
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* En mode clair, bordure discrète : la couleur du code ne se voit pas sur le noir */
+[data-md-color-scheme="default"] .md-typeset pre.console > code {
+    border-color: var(--md-default-fg-color--lightest);
+}
+
+/* Accroche sous le bloc de code qui précède : pas de marge, pas de coins
+   arrondis ni de bordure entre les deux */
+.md-typeset .highlight:has(+ pre.console) pre {
+    margin-bottom: 0;
+}
+
+.md-typeset .highlight:has(+ pre.console) pre > code {
+    border-bottom: 0;
+    padding-bottom: .8203125em;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+.md-typeset .highlight + pre.console {
+    margin-top: 0;
+}
+
+.md-typeset .highlight + pre.console > code {
+    border-top: 0;
+    padding-top: .8203125em;
+    border-top-left-radius: 0;
+    border-top-right-radius: 0;
+}
+
+/* ---------- Deux colonnes : contenu à gauche, encart étroit à droite ----------
+   Usage : //// html | div.grid-aside  contenant deux /// html | div */
+.md-typeset .grid-aside {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 1.5rem;
+    align-items: center;
+    margin: 1em 0;
+}
+
+/* Pas de marge résiduelle en haut ou en bas des colonnes, sinon le centrage
+   vertical est faussé (marge du <pre> dans .highlight, marge sous la table) */
+.md-typeset .grid-aside > div > :first-child,
+.md-typeset .grid-aside > div > .highlight:first-child > pre {
+    margin-top: 0;
+}
+
+.md-typeset .grid-aside > div > :last-child,
+.md-typeset .grid-aside > div > .highlight:last-child > pre,
+.md-typeset .grid-aside .md-typeset__table {
+    margin-bottom: 0;
+}
+
+/* la table est en inline-block : sans ça, espace de jambage sous elle */
+.md-typeset .grid-aside table {
+    vertical-align: top;
+}
+
+/* Variante .compact : lignes du tableau resserrées, pour qu'il ne dépasse pas
+   la hauteur d'un court bloc code + console */
+.md-typeset .grid-aside.compact th,
+.md-typeset .grid-aside.compact td {
+    padding: 0.2em 1em;
+    line-height: 1.4;
+}
+
+@media screen and (max-width: 44.9375em) {
+    .md-typeset .grid-aside {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+/* ---------- Liste à cocher (icônes Lucide) ----------
+   Usage :
+   /// html | div.check-list
+   * :lucide-circle-check:{ .done } [Fait](…)
+   * :lucide-circle: [Pas encore fait](…)
+   ///
+   Fait : icône et texte gris. Pas fait : cercle et texte en noir. */
+.md-typeset .check-list ul {
+    list-style: none;
+    margin-left: 0;
+}
+
+/* L'icône est sortie du flux (position absolue, dans la marge gauche) : sinon
+   l'espace qui la suit dans le texte s'étire avec text-align: justify quand
+   l'élément tient sur plusieurs lignes. Hors flux, cet espace se retrouve en
+   début de ligne et disparaît ; le texte qui passe à la ligne s'aligne aussi
+   sous le premier mot. */
+.md-typeset .check-list li {
+    position: relative;
+    margin-left: 0;
+    padding-left: calc(1.125em + .4em);
+    color: var(--md-default-fg-color);
+}
+
+/* Hors flux, vertical-align ne s'applique plus : on centre l'icône sur la
+   hauteur de la première ligne (1lh = hauteur de ligne du li). */
+.md-typeset .check-list li > .twemoji:first-child {
+    position: absolute;
+    left: -.3em;
+    top: calc((1lh - 1.125em) / 2);
+}
+
+.md-typeset .check-list li a {
+    color: inherit;
+}
+
+.md-typeset .check-list li:has(.done) {
+    color: var(--md-default-fg-color--light);
+}
+
+.md-typeset .check-list li a code,
+.md-typeset .check-list li a code * {
+    color: inherit;
+}
+
+/* ---------- Code dans les callouts : couleurs du callout ----------
+   --admo-color : couleur du callout (celle de son icône). Le fond du callout
+   en contient 10 % sur le fond de la page. Le code en contient moins (2 %) :
+   il paraît presque blanc, comme une carte posée sur le callout, avec un
+   reflet de sa teinte. La bordure (14 %), juste un peu plus soutenue que le
+   fond du callout, garde le lien avec lui sans être vive.
+   On ne mélange pas avec du noir, qui ternirait la couleur. */
+.md-typeset :is(.admonition, details)            { --admo-color: #448aff; }
+.md-typeset :is(.admonition, details).abstract   { --admo-color: #00b0ff; }
+.md-typeset :is(.admonition, details).info       { --admo-color: #00b8d4; }
+.md-typeset :is(.admonition, details).tip        { --admo-color: #00bfa5; }
+.md-typeset :is(.admonition, details).success    { --admo-color: #00c853; }
+.md-typeset :is(.admonition, details).question   { --admo-color: #64dd17; }
+.md-typeset :is(.admonition, details).warning    { --admo-color: #ff9100; }
+.md-typeset :is(.admonition, details).failure    { --admo-color: #ff5252; }
+.md-typeset :is(.admonition, details).danger     { --admo-color: #ff1744; }
+.md-typeset :is(.admonition, details).bug        { --admo-color: #f50057; }
+.md-typeset :is(.admonition, details).example    { --admo-color: #7c4dff; }
+.md-typeset :is(.admonition, details).quote      { --admo-color: #9e9e9e; }
+
+.md-typeset :is(.admonition, details) {
+    --md-code-bg-color: color-mix(in srgb, var(--admo-color) 2%, var(--md-default-bg-color));
+    --code-border-color: color-mix(in srgb, var(--admo-color) 14%, var(--md-default-bg-color));
+}
+
+/* ---------- Liens de téléchargement PDF (pages de sujets) ----------
+   Usage :
+   /// html | div.pdf-links
+   [:lucide-file-down: Sujet complet](../pdfs/XX.pdf){ download }
+   ///
+   Petits boutons dans le style du code inline : fond et bordure du code. */
+.md-typeset .pdf-links p {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem;
+}
+
+.md-typeset .pdf-links a {
+    display: inline-flex;
+    align-items: center;
+    gap: .35em;
+    padding: .25em .7em;
+    font-size: .85em;
+    color: var(--md-default-fg-color--light);
+    text-decoration: none;
+    background-color: var(--md-code-bg-color);
+    border-radius: .4rem;
+    box-shadow: inset 0 0 0 var(--code-border-width) var(--code-border-color);
+    transition: color 125ms, box-shadow 125ms;
+}
+
+.md-typeset .pdf-links a:is(:hover, :focus-visible) {
+    color: var(--md-accent-fg-color);
+    box-shadow: inset 0 0 0 var(--code-border-width) var(--md-accent-fg-color);
+}
+
+.md-typeset .pdf-links a .twemoji {
+    height: 1.1em;
+}
+
+.md-typeset .pdf-links a .twemoji svg {
+    width: 1.1em;
+    height: 1.1em;
+}
+
+/* ---------- Table des annales : <table class="annales"> ---------- */
+.md-typeset table.annales {
+    display: table;
+    width: 100%;
+    margin: 1em 0;
+    font-size: .7rem;
+    line-height: 1.35;
+    border-collapse: separate;
+    border-spacing: 0;
+    border: .05rem solid var(--code-border-color);
+    border-radius: .5rem;
+    overflow: hidden;
+}
+.md-typeset table.annales th {
+    padding: .4rem .6rem;
+    font-size: .6rem;
+    font-weight: 600;
+    letter-spacing: .05em;
+    text-transform: uppercase;
+    text-align: left;
+    color: var(--md-default-fg-color--light);
+    background: var(--md-code-bg-color);
+    border-bottom: .05rem solid var(--code-border-color);
+}
+.md-typeset table.annales td {
+    padding: .12rem .6rem;
+    vertical-align: middle;
+    border: 0;
+}
+/* séparateurs : trait entre centres, pointillé entre J1 et J2 */
+.md-typeset table.annales tr.c td { border-top: .05rem solid var(--code-border-color); }
+.md-typeset table.annales tr.j td { border-top: .05rem dashed var(--code-border-color); }
+.md-typeset table.annales tbody tr:first-child td { border-top: 0; }
+/* survol de la ligne (hors cellules fusionnées) */
+.md-typeset table.annales tbody tr:hover td:not(.centre, .jour) {
+    background: var(--md-typeset-table-color--light);
+}
+
+/* centre : texte vertical, de bas en haut, sur une bande teintée */
+.md-typeset table.annales td.centre {
+    width: 1.5rem;
+    padding: .5rem 0;
+    text-align: center;
+    background: var(--md-code-bg-color);
+    border-right: .05rem solid var(--code-border-color);
+}
+.md-typeset table.annales td.centre > span {
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+    font-size: .58rem;
+    font-weight: 700;
+    letter-spacing: .06em;
+    text-transform: uppercase;
+    white-space: nowrap;
+    color: var(--md-default-fg-color--light);
+}
+/* jour : J1 / J2 en haut de la case, icône du sujet centrée */
+.md-typeset table.annales td.jour {
+    position: relative;
+    width: 2rem;
+    padding: .3rem 0 0;
+    text-align: center;
+    vertical-align: top;
+    border-right: .05rem dashed var(--code-border-color);
+}
+.md-typeset table.annales td.jour > .v {
+    display: block;
+    font-weight: 700;
+    color: var(--md-default-fg-color--light);
+}
+.md-typeset table.annales td.jour > a.dl {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+.md-typeset table.annales td.jour a:not(.dl) { color: var(--md-typeset-a-color); }
+/* icônes de téléchargement */
+.md-typeset table.annales a.dl {
+    color: var(--md-default-fg-color--lighter);
+    text-decoration: none;
+}
+.md-typeset table.annales a.dl:hover { color: var(--md-accent-fg-color); }
+.md-typeset table.annales a.dl .twemoji { vertical-align: -.15em; }
+.md-typeset table.annales td:not(.jour) a.dl { margin-right: .3em; }
+.md-typeset table.annales .num {
+    display: inline-block;
+    width: 1.1em;
+    color: var(--md-default-fg-color--lighter);
+    font-variant-numeric: tabular-nums;
+}
+.md-typeset table.annales tbody tr:first-child td,
+.md-typeset table.annales tr.c td,
+.md-typeset table.annales tr.j td { padding-top: .3rem; }
+.md-typeset table.annales tbody tr:has(+ tr.c) td,
+.md-typeset table.annales tbody tr:has(+ tr.j) td,
+.md-typeset table.annales tbody tr:last-child td { padding-bottom: .3rem; }
+.md-typeset table.annales code.tag { line-height: 1.45; }
+.md-typeset table.annales a { text-decoration: none; }
+.md-typeset table.annales a:hover { text-decoration: underline; }
+
+/* étiquettes de thèmes, colorées par domaine du programme */
+.md-typeset code.tag {
+    --tag: #448aff;
+    display: inline-block;
+    margin: 0 .1em 0 0;
+    padding: 0 .5em;
+    line-height: 1.6;
+    vertical-align: middle;
+    border-radius: 1em;
+    font-family: var(--md-text-font-family);
+    font-size: .8em;
+    font-weight: 500;
+    white-space: nowrap;
+    color: color-mix(in srgb, var(--tag) 70%, var(--md-default-fg-color));
+    background: color-mix(in srgb, var(--tag) 9%, var(--md-default-bg-color));
+    box-shadow: inset 0 0 0 .05rem color-mix(in srgb, var(--tag) 22%, var(--md-default-bg-color));
+}
+.md-typeset code.tag.sd   { --tag: #448aff; }
+.md-typeset code.tag.bdd  { --tag: #ff9100; }
+.md-typeset code.tag.arch { --tag: #00a88f; }
+.md-typeset code.tag.prog { --tag: #7c4dff; }
+.md-typeset code.tag.algo { --tag: #e91e63; }
+/* complexités dans les tableaux : même boîte que le code inline du thème
+   modern (taille, padding, arrondi), teintée, avec le rendu LaTeX conservé.
+   <span class="cx ok">$O(1)$</span> en vert, <span class="cx ko">$O(n)$</span> en rouge */
+.md-typeset .cx    { --cx: var(--clr-grey); }
+.md-typeset .cx.ok { --cx: var(--clr-green-a700); }
+.md-typeset .cx.ko { --cx: var(--clr-red-a400); }
+.md-typeset .cx {
+    font-size: .8533333333em;
+    padding: .2em .4em;
+    border-radius: .2rem;
+    -webkit-box-decoration-break: clone;
+    box-decoration-break: clone;
+    white-space: nowrap;
+    color: color-mix(in srgb, var(--cx) 75%, var(--md-default-fg-color));
+    background-color: color-mix(in srgb, var(--cx) 9%, var(--md-default-bg-color));
+    box-shadow: inset 0 0 0 var(--code-border-width) color-mix(in srgb, var(--cx) 28%, var(--md-default-bg-color));
+}
+.md-typeset .tag-legend { margin: 0 0 .6em; font-size: .65rem; }
+
+/* ---------- Réponse floutée : /// html | div.reponse ---------- */
+.md-typeset .reponse {
+    position: relative;
+    margin: .8em 0;
+    padding: .1rem .9rem;
+    min-height: 3rem;
+    border: .05rem solid var(--code-border-color);
+    border-radius: .4rem;
+    overflow: hidden;
+    transition: height .4s cubic-bezier(.4, 0, .2, 1);
+}
+.md-typeset .reponse-contenu > :first-child { margin-top: .6rem; }
+.md-typeset .reponse-contenu > :last-child { margin-bottom: .6rem; }
+.md-typeset .reponse-contenu {
+    transition: filter .4s cubic-bezier(.4, 0, .2, 1),
+                opacity .4s cubic-bezier(.4, 0, .2, 1);
+}
+/* fondu vers le fond, sur toute la largeur du bloc (le flou n'est pas coupé) */
+.md-typeset .reponse::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to bottom, transparent 20%, var(--md-default-bg-color));
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity .4s cubic-bezier(.4, 0, .2, 1);
+}
+/* masquée : même hauteur pour tous les blocs, contenu flouté */
+.md-typeset .reponse:not(.visible) { height: 3rem; cursor: pointer; }
+.md-typeset .reponse:not(.visible)::after { opacity: 1; }
+.md-typeset .reponse:not(.visible) .reponse-contenu {
+    filter: blur(.25rem);
+    opacity: .75;
+    user-select: none;
+    pointer-events: none;
+}
+/* œil centré, visible seulement au survol */
+.md-typeset .reponse-bouton {
+    position: absolute;
+    top: 1.5rem;
+    left: 50%;
+    z-index: 1;
+    transform: translate(-50%, -50%);
+    padding: 0;
+    color: var(--md-default-fg-color--light);
+    background: none;
+    cursor: pointer;
+    opacity: 0;
+    transition: opacity .15s, color .15s;
+}
+.md-typeset .reponse-bouton svg { display: block; width: 1.05rem; height: 1.05rem; }
+.md-typeset .reponse:hover .reponse-bouton,
+.md-typeset .reponse-bouton:focus-visible { opacity: 1; color: var(--md-accent-fg-color); }
+.md-typeset .reponse-bouton[hidden] { display: none; }
+@media print {
+    .md-typeset .reponse { height: auto !important; }
+    .md-typeset .reponse::after, .md-typeset .reponse-bouton { display: none; }
+    .md-typeset .reponse .reponse-contenu { filter: none; opacity: 1; }
+}
+
+/* Lien « Retour aux sujets » en haut des pages de sujets */
+.md-typeset a.retour {
+    display: inline-flex;
+    align-items: center;
+    gap: .3em;
+    font-size: .75rem;
+    color: var(--md-default-fg-color--light);
+    text-decoration: none;
+}
+.md-typeset a.retour:hover { color: var(--md-accent-fg-color); }
+.md-typeset p:has(> a.retour:only-child) { margin: 0 0 .4rem; }
+
+/* ----------------------------------------------------------------------------
+   Tableau compact : <div class="table-compacte" markdown> autour du tableau.
+   Police réduite, cellules serrées, contenu centré verticalement. Le thème
+   impose une largeur minimale de 5rem aux en-têtes : elle est retirée pour
+   que chaque colonne prenne la largeur de son contenu.
+   ------------------------------------------------------------------------- */
+.md-typeset .table-compacte table:not([class]) {
+    font-size: .7rem;
+    line-height: 1.6;
+}
+
+.md-typeset .table-compacte table:not([class]) :is(th, td) {
+    padding: .2rem .5rem;
+    vertical-align: middle;
+}
+
+.md-typeset .table-compacte table:not([class]) th {
+    min-width: 0;
+    white-space: nowrap;
+}
+
+.md-typeset .table-compacte table:not([class]) td code {
+    padding: 0 .25em;
+    white-space: nowrap;
+    vertical-align: baseline;
+}
+
+/* Case vide : tiret fin, gris clair */
+.md-typeset .vide {
+    color: var(--md-default-fg-color--lighter);
+    font-weight: 300;
+}
+
+/* Formules LaTeX : réduites et ramenées à la hauteur d'une ligne de texte,
+   pour ne pas agrandir les lignes du tableau. */
+.md-typeset .table-compacte td .arithmatex {
+    display: inline-block;
+    height: 1em;
+    line-height: 1em;
+    font-size: .85em;
+    vertical-align: -.1em;
+    overflow: visible;
+    position: relative;
+    top: .15em;
+}
+
+.md-typeset .table-compacte td .arithmatex mjx-container {
+    margin: 0 !important;
+    vertical-align: top !important;
+}
+
+/* ----------------------------------------------------------------------------
+   Mémo Python (docs/memo.md)
+   - onglet « Mémo » poussé à droite de la barre d'onglets ;
+   - barres latérales masquées via `hide` dans le front matter ;
+   - tableaux d'opérateurs côte à côte (memo-tableaux).
+   ------------------------------------------------------------------------- */
+.md-tabs__item:has(> a[href$="memo/"]) {
+    order: 1;
+    margin-left: auto;
+}
+
+/* Tableaux côte à côte, chacun à sa largeur naturelle */
+.md-typeset .memo-tableaux {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: .8rem;
+    margin: 1em 0;
+}
+
+.md-typeset .memo-tableaux > *,
+.md-typeset .memo-tableaux .md-typeset__table,
+.md-typeset .memo-tableaux table:not([class]) {
+    margin: 0;
+    padding: 0;
+}

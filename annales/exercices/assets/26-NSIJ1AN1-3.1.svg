@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="412" height="132" viewBox="0 0 412 132" style="background: transparent; color-scheme: light dark;">
+<style>
+.t { font-family: Inter, Helvetica, Arial, sans-serif; font-size: 13px; fill: light-dark(#000000, #ffffff); }
+.m { font-family: 'Fira Code', Menlo, Consolas, monospace; font-size: 12px; fill: light-dark(#000000, #ffffff); }
+.s { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; }
+.d { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; stroke-dasharray: 4 3; }
+.f { fill: light-dark(#000000, #ffffff); }
+.b { font-weight: 700; }
+.c { text-anchor: middle; }
+.r { text-anchor: end; }
+</style>
+<defs><marker id="fl" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="6" refX="0" refY="3.0" orient="auto"><path d="M0,0 L11,3.0 L0,6 Z" style="fill: light-dark(#000000, #ffffff);"/></marker></defs>
+<rect x="1" y="1" width="168" height="120" class="s"/>
+<line x1="1" y1="31" x2="169" y2="31" class="s"/>
+<text x="85.0" y="16.0" class="m c b" dominant-baseline="central" >immeuble</text>
+<text x="13.0" y="46.0" class="m" dominant-baseline="central" text-decoration="underline">id_immeuble</text>
+<text x="13.0" y="66.0" class="m" dominant-baseline="central" >nb_etage_immeuble</text>
+<text x="13.0" y="86.0" class="m" dominant-baseline="central" >numero_immeuble</text>
+<text x="13.0" y="106.0" class="m" dominant-baseline="central" >rue_immeuble</text>
+<rect x="260" y="1" width="150" height="120" class="s"/>
+<line x1="260" y1="31" x2="410" y2="31" class="s"/>
+<text x="335.0" y="16.0" class="m c b" dominant-baseline="central" >appartement</text>
+<text x="272.0" y="46.0" class="m" dominant-baseline="central" text-decoration="underline">id_appart</text>
+<text x="272.0" y="66.0" class="m" dominant-baseline="central" >etage_appart</text>
+<text x="272.0" y="86.0" class="m" dominant-baseline="central" >prix_appart</text>
+<text x="272.0" y="106.0" class="m" dominant-baseline="central" >#id_immeuble</text>
+<path d="M260,106.0 C205,106.0 235,46.0 180,46.0" class="s" marker-end="url(#fl)"/>
+</svg>
