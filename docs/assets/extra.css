@@ -710,6 +710,14 @@ mark {
     vertical-align: top;
 }
 
+/* Variante .compact : lignes du tableau resserrées, pour qu'il ne dépasse pas
+   la hauteur d'un court bloc code + console */
+.md-typeset .grid-aside.compact th,
+.md-typeset .grid-aside.compact td {
+    padding: 0.2em 1em;
+    line-height: 1.4;
+}
+
 @media screen and (max-width: 44.9375em) {
     .md-typeset .grid-aside {
         grid-template-columns: minmax(0, 1fr);

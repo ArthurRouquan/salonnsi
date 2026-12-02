@@ -12,11 +12,12 @@ icon: lucide/sprout
 * :lucide-circle-check:{ .done } [Jeu – Exécubot](https://execubot.fr)
 * :lucide-circle-check:{ .done } [TP Capytale – Répéter du code avec la boucle `#!py while`](https://capytale2.ac-paris.fr/web/c/c121-12730610/atr)
 * :lucide-circle-check:{ .done } [TP Capytale – Le paradoxe du duc de Toscane](https://capytale2.ac-paris.fr/web/c/2500-13124590/atr)
+* :lucide-circle:[TP Capytale – Le jeu des allumettes](https://capytale2.ac-paris.fr/web/c/dc7c-13317308/atr) (deux séances)
 ///
 
 ## Mémo Python
 
-L'instruction `#!py print` permet d'**afficher** des valeurs :
+`#!py print` permet d'**afficher** des valeurs :
 
 ```python
 print("Un cercle de rayon 7 a pour périmètre :")
@@ -54,24 +55,37 @@ J'ai 30 ans.
 
 ---
 
-Une boucle `#!py while` permet de **répéter** un bloc de code (décalé) **tant que** la condition est vraie :
+`#!py input` permet de **demander** une valeur à l'utilisateur (il tape au clavier puis appuie sur ++enter++) :
 
-//// html | div.grid-aside
+```python
+prenom = input("Comment t'appelles-tu ? ")
+age = int(input("Quel âge as-tu ? "))  # input renvoie du texte : int(...) le convertit en nombre
+print("Bonjour", prenom, "! L'an prochain, tu auras", age + 1, "ans.")
+```
+
+```console
+Comment t'appelles-tu ? Léa
+Quel âge as-tu ? 15
+Bonjour Léa ! L'an prochain, tu auras 16 ans.
+```
+
+---
+
+`#!py if` permet d'exécuter un bloc de code (décalé) **si** la condition est vraie :
+
+//// html | div.grid-aside.compact
 /// html | div
 ```python
-compteur = 0
-while compteur < 5:  # tant que ... on répète :
-    print(compteur)
-    compteur = compteur + 1
+age = 20
+if age >= 18:  # si ... alors :
+    print("Tu es majeur.")
+    print("Tu peux voter.")
 print("Fin !")
 ```
 
 ```console
-0
-1
-2
-3
-4
+Tu es majeur.
+Tu peux voter.
 Fin !
 ```
 ///
@@ -89,18 +103,41 @@ Fin !
 
 ---
 
-L'instruction `#!py if` permet d'exécuter un bloc de code (décalé) **si** la condition est vraie :
+Les conditions peuvent se combiner avec `#!py or` (ou) et `#!py and` (et) :
 
 ```python
-age = 20
-if age >= 18:  # si ... alors :
-    print("Tu es majeur.")
-    print("Tu peux voter.")
+note = 14
+if note >= 10 and note <= 20:  # les deux doivent être vraies
+    print("Tu as la moyenne.")
+
+jour = "samedi"
+if jour == "samedi" or jour == "dimanche":  # au moins une doit être vraie
+    print("C'est le week-end !")
+```
+
+```console
+Tu as la moyenne.
+C'est le week-end !
+```
+
+---
+
+Une boucle `#!py while` permet de **répéter** un bloc de code (décalé) **tant que** la condition est vraie :
+
+```python
+compteur = 0
+while compteur < 5:  # tant que ... on répète :
+    print(compteur)
+    compteur = compteur + 1
 print("Fin !")
 ```
 
 ```console
-Tu es majeur.
-Tu peux voter.
+0
+1
+2
+3
+4
 Fin !
 ```
+
