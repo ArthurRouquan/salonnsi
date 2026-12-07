@@ -376,3 +376,183 @@ document$.subscribe(function () {
         });
     });
 })();
+
+/* Schéma « couloir en pixels » (projets/pixelrun.md).
+   Usage : `/// html | div.schema-couloir[data-couloir="1,1,2,3,3,2,1,1" data-hauteur="7" data-taille="3"]`
+   Options : data-ajout="2"     défilement : avant / après pop(0) et append(2) ;
+             data-appels="oui"  un trait par appel à pyxel.line, et la liste des appels ;
+             data-joueur="2,4"  pixel du joueur (x, y).
+   Chaque case est un vrai pixel Pyxel : mur = couleur 4, couloir = 0, joueur = 7.
+   Sous l'écran, la liste couloir_y (y du haut du couloir), alignée sur les colonnes. */
+(function () {
+    var NS = 'http://www.w3.org/2000/svg';
+    var C = 24;                               // côté d'un pixel (px SVG)
+    var MUR = '#8b4852', COULOIR = '#000000', JOUEUR = '#eeeeee';
+    var POINTE = [10, 5];                     // pointe de flèche : longueur, largeur
+    var ML = 82, MT = 40, MB = 8;             // marges : gauche, haut, bas
+    var ECART_LISTE = 14;                     // entre l'écran et la liste
+    var compteur = 0;
+
+    function el(nom, attributs, parent) {
+        var e = document.createElementNS(NS, nom);
+        for (var cle in attributs) e.setAttribute(cle, attributs[cle]);
+        parent.appendChild(e);
+        return e;
+    }
+    function texte(contenu, attributs, parent) {
+        el('text', attributs, parent).textContent = contenu;
+    }
+    // Flèche de (x1, y1) à (x2, y2) : le trait s'arrête à la base de la pointe
+    function fleche(svg, id, classe, x1, y1, x2, y2) {
+        var ex = x2 - x1, ey = y2 - y1, l = Math.sqrt(ex * ex + ey * ey);
+        var k = (l - POINTE[0]) / l;
+        el('line', { x1: x1, y1: y1, x2: x1 + ex * k, y2: y1 + ey * k,
+            'class': classe, 'marker-end': 'url(#' + id + ')' }, svg);
+    }
+
+    // Un écran (pixels + repère) et sa liste ; (ox, oy) = coin haut gauche des pixels
+    function ecran(svg, idPointe, ox, oy, plafond, hauteur, taille, options) {
+        var largeur = plafond.length, w = largeur * C, h = hauteur * C;
+
+        // Repère : x vers la droite, y vers le bas
+        fleche(svg, idPointe, 'sc-axe', ox, oy - 24, ox + w + 8, oy - 24);
+        texte('x', { x: ox + w + 14, y: oy - 24, 'class': 'sc-nom-axe', 'dominant-baseline': 'central' }, svg);
+        fleche(svg, idPointe, 'sc-axe', ox - 30, oy, ox - 30, oy + h);
+        texte('y', { x: ox - 38, y: oy + h - 6, 'class': 'sc-nom-axe', 'text-anchor': 'end', 'dominant-baseline': 'central' }, svg);
+        for (var x = 0; x < largeur; x++) {
+            texte(x, { x: ox + x * C + C / 2, y: oy - 9, 'class': 'sc-num', 'text-anchor': 'middle' }, svg);
+        }
+        for (var y = 0; y < hauteur; y++) {
+            texte(y, { x: ox - 9, y: oy + y * C + C / 2, 'class': 'sc-num', 'text-anchor': 'end', 'dominant-baseline': 'central' }, svg);
+        }
+
+        // Pixels, dans un cadre aux coins arrondis
+        var idClip = 'sc-clip-' + (++compteur);
+        var clip = el('clipPath', { id: idClip }, svg);
+        el('rect', { x: ox, y: oy, width: w, height: h, rx: 5 }, clip);
+        var pixels = el('g', { 'clip-path': 'url(#' + idClip + ')' }, svg);
+        for (x = 0; x < largeur; x++) {
+            for (y = 0; y < hauteur; y++) {
+                var couleur = y >= plafond[x] && y < plafond[x] + taille ? COULOIR : MUR;
+                if (options.joueur && options.joueur[0] === x && options.joueur[1] === y) couleur = JOUEUR;
+                el('rect', { x: ox + x * C, y: oy + y * C, width: C, height: C, fill: couleur }, pixels);
+            }
+        }
+        // Grille : un trait clair entre deux pixels
+        for (x = 1; x < largeur; x++) {
+            el('line', { x1: ox + x * C, y1: oy, x2: ox + x * C, y2: oy + h, 'class': 'sc-grille' }, pixels);
+        }
+        for (y = 1; y < hauteur; y++) {
+            el('line', { x1: ox, y1: oy + y * C, x2: ox + w, y2: oy + y * C, 'class': 'sc-grille' }, pixels);
+        }
+
+        // La liste couloir_y, une case sous chaque colonne
+        var ly = oy + h + ECART_LISTE;
+        if (options.etiquette) {
+            texte('couloir_y', { x: ox - 9, y: ly + C / 2, 'class': 'sc-code', 'text-anchor': 'end', 'dominant-baseline': 'central' }, svg);
+        }
+        el('rect', { x: ox, y: ly, width: w, height: C, rx: 4, 'class': 'sc-liste' }, svg);
+        for (x = 0; x < largeur; x++) {
+            if (x > 0) el('line', { x1: ox + x * C, y1: ly, x2: ox + x * C, y2: ly + C, 'class': 'sc-separation' }, svg);
+            texte(plafond[x], { x: ox + x * C + C / 2, y: ly + C / 2, 'class': 'sc-code',
+                'text-anchor': 'middle', 'dominant-baseline': 'central' }, svg);
+        }
+
+        // Colonne mise en évidence (retirée ou ajoutée) : pixels + case de la liste
+        if (options.marque !== undefined) {
+            el('rect', { x: ox + options.marque * C - 3, y: oy - 3, width: C + 6, height: ly + C - oy + 6,
+                rx: 5, 'class': 'sc-marque ' + options.classeMarque }, svg);
+        }
+        return w;
+    }
+
+    // Un trait vertical par colonne (un appel à pyxel.line), et à droite la
+    // liste des appels ; survoler une colonne ou un appel met les deux en évidence
+    var LARGEUR_APPELS = 200;
+    function dessinerAppels(svg, plafond, taille) {
+        var w = plafond.length * C;
+        var hauteurLigne = Math.min(21, (svg.viewBox.baseVal.height - MT - MB) / plafond.length);
+        var tx = ML + w + 36;
+        var colonnes = [];
+        function activer(x, actif) {
+            colonnes[x].forEach(function (e) { e.classList.toggle('sc-actif', actif); });
+        }
+        plafond.forEach(function (p, x) {
+            var g = el('g', { 'class': 'sc-appel' }, svg);
+            var cx = ML + x * C + C / 2;
+            var y1 = MT + p * C + C / 2, y2 = MT + (p + taille - 1) * C + C / 2;
+            // zone de survol : toute la colonne
+            el('rect', { x: ML + x * C, y: MT, width: C, height: svg.viewBox.baseVal.height - MT - MB,
+                'class': 'sc-zone' }, g);
+            el('line', { x1: cx, y1: y1, x2: cx, y2: y2, 'class': 'sc-trait' }, g);
+            el('circle', { cx: cx, cy: y1, r: 3, 'class': 'sc-bout' }, g);
+            el('circle', { cx: cx, cy: y2, r: 3, 'class': 'sc-bout' }, g);
+            var t = el('text', { x: tx, y: MT + x * hauteurLigne + hauteurLigne / 2,
+                'class': 'sc-code sc-ligne-appel', 'dominant-baseline': 'central' }, svg);
+            t.textContent = 'pyxel.line(' + x + ', ' + p + ', ' + x + ', ' + (p + taille - 1) + ', 0)';
+            colonnes[x] = [g, t];
+            [g, t].forEach(function (e) {
+                e.addEventListener('pointerenter', function () { activer(x, true); });
+                e.addEventListener('pointerleave', function () { activer(x, false); });
+            });
+        });
+    }
+
+    function creer(conteneur) {
+        var plafond = conteneur.dataset.couloir.split(',').map(Number);
+        var hauteur = parseInt(conteneur.dataset.hauteur, 10);
+        var taille = parseInt(conteneur.dataset.taille, 10);
+        var joueur = conteneur.dataset.joueur ? conteneur.dataset.joueur.split(',').map(Number) : null;
+        var ajout = conteneur.dataset.ajout;
+
+        var appels = conteneur.dataset.appels !== undefined;
+
+        var largeurEcran = plafond.length * C;
+        var H = MT + hauteur * C + ECART_LISTE + C + MB;
+        var W = appels ? ML + largeurEcran + 24 + LARGEUR_APPELS
+            : ajout === undefined ? ML + largeurEcran + 24 : 2 * (ML + largeurEcran + 24) + 70;
+
+        var svg = document.createElementNS(NS, 'svg');
+        svg.setAttribute('viewBox', '0 0 ' + W + ' ' + H);
+        svg.setAttribute('width', W);
+        conteneur.appendChild(svg);
+
+        var idPointe = 'sc-pointe-' + (++compteur);
+        var defs = el('defs', {}, svg);
+        var marqueur = el('marker', { id: idPointe, viewBox: '0 0 ' + POINTE[0] + ' ' + POINTE[1],
+            refX: 0.5, refY: POINTE[1] / 2, markerUnits: 'userSpaceOnUse',
+            markerWidth: POINTE[0], markerHeight: POINTE[1], orient: 'auto' }, defs);
+        el('path', { d: 'M0,0 L' + POINTE[0] + ',' + (POINTE[1] / 2) + ' L0,' + POINTE[1] + ' Z',
+            'class': 'sc-pointe' }, marqueur);
+
+        if (appels) {
+            ecran(svg, idPointe, ML, MT, plafond, hauteur, taille, { etiquette: true });
+            dessinerAppels(svg, plafond, taille);
+            return;
+        }
+        if (ajout === undefined) {
+            ecran(svg, idPointe, ML, MT, plafond, hauteur, taille, { etiquette: true, joueur: joueur });
+            return;
+        }
+
+        // Défilement : avant, flèche, après
+        var apres = plafond.slice(1).concat([Number(ajout)]);
+        ecran(svg, idPointe, ML, MT, plafond, hauteur, taille,
+            { etiquette: true, marque: 0, classeMarque: 'sc-retire' });
+        var ox2 = W - 24 - largeurEcran;
+        ecran(svg, idPointe, ox2, MT, apres, hauteur, taille,
+            { marque: plafond.length - 1, classeMarque: 'sc-ajoute' });
+
+        var x1 = ML + largeurEcran + 24, x2 = ox2 - 44, ym = MT + hauteur * C / 2;
+        fleche(svg, idPointe, 'sc-transition', x1, ym, x2, ym);
+        texte('pop(0)', { x: (x1 + x2) / 2, y: ym - 12, 'class': 'sc-code sc-retire', 'text-anchor': 'middle' }, svg);
+        texte('append(' + ajout + ')', { x: (x1 + x2) / 2, y: ym + 22, 'class': 'sc-code sc-ajoute', 'text-anchor': 'middle' }, svg);
+    }
+
+    document$.subscribe(function () {
+        document.querySelectorAll('.schema-couloir:not([data-pret])').forEach(function (conteneur) {
+            conteneur.setAttribute('data-pret', '');
+            creer(conteneur);
+        });
+    });
+})();

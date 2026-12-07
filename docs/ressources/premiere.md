@@ -19,6 +19,7 @@ icon: lucide/flower-2
 ## Les structures de données
 
 /// html | div.check-list
-* :lucide-circle: [TP Capytale – Les listes (ou tableaux)](https://capytale2.ac-paris.fr/web/c/6f17-13052852/atr)
-* :lucide-circle: [TP Capytale – Un jeu de bataille automatique](https://capytale2.ac-paris.fr/web/c/aa03-13256824/atr) Un TP sur les listes optionnel, et un poil corsé, pour ceux qui ont terminé le précédent.
+* :lucide-circle-check:{ .done } [TP Capytale – Les listes (ou tableaux)](https://capytale2.ac-paris.fr/web/c/6f17-13052852/atr)
+* :lucide-circle: [TP Capytale – Un jeu de bataille automatique](https://capytale2.ac-paris.fr/web/c/aa03-13256824/atr) Un TP optionnel sur les listes, et un poil corsé, pour ceux qui ont terminé le précédent.
+* :lucide-circle: [Projet – Pixel Run](../projets/pixelrun.md) Un mini-jeu pour travailler sur les listes !
 ///

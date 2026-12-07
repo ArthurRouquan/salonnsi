@@ -144,6 +144,24 @@
     background-color: var(--md-typeset-table-color);
 }
 
+/* Dernière question : le trait s'arrête au bas du contenu, pas plus bas.
+   On retire l'espace sous le contenu (padding de la question, marge de son
+   dernier élément) et on le remet à l'extérieur, en marge : l'espace sous le
+   bloc ne change pas, et une question d'une seule ligne n'a pas de trait
+   (sa hauteur est plus petite que le numéro). */
+.md-typeset .sl-steps>ol>li:last-child {
+    padding-bottom: 0;
+    margin-bottom: 0.75rem;
+}
+
+.md-typeset .sl-steps>ol>li:last-child>:last-child {
+    margin-bottom: 0;
+}
+
+.md-typeset .sl-steps>ol>li:last-child::after {
+    bottom: 0;
+}
+
 /* remove background from code block buttons toolbar */
 .md-code__nav,
 :hover>.md-code__nav {
@@ -168,6 +186,18 @@
 /* Pixel art (captures Pyxel…) : agrandie sans flou, pixels nets */
 .pixel-img {
     image-rendering: pixelated;
+}
+
+/* Image dans un callout : même espace visible au-dessus et au-dessous.
+   Le paragraphe précédent a un interligne de 1.8 : on retire de la marge du
+   haut le vide sous ses lettres. */
+.md-typeset .admonition p:has(> img.callout-img) {
+    margin: .6em 0 1.2em;
+}
+
+.md-typeset img.callout-img {
+    margin-top: 0;
+    margin-bottom: 0;
 }
 
 /* Séparateur --- : même espace visible au-dessus et au-dessous.
@@ -532,6 +562,150 @@ mark {
     height: 2px;
     background-color: var(--sv-orange);
 }
+
+/* Schéma « couloir en pixels » (docs/assets/extra.js) */
+.md-typeset .schema-couloir {
+    --sc-rouge: var(--clr-red-a400);
+    --sc-vert: var(--clr-green-a700);
+    width: fit-content;
+    max-width: 100%;
+    margin: 1.2em auto;
+}
+
+.schema-couloir svg {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+.schema-couloir text {
+    font-family: var(--md-code-font-family), monospace;
+}
+
+.schema-couloir line {
+    stroke-linecap: round;
+}
+
+/* Numéros de lignes et de colonnes, axes */
+.schema-couloir .sc-num {
+    font-size: 11px;
+    fill: var(--md-default-fg-color--light);
+}
+
+.schema-couloir .sc-nom-axe {
+    font-size: 13px;
+    font-style: italic;
+    fill: var(--md-default-fg-color--light);
+}
+
+.schema-couloir .sc-axe {
+    stroke: var(--md-default-fg-color--lighter);
+    stroke-width: 1;
+}
+
+.schema-couloir .sc-pointe {
+    fill: var(--md-default-fg-color--lighter);
+}
+
+/* Grille entre les pixels */
+.schema-couloir .sc-grille {
+    stroke: rgba(255, 255, 255, .14);
+    stroke-width: 1;
+}
+
+/* La liste plafond */
+.schema-couloir .sc-liste {
+    fill: var(--md-code-bg-color);
+    stroke: var(--md-default-fg-color--lighter);
+    stroke-width: 1;
+}
+
+.schema-couloir .sc-separation {
+    stroke: var(--md-default-fg-color--lightest);
+    stroke-width: 1;
+}
+
+.schema-couloir .sc-code {
+    font-size: 12px;
+    fill: var(--md-code-fg-color);
+}
+
+/* Défilement : colonne retirée (rouge), colonne ajoutée (vert) */
+.schema-couloir .sc-marque {
+    fill: none;
+    stroke-width: 1.5;
+    stroke-dasharray: 4 3;
+}
+
+.schema-couloir .sc-marque.sc-retire {
+    stroke: var(--sc-rouge);
+}
+
+.schema-couloir .sc-marque.sc-ajoute {
+    stroke: var(--sc-vert);
+}
+
+.schema-couloir text.sc-retire {
+    fill: var(--sc-rouge);
+}
+
+.schema-couloir text.sc-ajoute {
+    fill: var(--sc-vert);
+}
+
+.schema-couloir .sc-transition {
+    stroke: var(--md-default-fg-color--lighter);
+    stroke-width: 1.5;
+}
+
+/* Appels à pyxel.line : un trait par colonne */
+.md-typeset .schema-couloir {
+    --sc-trait: var(--clr-light-blue-a400);
+    --sc-actif: var(--clr-orange-a400);
+}
+
+.schema-couloir .sc-zone {
+    fill: transparent;
+}
+
+.schema-couloir .sc-trait {
+    stroke: var(--sc-trait);
+    stroke-width: 3;
+}
+
+.schema-couloir .sc-bout {
+    fill: var(--sc-trait);
+}
+
+.schema-couloir .sc-appel.sc-actif .sc-trait {
+    stroke: var(--sc-actif);
+}
+
+.schema-couloir .sc-appel.sc-actif .sc-bout {
+    fill: var(--sc-actif);
+}
+
+.schema-couloir .sc-ligne-appel {
+    cursor: default;
+}
+
+.schema-couloir .sc-ligne-appel.sc-actif {
+    fill: var(--sc-actif);
+    font-weight: 700;
+}
+
+/* Petits carrés de couleur Pyxel dans le texte : <span class="px px-mur"></span> */
+.md-typeset .px {
+    display: inline-block;
+    width: .9em;
+    height: .9em;
+    vertical-align: -.1em;
+    border-radius: .15em;
+}
+
+.md-typeset .px-mur { background-color: #8b4852; }
+.md-typeset .px-couloir { background-color: #000000; }
+.md-typeset .px-joueur { background-color: #eeeeee; }
 
 /* ---------- Diagrammes Mermaid : couleurs du site ---------- */
 
@@ -1124,4 +1298,12 @@ mark {
 .md-typeset .memo-tableaux table:not([class]) {
     margin: 0;
     padding: 0;
+}
+
+/* Formules en ligne ($x$, $(0, 0)$…) : sans interligne propre. Sinon, la
+   formule (un peu plus grande que le texte) reprend l'interligne du paragraphe
+   et écarte la ligne de ses voisines. Sa hauteur réelle (fraction…) compte
+   toujours. */
+.md-typeset mjx-container[jax="CHTML"]:not([display="true"]) {
+    line-height: 0 !important;
 }
