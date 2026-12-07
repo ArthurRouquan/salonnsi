@@ -47,8 +47,10 @@ icon: lucide/tree-pine
 ## Structures de données linéaires
 
 /// html | div.check-list
-* :lucide-circle: [TP Capytale – Dernier arrivé, premier servi (piles)](https://capytale2.ac-paris.fr/web/c/7c96-13219161/atr) Les éléments s'empilent comme des assiettes : le dernier posé est le premier retiré.
+* :lucide-circle-check:{ .done } [TP Capytale – Dernier arrivé, premier servi (piles)](https://capytale2.ac-paris.fr/web/c/7c96-13219161/atr) Les éléments s'empilent comme des assiettes.
 * :lucide-circle: [TP Capytale – Les listes chaînées](https://capytale2.ac-paris.fr/web/c/46a1-13264235/atr) Les éléments ne sont plus côte à côte en mémoire, chacun indique où trouver le suivant en mémoire.
+* :lucide-circle: [TP Capytale – Salut les files !](https://capytale2.ac-paris.fr/web/c/7977-13422645/atr) Les éléments font la queue comme à la caisse d'un supermarché.
+
 
 ///
 
