@@ -162,6 +162,14 @@
     bottom: 0;
 }
 
+/* Annotation ouverte : le bloc de code passe au-dessus du contenu qui suit.
+   Sans cela, les éléments positionnés placés après (ex. questions .sl-steps,
+   en position: relative) sont peints par-dessus la bulle. */
+.md-typeset .highlight:has(.md-tooltip--active) {
+    position: relative;
+    z-index: 3;
+}
+
 /* remove background from code block buttons toolbar */
 .md-code__nav,
 :hover>.md-code__nav {
