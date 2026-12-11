@@ -1028,7 +1028,12 @@ mark {
     border: .05rem solid var(--code-border-color);
     border-radius: .5rem;
     overflow: hidden;
+    /* largeurs fixées par le <colgroup> : colonnes alignées d'un tableau à l'autre */
+    table-layout: fixed;
 }
+.md-typeset table.annales col.c-centre { width: 1.5rem; }
+.md-typeset table.annales col.c-jour   { width: 2rem; }
+.md-typeset table.annales col.c-themes { width: 45%; }
 .md-typeset table.annales th {
     padding: .4rem .6rem;
     font-size: .6rem;
@@ -1314,4 +1319,62 @@ mark {
    toujours. */
 .md-typeset mjx-container[jax="CHTML"]:not([display="true"]) {
     line-height: 0 !important;
+}
+
+/* ---------- Graphique des thèmes des annales : /// html | div.themes-annales ---------- */
+.md-typeset .themes-annales {
+    --ta-sd: #448aff;
+    --ta-bdd: #ff9100;
+    --ta-arch: #00a88f;
+    --ta-prog: #7c4dff;
+    --ta-algo: #e91e63;
+    margin: .8em 0 1.2em;
+    padding: .6rem .8rem .5rem;
+    border: 1px solid var(--md-default-fg-color--lightest);
+    border-radius: .4rem;
+    background-color: var(--md-default-bg-color);
+}
+/* en sombre, orange un cran plus foncé (bande de luminosité validée) */
+[data-md-color-scheme="slate"] .md-typeset .themes-annales { --ta-bdd: #dc7a00; }
+.md-typeset .themes-annales .ta-titre { margin: 0 0 .4em; font-size: .7rem; font-weight: 600; }
+.md-typeset .themes-annales .ta-filtres { display: flex; flex-wrap: wrap; gap: .3rem; margin: 0 0 .5rem; }
+.md-typeset .themes-annales .ta-filtres button {
+    padding: .1rem .6rem;
+    font-size: .6rem;
+    border: .05rem solid var(--md-default-fg-color--lightest);
+    border-radius: 1em;
+    color: var(--md-default-fg-color--light);
+    cursor: pointer;
+}
+.md-typeset .themes-annales .ta-filtres button:hover { color: var(--md-default-fg-color); }
+.md-typeset .themes-annales .ta-filtres button[aria-pressed="true"] {
+    color: var(--md-default-bg-color);
+    background: var(--md-default-fg-color--light);
+    border-color: transparent;
+}
+.md-typeset .themes-annales .ta-zone { position: relative; }
+.md-typeset .themes-annales svg { display: block; overflow: visible; }
+.themes-annales .ta-grille { stroke: var(--md-default-fg-color--lightest); stroke-width: 1; }
+.themes-annales .ta-axe { font-size: 10px; fill: var(--md-default-fg-color--light); }
+.themes-annales .ta-nom { font-size: 11.5px; fill: var(--md-default-fg-color); }
+.themes-annales .ta-valeur { font-size: 10.5px; fill: var(--md-default-fg-color--light); font-variant-numeric: tabular-nums; }
+.themes-annales .ta-cible { fill: transparent; }
+.themes-annales .ta-ligne:hover .ta-cible { fill: var(--md-default-fg-color--lightest); fill-opacity: .35; }
+.themes-annales .ta-barre.sd   { fill: var(--ta-sd); }
+.themes-annales .ta-barre.bdd  { fill: var(--ta-bdd); }
+.themes-annales .ta-barre.arch { fill: var(--ta-arch); }
+.themes-annales .ta-barre.prog { fill: var(--ta-prog); }
+.themes-annales .ta-barre.algo { fill: var(--ta-algo); }
+.md-typeset .themes-annales .ta-bulle {
+    position: absolute;
+    z-index: 2;
+    padding: .2rem .5rem;
+    font-size: .6rem;
+    white-space: nowrap;
+    pointer-events: none;
+    color: var(--md-default-fg-color);
+    background: var(--md-default-bg-color);
+    border: .05rem solid var(--md-default-fg-color--lightest);
+    border-radius: .3rem;
+    box-shadow: 0 .1rem .4rem rgba(0, 0, 0, .12);
 }

@@ -556,3 +556,208 @@ document$.subscribe(function () {
         });
     });
 })();
+
+/* Graphique « thèmes les plus fréquents » (annales/index.md) : bloc
+   `/// html | div.themes-annales`. Les données sont lues dans les tableaux
+   table.annales de la page : un sujet = une case td.jour, ses thèmes = les
+   étiquettes code.tag de ses lignes ; l'année vient du titre « Sujets AAAA »
+   qui précède le tableau. On affiche, pour chaque thème, la part des sujets
+   qui le contiennent dans au moins un exercice. */
+(function () {
+    var NS = 'http://www.w3.org/2000/svg';
+    var DOMAINES = ['sd', 'bdd', 'arch', 'prog', 'algo'];
+
+    function el(nom, attrs, parent) {
+        var e = document.createElementNS(NS, nom);
+        for (var k in attrs) e.setAttribute(k, attrs[k]);
+        if (parent) parent.appendChild(e);
+        return e;
+    }
+
+    function lireSujets() {
+        var sujets = [];
+        document.querySelectorAll('.md-typeset table.annales').forEach(function (table) {
+            var titre = table.closest('.annales-table') || table;
+            var annee = '';
+            for (var n = titre.previousElementSibling; n; n = n.previousElementSibling) {
+                var m = /^H[1-3]$/.test(n.tagName) && n.textContent.match(/\b(20\d\d)\b/);
+                if (m) { annee = m[1]; break; }
+            }
+            var courant = null;
+            table.querySelectorAll('tbody tr').forEach(function (tr) {
+                if (tr.querySelector('td.jour')) {
+                    courant = { annee: annee, themes: {} };
+                    sujets.push(courant);
+                }
+                if (!courant) return;
+                tr.querySelectorAll('code.tag').forEach(function (tag) {
+                    var dom = DOMAINES.filter(function (d) { return tag.classList.contains(d); })[0] || 'sd';
+                    courant.themes[tag.textContent.trim()] = dom;
+                });
+            });
+        });
+        return sujets;
+    }
+
+    function creer(bloc) {
+        var sujets = lireSujets();
+        if (!sujets.length) return;
+        var annees = [];
+        sujets.forEach(function (s) { if (s.annee && annees.indexOf(s.annee) < 0) annees.push(s.annee); });
+        annees.sort().reverse();
+
+        var titre = document.createElement('p');
+        titre.className = 'ta-titre';
+        var filtres = document.createElement('div');
+        filtres.className = 'ta-filtres';
+        filtres.setAttribute('role', 'group');
+        filtres.setAttribute('aria-label', 'Année des sujets');
+        var zone = document.createElement('div');
+        zone.className = 'ta-zone';
+        var bulle = document.createElement('div');
+        bulle.className = 'ta-bulle';
+        bulle.hidden = true;
+        // titre en tête, puis la légende des domaines déjà présente dans le bloc
+        bloc.prepend(titre);
+        bloc.append(filtres, zone);
+        zone.appendChild(bulle);
+
+        var choix = 'tous';
+        [['tous', 'Toutes les années']].concat(annees.map(function (a) { return [a, a]; }))
+            .forEach(function (c) {
+                var b = document.createElement('button');
+                b.type = 'button';
+                b.textContent = c[1];
+                b.dataset.annee = c[0];
+                b.addEventListener('click', function () { if (choix !== c[0]) { choix = c[0]; maj(true); } });
+                filtres.appendChild(b);
+            });
+
+        function compter(annee) {
+            var choisis = sujets.filter(function (s) { return annee === 'tous' || s.annee === annee; });
+            var n = {}, dom = {};
+            choisis.forEach(function (s) {
+                for (var t in s.themes) { n[t] = (n[t] || 0) + 1; dom[t] = s.themes[t]; }
+            });
+            return { total: choisis.length, n: n, dom: dom };
+        }
+
+        // ordre fixe des thèmes : fréquence sur toutes les années ; changer
+        // d'année ne fait que redimensionner les barres
+        var global = compter('tous');
+        var ordre = Object.keys(global.n).sort(function (a, b) {
+            return global.n[b] - global.n[a] || a.localeCompare(b, 'fr');
+        });
+        var lignes = [], svg = null, L = 0, largeur = 0;
+        var gauche = 128, droite = 44, haut = 18, pas = 15, ep = 9;
+        var stats = global;
+        var animation = null, garde = null;
+        var reduit = window.matchMedia('(prefers-reduced-motion: reduce)');
+
+        function cheminBarre(cy, w) {
+            if (w <= 0) return '';
+            var r = Math.min(4, w / 2), x0 = gauche, x1 = gauche + w, y0 = cy - ep / 2, y1 = cy + ep / 2;
+            // départ droit sur l'axe, bout arrondi (4 px) côté valeur
+            return 'M' + x0 + ',' + y0 + 'H' + (x1 - r) + 'Q' + x1 + ',' + y0 + ' ' + x1 + ',' + (y0 + r)
+                + 'V' + (y1 - r) + 'Q' + x1 + ',' + y1 + ' ' + (x1 - r) + ',' + y1 + 'H' + x0 + 'Z';
+        }
+
+        function placer(l, pct, enCours) {
+            // le minimum de 2 px ne vaut qu'à l'arrêt : en cours d'animation la barre suit pct sans palier
+            var w = enCours ? largeur * pct : pct > 0 ? Math.max(2, largeur * pct) : 0;
+            l.pct = pct;
+            l.barre.setAttribute('d', cheminBarre(l.cy, w));
+            l.valeur.setAttribute('x', gauche + w + 6);
+        }
+
+        function construire() {
+            if (svg) svg.remove();
+            L = zone.clientWidth || 600;
+            largeur = Math.max(80, L - gauche - droite);
+            var H = haut + ordre.length * pas + 4;
+            svg = el('svg', { width: L, height: H, viewBox: '0 0 ' + L + ' ' + H, role: 'img' });
+            zone.insertBefore(svg, bulle);
+            [0, 25, 50, 75, 100].forEach(function (p) {
+                var x = gauche + largeur * p / 100;
+                el('line', { x1: x, x2: x, y1: haut - 4, y2: H, class: 'ta-grille' }, svg);
+                el('text', { x: x, y: haut - 7, class: 'ta-axe', 'text-anchor': 'middle' }, svg).textContent = p + ' %';
+            });
+            lignes = ordre.map(function (theme, i) {
+                var y = haut + i * pas;
+                var l = { theme: theme, y: y, cy: y + pas / 2, pct: 0 };
+                var g = el('g', { class: 'ta-ligne' }, svg);
+                el('rect', { x: 0, y: y, width: L, height: pas, class: 'ta-cible' }, g);
+                el('text', { x: gauche - 8, y: l.cy, class: 'ta-nom', 'text-anchor': 'end', 'dominant-baseline': 'central' }, g)
+                    .textContent = theme;
+                l.barre = el('path', { class: 'ta-barre ' + global.dom[theme] }, g);
+                l.valeur = el('text', { y: l.cy, class: 'ta-valeur', 'dominant-baseline': 'central' }, g);
+                g.addEventListener('pointerenter', function () { montrer(l); });
+                g.addEventListener('pointerleave', function () { bulle.hidden = true; });
+                return l;
+            });
+            maj(false);
+        }
+
+        function montrer(l) {
+            var n = stats.n[l.theme] || 0, pct = n / stats.total;
+            bulle.innerHTML = '';
+            var b = document.createElement('strong');
+            b.textContent = l.theme;
+            bulle.append(b, document.createTextNode(' : ' + n + ' sujet' + (n > 1 ? 's' : '')
+                + ' sur ' + stats.total + ' (' + Math.round(pct * 100) + ' %)'));
+            bulle.hidden = false;
+            var x1 = gauche + largeur * pct;
+            bulle.style.left = Math.max(4, Math.min(x1 + 8, L - bulle.offsetWidth - 4)) + 'px';
+            bulle.style.top = (l.y - bulle.offsetHeight - 2 < 0 ? l.y + pas + 2 : l.y - bulle.offsetHeight - 2) + 'px';
+        }
+
+        function maj(anime) {
+            filtres.querySelectorAll('button').forEach(function (b) {
+                b.setAttribute('aria-pressed', b.dataset.annee === choix);
+            });
+            stats = compter(choix);
+            titre.textContent = 'Part des sujets abordant chaque thème (' + stats.total + ' sujets)';
+            svg.setAttribute('aria-label', titre.textContent);
+            bulle.hidden = true;
+            var depart = lignes.map(function (l) { return l.pct; });
+            var cible = lignes.map(function (l) { return (stats.n[l.theme] || 0) / stats.total; });
+            lignes.forEach(function (l, i) {
+                l.valeur.textContent = Math.round(cible[i] * 100) + ' %';
+            });
+            if (animation) cancelAnimationFrame(animation);
+            clearTimeout(garde);
+            if (!anime || reduit.matches) {
+                lignes.forEach(function (l, i) { placer(l, cible[i]); });
+                return;
+            }
+            var t0 = null, duree = 300;
+            function pas_(t) {
+                if (t0 === null) t0 = t;
+                var k = Math.min(1, (t - t0) / duree);
+                k = 1 - Math.pow(1 - k, 3);  // décélération
+                lignes.forEach(function (l, i) { placer(l, depart[i] + (cible[i] - depart[i]) * k, k < 1); });
+                animation = k < 1 ? requestAnimationFrame(pas_) : null;
+            }
+            animation = requestAnimationFrame(pas_);
+            // si l'animation ne tourne pas (onglet masqué…), on pose l'état final
+            garde = setTimeout(function () {
+                if (animation) cancelAnimationFrame(animation);
+                animation = null;
+                lignes.forEach(function (l, i) { placer(l, cible[i]); });
+            }, duree + 100);
+        }
+
+        construire();
+        var larg = zone.clientWidth;
+        new ResizeObserver(function () {
+            if (zone.clientWidth !== larg) { larg = zone.clientWidth; construire(); }
+        }).observe(zone);
+    }
+
+    document$.subscribe(function () {
+        document.querySelectorAll('.themes-annales:not([data-pret])').forEach(function (bloc) {
+            bloc.setAttribute('data-pret', '');
+            creer(bloc);
+        });
+    });
+})();
