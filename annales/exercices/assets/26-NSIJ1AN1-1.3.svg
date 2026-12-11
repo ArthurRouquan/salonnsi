@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="186" viewBox="0 0 500 186" style="background: transparent; color-scheme: light dark;">
+<style>
+.t { font-family: Inter, Helvetica, Arial, sans-serif; font-size: 13px; fill: light-dark(#000000, #ffffff); }
+.m { font-family: 'Fira Code', Menlo, Consolas, monospace; font-size: 12px; fill: light-dark(#000000, #ffffff); }
+.s { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; }
+.d { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; stroke-dasharray: 4 3; }
+.f { fill: light-dark(#000000, #ffffff); }
+.b { font-weight: 700; }
+.c { text-anchor: middle; }
+.r { text-anchor: end; }
+</style>
+
+<line x1="300" y1="32" x2="130" y2="83" class="s"/>
+<line x1="300" y1="32" x2="200" y2="83" class="s"/>
+<line x1="300" y1="32" x2="470" y2="83" class="s"/>
+<line x1="300" y1="32" x2="335" y2="83" class="d"/>
+<line x1="130" y1="107" x2="130" y2="158" class="s"/>
+<line x1="130" y1="107" x2="200" y2="158" class="s"/>
+<line x1="130" y1="107" x2="265" y2="158" class="d"/>
+<rect x="283.0" y="8.0" width="34" height="24" rx="4" class="s"/>
+<text x="300.0" y="20.0" class="m c" dominant-baseline="central" >-1</text>
+<rect x="113.0" y="83.0" width="34" height="24" rx="4" class="s"/>
+<text x="130.0" y="95.0" class="m c" dominant-baseline="central" >0</text>
+<rect x="183.0" y="83.0" width="34" height="24" rx="4" class="s"/>
+<text x="200.0" y="95.0" class="m c" dominant-baseline="central" >1</text>
+<rect x="453.0" y="83.0" width="34" height="24" rx="4" class="s"/>
+<text x="470.0" y="95.0" class="m c" dominant-baseline="central" >6</text>
+<rect x="113.0" y="158.0" width="34" height="24" rx="4" class="s"/>
+<text x="130.0" y="170.0" class="m c" dominant-baseline="central" >0</text>
+<rect x="183.0" y="158.0" width="34" height="24" rx="4" class="s"/>
+<text x="200.0" y="170.0" class="m c" dominant-baseline="central" >1</text>
+<text x="335.0" y="95.0" class="t c" dominant-baseline="central" >…</text>
+<text x="265.0" y="170.0" class="t c" dominant-baseline="central" >…</text>
+<text x="10.0" y="95.0" class="t" dominant-baseline="central" >Joueur 1</text>
+<text x="10.0" y="170.0" class="t" dominant-baseline="central" >Joueur 2</text>
+<text x="10.0" y="20.0" class="t" dominant-baseline="central" >Racine</text>
+</svg>
