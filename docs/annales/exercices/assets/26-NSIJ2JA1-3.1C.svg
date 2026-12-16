@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="140" height="85" viewBox="0 0 140 85" style="background: transparent; color-scheme: light dark;">
+<style>
+.t { font-family: Inter, Helvetica, Arial, sans-serif; font-size: 13px; fill: light-dark(#000000, #ffffff); }
+.m { font-family: 'Fira Code', Menlo, Consolas, monospace; font-size: 12px; fill: light-dark(#000000, #ffffff); }
+.s { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; }
+.d { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; stroke-dasharray: 4 3; }
+.f { fill: light-dark(#000000, #ffffff); }
+.g { fill: light-dark(#d9d9d9, #444444); }
+.b { font-weight: 700; }
+.i { font-style: italic; }
+.c { text-anchor: middle; }
+.r { text-anchor: end; }
+</style>
+<defs><marker id="fl" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="6" refX="0" refY="3.0" orient="auto"><path d="M0,0 L11,3.0 L0,6 Z" style="fill: light-dark(#000000, #ffffff);"/></marker><marker id="flr" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="6" refX="11" refY="3.0" orient="auto"><path d="M11,0 L0,3.0 L11,6 Z" style="fill: light-dark(#000000, #ffffff);"/></marker></defs>
+<circle cx="70" cy="70" r="3.5" class="f"/>
+<text x="62.0" y="70.0" class="t r" dominant-baseline="central" >départ</text>
+<line x1="73.0" y1="70.0" x2="109.0" y2="70.0" class="s" marker-end="url(#fl)"/>
+<line x1="120.0" y1="67.0" x2="120.0" y2="31.0" class="s" marker-end="url(#fl)"/>
+<line x1="117.0" y1="20.0" x2="81.0" y2="20.0" class="s" marker-end="url(#fl)"/>
+<line x1="70.0" y1="23.0" x2="70.0" y2="59.0" class="s" marker-end="url(#fl)"/>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="110" viewBox="0 0 420 110" style="background: transparent; color-scheme: light dark;">
+<style>
+.t { font-family: Inter, Helvetica, Arial, sans-serif; font-size: 13px; fill: light-dark(#000000, #ffffff); }
+.m { font-family: 'Fira Code', Menlo, Consolas, monospace; font-size: 12px; fill: light-dark(#000000, #ffffff); }
+.s { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; }
+.d { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; stroke-dasharray: 4 3; }
+.f { fill: light-dark(#000000, #ffffff); }
+.g { fill: light-dark(#d9d9d9, #444444); }
+.b { font-weight: 700; }
+.i { font-style: italic; }
+.c { text-anchor: middle; }
+.r { text-anchor: end; }
+</style>
+<defs><marker id="fl" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="6" refX="0" refY="3.0" orient="auto"><path d="M0,0 L11,3.0 L0,6 Z" style="fill: light-dark(#000000, #ffffff);"/></marker><marker id="flr" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="6" refX="11" refY="3.0" orient="auto"><path d="M11,0 L0,3.0 L11,6 Z" style="fill: light-dark(#000000, #ffffff);"/></marker></defs>
+<rect x="150.0" y="10.0" width="30.0" height="30.0" rx="0" class="s"/>
+<circle cx="165.0" cy="25.0" r="7" class="d"/>
+<rect x="180.0" y="10.0" width="30.0" height="30.0" rx="0" class="s"/>
+<circle cx="195.0" cy="25.0" r="7" class="f"/>
+<rect x="210.0" y="10.0" width="30.0" height="30.0" rx="0" class="s"/>
+<circle cx="225.0" cy="25.0" r="7" class="f"/>
+<rect x="240.0" y="10.0" width="30.0" height="30.0" rx="0" class="s"/>
+<circle cx="255.0" cy="25.0" r="7" class="f"/>
+<text x="130.0" y="25.0" class="t r c" dominant-baseline="central" >état initial</text>
+<rect x="30.0" y="70.0" width="30.0" height="30.0" rx="0" class="s"/>
+<circle cx="45.0" cy="85.0" r="7" class="f"/>
+<rect x="60.0" y="70.0" width="30.0" height="30.0" rx="0" class="s"/>
+<circle cx="75.0" cy="85.0" r="7" class="f"/>
+<rect x="90.0" y="70.0" width="30.0" height="30.0" rx="0" class="s"/>
+<circle cx="105.0" cy="85.0" r="7" class="f"/>
+<rect x="120.0" y="70.0" width="30.0" height="30.0" rx="0" class="s"/>
+<circle cx="135.0" cy="85.0" r="7" class="f"/>
+<rect x="270.0" y="70.0" width="30.0" height="30.0" rx="0" class="s"/>
+<circle cx="285.0" cy="85.0" r="7" class="d"/>
+<rect x="300.0" y="70.0" width="30.0" height="30.0" rx="0" class="s"/>
+<circle cx="315.0" cy="85.0" r="7" class="f"/>
+<rect x="330.0" y="70.0" width="30.0" height="30.0" rx="0" class="s"/>
+<circle cx="345.0" cy="85.0" r="7" class="d"/>
+<rect x="360.0" y="70.0" width="30.0" height="30.0" rx="0" class="s"/>
+<circle cx="375.0" cy="85.0" r="7" class="f"/>
+<line x1="190.0" y1="42.0" x2="120.5" y2="64.6" class="s" marker-end="url(#fl)"/>
+<line x1="250.0" y1="42.0" x2="319.5" y2="64.6" class="s" marker-end="url(#fl)"/>
+<text x="120.0" y="48.0" class="t i r c" dominant-baseline="central" >case 1</text>
+<text x="300.0" y="48.0" class="t i l c" dominant-baseline="central" >case 3</text>
+</svg>

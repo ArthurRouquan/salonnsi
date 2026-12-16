@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="160" viewBox="0 0 740 160" style="background: transparent; color-scheme: light dark;">
+<style>
+.t { font-family: Inter, Helvetica, Arial, sans-serif; font-size: 13px; fill: light-dark(#000000, #ffffff); }
+.m { font-family: 'Fira Code', Menlo, Consolas, monospace; font-size: 12px; fill: light-dark(#000000, #ffffff); }
+.s { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; }
+.d { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; stroke-dasharray: 4 3; }
+.f { fill: light-dark(#000000, #ffffff); }
+.g { fill: light-dark(#d9d9d9, #444444); }
+.b { font-weight: 700; }
+.i { font-style: italic; }
+.c { text-anchor: middle; }
+.r { text-anchor: end; }
+</style>
+<defs><marker id="fl" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="6" refX="0" refY="3.0" orient="auto"><path d="M0,0 L11,3.0 L0,6 Z" style="fill: light-dark(#000000, #ffffff);"/></marker><marker id="flr" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="6" refX="11" refY="3.0" orient="auto"><path d="M11,0 L0,3.0 L11,6 Z" style="fill: light-dark(#000000, #ffffff);"/></marker></defs>
+<text x="370.0" y="14.0" class="m c" dominant-baseline="central" >67</text>
+<path d="M370,26 C370,50 50,40 50,62" class="s"/>
+<rect x="8.0" y="62.0" width="84.0" height="52.0" rx="6" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="80" y="76" class="m r" dominant-baseline="central" style="font-size: 10px;">001000011</text>
+<text x="80" y="89" class="m r" dominant-baseline="central" style="font-size: 10px;">⊕ 111000000</text>
+<line x1="14.0" y1="96.0" x2="86.0" y2="96.0" class="s"/>
+<text x="80" y="104" class="m r" dominant-baseline="central" style="font-size: 10px;">= 110000011</text>
+<line x1="50.0" y1="114.0" x2="50.0" y2="123.0" class="s" marker-end="url(#fl)"/>
+<text x="50.0" y="148.0" class="m b c" dominant-baseline="central" >387</text>
+<path d="M370,26 C370,50 141,40 141,62" class="s"/>
+<rect x="99.0" y="62.0" width="84.0" height="52.0" rx="6" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="171" y="76" class="m r" dominant-baseline="central" style="font-size: 10px;">001000011</text>
+<text x="171" y="89" class="m r" dominant-baseline="central" style="font-size: 10px;">⊕ 000111000</text>
+<line x1="105.0" y1="96.0" x2="177.0" y2="96.0" class="s"/>
+<text x="171" y="104" class="m r" dominant-baseline="central" style="font-size: 10px;">= 001111011</text>
+<line x1="141.0" y1="114.0" x2="141.0" y2="123.0" class="s" marker-end="url(#fl)"/>
+<text x="141.0" y="148.0" class="m b c" dominant-baseline="central" >123</text>
+<path d="M370,26 C370,50 232,40 232,62" class="s"/>
+<rect x="190.0" y="62.0" width="84.0" height="52.0" rx="6" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="262" y="76" class="m r" dominant-baseline="central" style="font-size: 10px;">001000011</text>
+<text x="262" y="89" class="m r" dominant-baseline="central" style="font-size: 10px;">⊕ 000000111</text>
+<line x1="196.0" y1="96.0" x2="268.0" y2="96.0" class="s"/>
+<text x="262" y="104" class="m r" dominant-baseline="central" style="font-size: 10px;">= 001000100</text>
+<line x1="232.0" y1="114.0" x2="232.0" y2="123.0" class="s" marker-end="url(#fl)"/>
+<text x="232.0" y="148.0" class="m b c" dominant-baseline="central" >68</text>
+<path d="M370,26 C370,50 323,40 323,62" class="s"/>
+<rect x="281.0" y="62.0" width="84.0" height="52.0" rx="6" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="353" y="76" class="m r" dominant-baseline="central" style="font-size: 10px;">001000011</text>
+<text x="353" y="89" class="m r" dominant-baseline="central" style="font-size: 10px;">⊕ 100100100</text>
+<line x1="287.0" y1="96.0" x2="359.0" y2="96.0" class="s"/>
+<text x="353" y="104" class="m r" dominant-baseline="central" style="font-size: 10px;">= 101100111</text>
+<line x1="323.0" y1="114.0" x2="323.0" y2="123.0" class="s" marker-end="url(#fl)"/>
+<text x="323.0" y="148.0" class="m b c" dominant-baseline="central" >359</text>
+<path d="M370,26 C370,50 414,40 414,62" class="s"/>
+<rect x="372.0" y="62.0" width="84.0" height="52.0" rx="6" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="444" y="76" class="m r" dominant-baseline="central" style="font-size: 10px;">001000011</text>
+<text x="444" y="89" class="m r" dominant-baseline="central" style="font-size: 10px;">⊕ 010010010</text>
+<line x1="378.0" y1="96.0" x2="450.0" y2="96.0" class="s"/>
+<text x="444" y="104" class="m r" dominant-baseline="central" style="font-size: 10px;">= 011010001</text>
+<line x1="414.0" y1="114.0" x2="414.0" y2="123.0" class="s" marker-end="url(#fl)"/>
+<text x="414.0" y="148.0" class="m b c" dominant-baseline="central" >209</text>
+<path d="M370,26 C370,50 505,40 505,62" class="s"/>
+<rect x="463.0" y="62.0" width="84.0" height="52.0" rx="6" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="535" y="76" class="m r" dominant-baseline="central" style="font-size: 10px;">001000011</text>
+<text x="535" y="89" class="m r" dominant-baseline="central" style="font-size: 10px;">⊕ 001001001</text>
+<line x1="469.0" y1="96.0" x2="541.0" y2="96.0" class="s"/>
+<text x="535" y="104" class="m r" dominant-baseline="central" style="font-size: 10px;">= 000001010</text>
+<line x1="505.0" y1="114.0" x2="505.0" y2="123.0" class="s" marker-end="url(#fl)"/>
+<text x="505.0" y="148.0" class="m b c" dominant-baseline="central" >10</text>
+<path d="M370,26 C370,50 596,40 596,62" class="s"/>
+<rect x="554.0" y="62.0" width="84.0" height="52.0" rx="6" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="626" y="76" class="m r" dominant-baseline="central" style="font-size: 10px;">001000011</text>
+<text x="626" y="89" class="m r" dominant-baseline="central" style="font-size: 10px;">⊕ 100010001</text>
+<line x1="560.0" y1="96.0" x2="632.0" y2="96.0" class="s"/>
+<text x="626" y="104" class="m r" dominant-baseline="central" style="font-size: 10px;">= 101010010</text>
+<line x1="596.0" y1="114.0" x2="596.0" y2="123.0" class="s" marker-end="url(#fl)"/>
+<text x="596.0" y="148.0" class="m b c" dominant-baseline="central" >338</text>
+<path d="M370,26 C370,50 687,40 687,62" class="s"/>
+<rect x="645.0" y="62.0" width="84.0" height="52.0" rx="6" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="717" y="76" class="m r" dominant-baseline="central" style="font-size: 10px;">001000011</text>
+<text x="717" y="89" class="m r" dominant-baseline="central" style="font-size: 10px;">⊕ 001010100</text>
+<line x1="651.0" y1="96.0" x2="723.0" y2="96.0" class="s"/>
+<text x="717" y="104" class="m r" dominant-baseline="central" style="font-size: 10px;">= 000010111</text>
+<line x1="687.0" y1="114.0" x2="687.0" y2="123.0" class="s" marker-end="url(#fl)"/>
+<text x="687.0" y="148.0" class="m b c" dominant-baseline="central" >23</text>
+</svg>

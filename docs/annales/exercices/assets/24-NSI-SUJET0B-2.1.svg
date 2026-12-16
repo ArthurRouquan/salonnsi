@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="915.5" height="295" viewBox="0 0 915.5 295" style="background: transparent; color-scheme: light dark;">
+<style>
+.t { font-family: Inter, Helvetica, Arial, sans-serif; font-size: 13px; fill: light-dark(#000000, #ffffff); }
+.m { font-family: 'Fira Code', Menlo, Consolas, monospace; font-size: 12px; fill: light-dark(#000000, #ffffff); }
+.s { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; }
+.d { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; stroke-dasharray: 4 3; }
+.f { fill: light-dark(#000000, #ffffff); }
+.g { fill: light-dark(#d9d9d9, #444444); }
+.b { font-weight: 700; }
+.i { font-style: italic; }
+.c { text-anchor: middle; }
+.r { text-anchor: end; }
+</style>
+<line x1="455.9" y1="36.0" x2="39.0" y2="64.0" class="s"/>
+<line x1="455.9" y1="36.0" x2="116.3" y2="64.0" class="s"/>
+<line x1="455.9" y1="36.0" x2="241.3" y2="64.0" class="s"/>
+<line x1="455.9" y1="36.0" x2="322.2" y2="64.0" class="s"/>
+<line x1="455.9" y1="36.0" x2="370.1" y2="64.0" class="s"/>
+<line x1="455.9" y1="36.0" x2="596.7" y2="64.0" class="s"/>
+<line x1="455.9" y1="36.0" x2="821.4" y2="64.0" class="s"/>
+<line x1="455.9" y1="36.0" x2="872.9" y2="64.0" class="s"/>
+<line x1="116.3" y1="86.0" x2="90.5" y2="117.0" class="s"/>
+<line x1="116.3" y1="86.0" x2="142.1" y2="117.0" class="s"/>
+<line x1="241.3" y1="86.0" x2="208.2" y2="114.0" class="s"/>
+<line x1="241.3" y1="86.0" x2="274.4" y2="117.0" class="s"/>
+<line x1="208.2" y1="136.0" x2="208.2" y2="167.0" class="s"/>
+<line x1="322.2" y1="86.0" x2="322.2" y2="114.0" class="s"/>
+<line x1="596.7" y1="86.0" x2="498.6" y2="114.0" class="s"/>
+<line x1="596.7" y1="86.0" x2="694.8" y2="114.0" class="s"/>
+<line x1="498.6" y1="136.0" x2="498.6" y2="164.0" class="s"/>
+<line x1="498.6" y1="186.0" x2="447.2" y2="214.0" class="s"/>
+<line x1="498.6" y1="186.0" x2="549.9" y2="214.0" class="s"/>
+<line x1="447.2" y1="236.0" x2="447.2" y2="267.0" class="s"/>
+<line x1="549.9" y1="236.0" x2="549.9" y2="267.0" class="s"/>
+<line x1="694.8" y1="136.0" x2="694.8" y2="164.0" class="s"/>
+<line x1="694.8" y1="186.0" x2="645.2" y2="217.0" class="s"/>
+<line x1="694.8" y1="186.0" x2="744.2" y2="214.0" class="s"/>
+<line x1="744.2" y1="236.0" x2="744.2" y2="267.0" class="s"/>
+<line x1="872.9" y1="86.0" x2="872.9" y2="114.0" class="s"/>
+<rect x="22.0" y="64.0" width="33.9" height="22.0" rx="0" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="39.0" y="75.0" class="m c" dominant-baseline="central" >mnt</text>
+<text x="90.5" y="125.0" class="m c" dominant-baseline="central" >bash</text>
+<text x="142.1" y="125.0" class="m c" dominant-baseline="central" >cat</text>
+<rect x="99.3" y="64.0" width="33.9" height="22.0" rx="0" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="116.3" y="75.0" class="m c" dominant-baseline="central" >bin</text>
+<text x="208.2" y="175.0" class="m c" dominant-baseline="central" >grub.cfg</text>
+<rect x="187.6" y="114.0" width="41.2" height="22.0" rx="0" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="208.2" y="125.0" class="m c" dominant-baseline="central" >grub</text>
+<text x="274.4" y="125.0" class="m c" dominant-baseline="central" >abi</text>
+<rect x="220.7" y="64.0" width="41.2" height="22.0" rx="0" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="241.3" y="75.0" class="m c" dominant-baseline="central" >boot</text>
+<rect x="305.3" y="114.0" width="33.9" height="22.0" rx="0" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="322.2" y="125.0" class="m c" dominant-baseline="central" >cpu</text>
+<rect x="305.3" y="64.0" width="33.9" height="22.0" rx="0" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="322.2" y="75.0" class="m c" dominant-baseline="central" >dev</text>
+<rect x="353.2" y="64.0" width="33.9" height="22.0" rx="0" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="370.1" y="75.0" class="m c" dominant-baseline="central" >etc</text>
+<text x="447.2" y="275.0" class="m c" dominant-baseline="central" >photo_1.jpg</text>
+<rect x="404.7" y="214.0" width="85.0" height="22.0" rx="0" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="447.2" y="225.0" class="m c" dominant-baseline="central" >photos_vac</text>
+<text x="549.9" y="275.0" class="m c" dominant-baseline="central" >gdbd_3.jpg</text>
+<rect x="532.9" y="214.0" width="33.9" height="22.0" rx="0" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="549.9" y="225.0" class="m c" dominant-baseline="central" >ski</text>
+<rect x="470.7" y="164.0" width="55.8" height="22.0" rx="0" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="498.6" y="175.0" class="m c" dominant-baseline="central" >images</text>
+<rect x="481.6" y="114.0" width="33.9" height="22.0" rx="0" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="498.6" y="125.0" class="m c" dominant-baseline="central" >max</text>
+<text x="645.2" y="225.0" class="m c" dominant-baseline="central" >fiche.ods</text>
+<text x="744.2" y="275.0" class="m c" dominant-baseline="central" >rapport.odt</text>
+<rect x="716.4" y="214.0" width="55.8" height="22.0" rx="0" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="744.2" y="225.0" class="m c" dominant-baseline="central" >boulot</text>
+<rect x="655.9" y="164.0" width="77.7" height="22.0" rx="0" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="694.8" y="175.0" class="m c" dominant-baseline="central" >documents</text>
+<rect x="674.1" y="114.0" width="41.2" height="22.0" rx="0" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="694.8" y="125.0" class="m c" dominant-baseline="central" >elsa</text>
+<rect x="576.1" y="64.0" width="41.2" height="22.0" rx="0" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="596.7" y="75.0" class="m c" dominant-baseline="central" >home</text>
+<rect x="804.4" y="64.0" width="33.9" height="22.0" rx="0" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="821.4" y="75.0" class="m c" dominant-baseline="central" >lib</text>
+<rect x="852.3" y="114.0" width="41.2" height="22.0" rx="0" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="872.9" y="125.0" class="m c" dominant-baseline="central" >usb0</text>
+<rect x="848.6" y="64.0" width="48.5" height="22.0" rx="0" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="872.9" y="75.0" class="m c" dominant-baseline="central" >media</text>
+<text x="455.9" y="25.0" class="m c" dominant-baseline="central" >/</text>
+</svg>

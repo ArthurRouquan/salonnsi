@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="743.8" height="226" viewBox="0 0 743.8 226" style="background: transparent; color-scheme: light dark;">
+<style>
+.t { font-family: Inter, Helvetica, Arial, sans-serif; font-size: 13px; fill: light-dark(#000000, #ffffff); }
+.m { font-family: 'Fira Code', Menlo, Consolas, monospace; font-size: 12px; fill: light-dark(#000000, #ffffff); }
+.s { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; }
+.d { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; stroke-dasharray: 4 3; }
+.f { fill: light-dark(#000000, #ffffff); }
+.g { fill: light-dark(#d9d9d9, #444444); }
+.b { font-weight: 700; }
+.i { font-style: italic; }
+.c { text-anchor: middle; }
+.r { text-anchor: end; }
+</style>
+<line x1="473.8" y1="31.0" x2="261.3" y2="61.0" class="s"/>
+<line x1="473.8" y1="31.0" x2="583.9" y2="61.0" class="s"/>
+<line x1="473.8" y1="31.0" x2="686.2" y2="61.0" class="s"/>
+<line x1="261.3" y1="79.0" x2="74.0" y2="109.0" class="s"/>
+<line x1="261.3" y1="79.0" x2="258.6" y2="109.0" class="s"/>
+<line x1="261.3" y1="79.0" x2="448.6" y2="109.0" class="s"/>
+<line x1="74.0" y1="127.0" x2="39.2" y2="157.0" class="s"/>
+<line x1="74.0" y1="127.0" x2="108.7" y2="157.0" class="s"/>
+<line x1="258.6" y1="127.0" x2="258.6" y2="157.0" class="s"/>
+<line x1="258.6" y1="175.0" x2="185.5" y2="205.0" class="s"/>
+<line x1="258.6" y1="175.0" x2="258.6" y2="205.0" class="s"/>
+<line x1="258.6" y1="175.0" x2="331.7" y2="205.0" class="s"/>
+<line x1="448.6" y1="127.0" x2="408.4" y2="157.0" class="s"/>
+<line x1="448.6" y1="127.0" x2="488.8" y2="157.0" class="s"/>
+<line x1="583.9" y1="79.0" x2="558.2" y2="109.0" class="s"/>
+<line x1="583.9" y1="79.0" x2="609.5" y2="109.0" class="s"/>
+<line x1="686.2" y1="79.0" x2="660.6" y2="109.0" class="s"/>
+<line x1="686.2" y1="79.0" x2="711.9" y2="109.0" class="s"/>
+<text x="39.2" y="166.0" class="m b c" dominant-baseline="central" >cours</text>
+<text x="108.7" y="166.0" class="m i c" dominant-baseline="central" >fich1.py</text>
+<text x="74.0" y="118.0" class="m b c" dominant-baseline="central" >alix</text>
+<text x="185.5" y="214.0" class="m i c" dominant-baseline="central" >DS1.txt</text>
+<text x="258.6" y="214.0" class="m i c" dominant-baseline="central" >algo.py</text>
+<text x="331.7" y="214.0" class="m i c" dominant-baseline="central" >NSI.txt</text>
+<text x="258.6" y="166.0" class="m b c" dominant-baseline="central" >devoirs</text>
+<text x="258.6" y="118.0" class="m b c" dominant-baseline="central" >camille</text>
+<text x="408.4" y="166.0" class="m b c" dominant-baseline="central" >vacances</text>
+<text x="488.8" y="166.0" class="m b c" dominant-baseline="central" >devoirs</text>
+<text x="448.6" y="118.0" class="m b c" dominant-baseline="central" >dominique</text>
+<text x="261.3" y="70.0" class="m b c" dominant-baseline="central" >home</text>
+<text x="558.2" y="118.0" class="m b c" dominant-baseline="central" >local</text>
+<text x="609.5" y="118.0" class="m b c" dominant-baseline="central" >etc</text>
+<text x="583.9" y="70.0" class="m b c" dominant-baseline="central" >usr</text>
+<text x="660.6" y="118.0" class="m b c" dominant-baseline="central" >login</text>
+<text x="711.9" y="118.0" class="m b c" dominant-baseline="central" >cat</text>
+<text x="686.2" y="70.0" class="m b c" dominant-baseline="central" >bin</text>
+<text x="473.8" y="22.0" class="m b c" dominant-baseline="central" >root</text>
+</svg>

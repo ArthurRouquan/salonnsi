@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="330" height="90" viewBox="0 0 330 90" style="background: transparent; color-scheme: light dark;">
+<style>
+.t { font-family: Inter, Helvetica, Arial, sans-serif; font-size: 13px; fill: light-dark(#000000, #ffffff); }
+.m { font-family: 'Fira Code', Menlo, Consolas, monospace; font-size: 12px; fill: light-dark(#000000, #ffffff); }
+.s { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; }
+.d { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; stroke-dasharray: 4 3; }
+.f { fill: light-dark(#000000, #ffffff); }
+.g { fill: light-dark(#d9d9d9, #444444); }
+.b { font-weight: 700; }
+.i { font-style: italic; }
+.c { text-anchor: middle; }
+.r { text-anchor: end; }
+</style>
+<line x1="20.0" y1="60" x2="320.0" y2="60" class="s" style="stroke-width: 2.5"/>
+<line x1="40.0" y1="55.0" x2="40.0" y2="65.0" class="s"/>
+<text x="40.0" y="75.0" class="t c" dominant-baseline="central" style="font-size: 12px">0</text>
+<line x1="90.0" y1="55.0" x2="90.0" y2="65.0" class="s"/>
+<text x="90.0" y="75.0" class="t c" dominant-baseline="central" style="font-size: 12px">1</text>
+<line x1="140.0" y1="55.0" x2="140.0" y2="65.0" class="s"/>
+<text x="140.0" y="75.0" class="t c" dominant-baseline="central" style="font-size: 12px">2</text>
+<line x1="190.0" y1="55.0" x2="190.0" y2="65.0" class="s"/>
+<text x="190.0" y="75.0" class="t c" dominant-baseline="central" style="font-size: 12px">3</text>
+<line x1="240.0" y1="55.0" x2="240.0" y2="65.0" class="s"/>
+<text x="240.0" y="75.0" class="t c" dominant-baseline="central" style="font-size: 12px">4</text>
+<line x1="290.0" y1="55.0" x2="290.0" y2="65.0" class="s"/>
+<text x="290.0" y="75.0" class="t c" dominant-baseline="central" style="font-size: 12px">5</text>
+<polygon points="82.0,58.0 82.0,44.0 90.0,35.0 98.0,44.0 98.0,58.0" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<rect x="87.0" y="51.0" width="6.0" height="7.0" rx="0" class="s"/>
+<polygon points="207.0,58.0 207.0,44.0 215.0,35.0 223.0,44.0 223.0,58.0" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<rect x="212.0" y="51.0" width="6.0" height="7.0" rx="0" class="s"/>
+</svg>

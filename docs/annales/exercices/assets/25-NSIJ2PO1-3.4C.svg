@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="470" height="70" viewBox="0 0 470 70" style="background: transparent; color-scheme: light dark;">
+<style>
+.t { font-family: Inter, Helvetica, Arial, sans-serif; font-size: 13px; fill: light-dark(#000000, #ffffff); }
+.m { font-family: 'Fira Code', Menlo, Consolas, monospace; font-size: 12px; fill: light-dark(#000000, #ffffff); }
+.s { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; }
+.d { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; stroke-dasharray: 4 3; }
+.f { fill: light-dark(#000000, #ffffff); }
+.g { fill: light-dark(#d9d9d9, #444444); }
+.b { font-weight: 700; }
+.i { font-style: italic; }
+.c { text-anchor: middle; }
+.r { text-anchor: end; }
+</style>
+<line x1="64.0" y1="35.0" x2="113.0" y2="35.0" class="s"/>
+<line x1="161.0" y1="35.0" x2="210.0" y2="35.0" class="s"/>
+<line x1="258.0" y1="35.0" x2="307.0" y2="35.0" class="s"/>
+<line x1="355.0" y1="35.0" x2="404.0" y2="35.0" class="s"/>
+<circle cx="40.0" cy="35.0" r="24" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="40.0" y="35.0" class="m c" dominant-baseline="central" >gars</text>
+<circle cx="137.0" cy="35.0" r="24" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="137.0" y="35.0" class="m c" dominant-baseline="central" >mars</text>
+<circle cx="234.0" cy="35.0" r="24" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="234.0" y="35.0" class="m c" dominant-baseline="central" >mors</text>
+<circle cx="331.0" cy="35.0" r="24" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="331.0" y="35.0" class="m c" dominant-baseline="central" >ours</text>
+<circle cx="428.0" cy="35.0" r="24" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="428.0" y="35.0" class="m c" dominant-baseline="central" >purs</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="80" viewBox="0 0 600 80" style="background: transparent; color-scheme: light dark;">
+<style>
+.t { font-family: Inter, Helvetica, Arial, sans-serif; font-size: 13px; fill: light-dark(#000000, #ffffff); }
+.m { font-family: 'Fira Code', Menlo, Consolas, monospace; font-size: 12px; fill: light-dark(#000000, #ffffff); }
+.s { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; }
+.d { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; stroke-dasharray: 4 3; }
+.f { fill: light-dark(#000000, #ffffff); }
+.g { fill: light-dark(#d9d9d9, #444444); }
+.b { font-weight: 700; }
+.i { font-style: italic; }
+.c { text-anchor: middle; }
+.r { text-anchor: end; }
+</style>
+<line x1="14.799999999999999" y1="50" x2="546.8" y2="50" class="s" style="stroke-width: 2.5"/>
+<line x1="30.0" y1="45.0" x2="30.0" y2="55.0" class="s"/>
+<text x="30.0" y="65.0" class="t c" dominant-baseline="central" style="font-size: 12px">0</text>
+<line x1="68.0" y1="45.0" x2="68.0" y2="55.0" class="s"/>
+<line x1="106.0" y1="45.0" x2="106.0" y2="55.0" class="s"/>
+<line x1="144.0" y1="45.0" x2="144.0" y2="55.0" class="s"/>
+<line x1="182.0" y1="45.0" x2="182.0" y2="55.0" class="s"/>
+<line x1="220.0" y1="45.0" x2="220.0" y2="55.0" class="s"/>
+<text x="220.0" y="65.0" class="t c" dominant-baseline="central" style="font-size: 12px">5</text>
+<line x1="258.0" y1="45.0" x2="258.0" y2="55.0" class="s"/>
+<line x1="296.0" y1="45.0" x2="296.0" y2="55.0" class="s"/>
+<line x1="334.0" y1="45.0" x2="334.0" y2="55.0" class="s"/>
+<line x1="372.0" y1="45.0" x2="372.0" y2="55.0" class="s"/>
+<line x1="410.0" y1="45.0" x2="410.0" y2="55.0" class="s"/>
+<text x="410.0" y="65.0" class="t c" dominant-baseline="central" style="font-size: 12px">10</text>
+<line x1="448.0" y1="45.0" x2="448.0" y2="55.0" class="s"/>
+<line x1="486.0" y1="45.0" x2="486.0" y2="55.0" class="s"/>
+<line x1="524.0" y1="45.0" x2="524.0" y2="55.0" class="s"/>
+</svg>

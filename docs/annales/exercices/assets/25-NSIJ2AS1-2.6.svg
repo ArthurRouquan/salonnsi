@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="60" height="120" viewBox="0 0 60 120" style="background: transparent; color-scheme: light dark;">
+<style>
+.t { font-family: Inter, Helvetica, Arial, sans-serif; font-size: 13px; fill: light-dark(#000000, #ffffff); }
+.m { font-family: 'Fira Code', Menlo, Consolas, monospace; font-size: 12px; fill: light-dark(#000000, #ffffff); }
+.s { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; }
+.d { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; stroke-dasharray: 4 3; }
+.f { fill: light-dark(#000000, #ffffff); }
+.g { fill: light-dark(#d9d9d9, #444444); }
+.b { font-weight: 700; }
+.i { font-style: italic; }
+.c { text-anchor: middle; }
+.r { text-anchor: end; }
+</style>
+<rect x="15.0" y="75.0" width="30.0" height="30.0" rx="0" class="s"/>
+<text x="30.0" y="90.0" class="t c" dominant-baseline="central" style="font-size: 16px;">1</text>
+<rect x="15.0" y="45.0" width="30.0" height="30.0" rx="0" class="s"/>
+<text x="30.0" y="60.0" class="t c" dominant-baseline="central" style="font-size: 16px;">3</text>
+<rect x="15.0" y="15.0" width="30.0" height="30.0" rx="0" class="s"/>
+<line x1="15.0" y1="3.0" x2="15.0" y2="15.0" class="s"/>
+<line x1="45.0" y1="3.0" x2="45.0" y2="15.0" class="s"/>
+<text x="30.0" y="123.0" class="t c" dominant-baseline="central" >tube1</text>
+</svg>

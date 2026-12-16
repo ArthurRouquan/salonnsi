@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="150" viewBox="0 0 420 150" style="background: transparent; color-scheme: light dark;">
+<style>
+.t { font-family: Inter, Helvetica, Arial, sans-serif; font-size: 13px; fill: light-dark(#000000, #ffffff); }
+.m { font-family: 'Fira Code', Menlo, Consolas, monospace; font-size: 12px; fill: light-dark(#000000, #ffffff); }
+.s { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; }
+.d { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; stroke-dasharray: 4 3; }
+.f { fill: light-dark(#000000, #ffffff); }
+.g { fill: light-dark(#d9d9d9, #444444); }
+.b { font-weight: 700; }
+.i { font-style: italic; }
+.c { text-anchor: middle; }
+.r { text-anchor: end; }
+</style>
+<line x1="210.0" y1="33.0" x2="100.0" y2="62.0" class="s"/>
+<line x1="100.0" y1="88.0" x2="45.0" y2="117.0" class="s"/>
+<rect x="7.0" y="117.0" width="76.0" height="26.0" rx="13" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="45.0" y="130.0" class="m c" dominant-baseline="central" >[11, 1]</text>
+<line x1="100.0" y1="88.0" x2="155.0" y2="117.0" class="s"/>
+<rect x="117.0" y="117.0" width="76.0" height="26.0" rx="13" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="155.0" y="130.0" class="m c" dominant-baseline="central" >[65, 0]</text>
+<rect x="62.0" y="62.0" width="76.0" height="26.0" rx="13" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="100.0" y="75.0" class="m c" dominant-baseline="central" >[28, 3]</text>
+<line x1="210.0" y1="33.0" x2="320.0" y2="62.0" class="s"/>
+<line x1="320.0" y1="88.0" x2="375.0" y2="117.0" class="s"/>
+<rect x="337.0" y="117.0" width="76.0" height="26.0" rx="13" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="375.0" y="130.0" class="m c" dominant-baseline="central" >[320, 4]</text>
+<rect x="282.0" y="62.0" width="76.0" height="26.0" rx="13" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="320.0" y="75.0" class="m c" dominant-baseline="central" >[214, 1]</text>
+<rect x="172.0" y="7.0" width="76.0" height="26.0" rx="13" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="210.0" y="20.0" class="m c" dominant-baseline="central" >[89, 1]</text>
+</svg>

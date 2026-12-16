@@ -1,0 +1,336 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="652" viewBox="0 0 590 652" style="background: transparent; color-scheme: light dark;">
+<style>
+.t { font-family: Inter, Helvetica, Arial, sans-serif; font-size: 13px; fill: light-dark(#000000, #ffffff); }
+.m { font-family: 'Fira Code', Menlo, Consolas, monospace; font-size: 12px; fill: light-dark(#000000, #ffffff); }
+.s { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; }
+.d { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; stroke-dasharray: 4 3; }
+.f { fill: light-dark(#000000, #ffffff); }
+.g { fill: light-dark(#d9d9d9, #444444); }
+.b { font-weight: 700; }
+.i { font-style: italic; }
+.c { text-anchor: middle; }
+.r { text-anchor: end; }
+</style>
+<text x="40.0" y="20.0" class="t b c" dominant-baseline="central" >Déc.</text>
+<text x="95.0" y="20.0" class="t b c" dominant-baseline="central" >Hex.</text>
+<text x="150.0" y="20.0" class="t b c" dominant-baseline="central" >Car.</text>
+<text x="40.0" y="40.0" class="m c" dominant-baseline="central" >32</text>
+<text x="95.0" y="40.0" class="m c" dominant-baseline="central" >20</text>
+<text x="150.0" y="40.0" class="t i c" dominant-baseline="central" >espace</text>
+<rect x="12.0" y="50.0" width="176.0" height="18.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="40.0" y="59.0" class="m c" dominant-baseline="central" >33</text>
+<text x="95.0" y="59.0" class="m c" dominant-baseline="central" >21</text>
+<text x="150.0" y="59.0" class="m b c" dominant-baseline="central" >!</text>
+<rect x="12.0" y="69.0" width="176.0" height="18.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="40.0" y="78.0" class="m c" dominant-baseline="central" >34</text>
+<text x="95.0" y="78.0" class="m c" dominant-baseline="central" >22</text>
+<text x="150.0" y="78.0" class="m b c" dominant-baseline="central" >&quot;</text>
+<rect x="12.0" y="88.0" width="176.0" height="18.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="40.0" y="97.0" class="m c" dominant-baseline="central" >35</text>
+<text x="95.0" y="97.0" class="m c" dominant-baseline="central" >23</text>
+<text x="150.0" y="97.0" class="m b c" dominant-baseline="central" >#</text>
+<rect x="12.0" y="107.0" width="176.0" height="18.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="40.0" y="116.0" class="m c" dominant-baseline="central" >36</text>
+<text x="95.0" y="116.0" class="m c" dominant-baseline="central" >24</text>
+<text x="150.0" y="116.0" class="m b c" dominant-baseline="central" >$</text>
+<rect x="12.0" y="126.0" width="176.0" height="18.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="40.0" y="135.0" class="m c" dominant-baseline="central" >37</text>
+<text x="95.0" y="135.0" class="m c" dominant-baseline="central" >25</text>
+<text x="150.0" y="135.0" class="m b c" dominant-baseline="central" >%</text>
+<rect x="12.0" y="145.0" width="176.0" height="18.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="40.0" y="154.0" class="m c" dominant-baseline="central" >38</text>
+<text x="95.0" y="154.0" class="m c" dominant-baseline="central" >26</text>
+<text x="150.0" y="154.0" class="m b c" dominant-baseline="central" >&amp;</text>
+<rect x="12.0" y="164.0" width="176.0" height="18.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="40.0" y="173.0" class="m c" dominant-baseline="central" >39</text>
+<text x="95.0" y="173.0" class="m c" dominant-baseline="central" >27</text>
+<text x="150.0" y="173.0" class="m b c" dominant-baseline="central" >&#x27;</text>
+<rect x="12.0" y="183.0" width="176.0" height="18.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="40.0" y="192.0" class="m c" dominant-baseline="central" >40</text>
+<text x="95.0" y="192.0" class="m c" dominant-baseline="central" >28</text>
+<text x="150.0" y="192.0" class="m b c" dominant-baseline="central" >(</text>
+<rect x="12.0" y="202.0" width="176.0" height="18.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="40.0" y="211.0" class="m c" dominant-baseline="central" >41</text>
+<text x="95.0" y="211.0" class="m c" dominant-baseline="central" >29</text>
+<text x="150.0" y="211.0" class="m b c" dominant-baseline="central" >)</text>
+<rect x="12.0" y="221.0" width="176.0" height="18.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="40.0" y="230.0" class="m c" dominant-baseline="central" >42</text>
+<text x="95.0" y="230.0" class="m c" dominant-baseline="central" >2A</text>
+<text x="150.0" y="230.0" class="m b c" dominant-baseline="central" >*</text>
+<rect x="12.0" y="240.0" width="176.0" height="18.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="40.0" y="249.0" class="m c" dominant-baseline="central" >43</text>
+<text x="95.0" y="249.0" class="m c" dominant-baseline="central" >2B</text>
+<text x="150.0" y="249.0" class="m b c" dominant-baseline="central" >+</text>
+<rect x="12.0" y="259.0" width="176.0" height="18.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="40.0" y="268.0" class="m c" dominant-baseline="central" >44</text>
+<text x="95.0" y="268.0" class="m c" dominant-baseline="central" >2C</text>
+<text x="150.0" y="268.0" class="m b c" dominant-baseline="central" >,</text>
+<rect x="12.0" y="278.0" width="176.0" height="18.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="40.0" y="287.0" class="m c" dominant-baseline="central" >45</text>
+<text x="95.0" y="287.0" class="m c" dominant-baseline="central" >2D</text>
+<text x="150.0" y="287.0" class="m b c" dominant-baseline="central" >-</text>
+<rect x="12.0" y="297.0" width="176.0" height="18.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="40.0" y="306.0" class="m c" dominant-baseline="central" >46</text>
+<text x="95.0" y="306.0" class="m c" dominant-baseline="central" >2E</text>
+<text x="150.0" y="306.0" class="m b c" dominant-baseline="central" >.</text>
+<rect x="12.0" y="316.0" width="176.0" height="18.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="40.0" y="325.0" class="m c" dominant-baseline="central" >47</text>
+<text x="95.0" y="325.0" class="m c" dominant-baseline="central" >2F</text>
+<text x="150.0" y="325.0" class="m b c" dominant-baseline="central" >/</text>
+<text x="40.0" y="344.0" class="m c" dominant-baseline="central" >48</text>
+<text x="95.0" y="344.0" class="m c" dominant-baseline="central" >30</text>
+<text x="150.0" y="344.0" class="m b c" dominant-baseline="central" >0</text>
+<text x="40.0" y="363.0" class="m c" dominant-baseline="central" >49</text>
+<text x="95.0" y="363.0" class="m c" dominant-baseline="central" >31</text>
+<text x="150.0" y="363.0" class="m b c" dominant-baseline="central" >1</text>
+<text x="40.0" y="382.0" class="m c" dominant-baseline="central" >50</text>
+<text x="95.0" y="382.0" class="m c" dominant-baseline="central" >32</text>
+<text x="150.0" y="382.0" class="m b c" dominant-baseline="central" >2</text>
+<text x="40.0" y="401.0" class="m c" dominant-baseline="central" >51</text>
+<text x="95.0" y="401.0" class="m c" dominant-baseline="central" >33</text>
+<text x="150.0" y="401.0" class="m b c" dominant-baseline="central" >3</text>
+<text x="40.0" y="420.0" class="m c" dominant-baseline="central" >52</text>
+<text x="95.0" y="420.0" class="m c" dominant-baseline="central" >34</text>
+<text x="150.0" y="420.0" class="m b c" dominant-baseline="central" >4</text>
+<text x="40.0" y="439.0" class="m c" dominant-baseline="central" >53</text>
+<text x="95.0" y="439.0" class="m c" dominant-baseline="central" >35</text>
+<text x="150.0" y="439.0" class="m b c" dominant-baseline="central" >5</text>
+<text x="40.0" y="458.0" class="m c" dominant-baseline="central" >54</text>
+<text x="95.0" y="458.0" class="m c" dominant-baseline="central" >36</text>
+<text x="150.0" y="458.0" class="m b c" dominant-baseline="central" >6</text>
+<text x="40.0" y="477.0" class="m c" dominant-baseline="central" >55</text>
+<text x="95.0" y="477.0" class="m c" dominant-baseline="central" >37</text>
+<text x="150.0" y="477.0" class="m b c" dominant-baseline="central" >7</text>
+<text x="40.0" y="496.0" class="m c" dominant-baseline="central" >56</text>
+<text x="95.0" y="496.0" class="m c" dominant-baseline="central" >38</text>
+<text x="150.0" y="496.0" class="m b c" dominant-baseline="central" >8</text>
+<text x="40.0" y="515.0" class="m c" dominant-baseline="central" >57</text>
+<text x="95.0" y="515.0" class="m c" dominant-baseline="central" >39</text>
+<text x="150.0" y="515.0" class="m b c" dominant-baseline="central" >9</text>
+<rect x="12.0" y="525.0" width="176.0" height="18.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="40.0" y="534.0" class="m c" dominant-baseline="central" >58</text>
+<text x="95.0" y="534.0" class="m c" dominant-baseline="central" >3A</text>
+<text x="150.0" y="534.0" class="m b c" dominant-baseline="central" >:</text>
+<rect x="12.0" y="544.0" width="176.0" height="18.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="40.0" y="553.0" class="m c" dominant-baseline="central" >59</text>
+<text x="95.0" y="553.0" class="m c" dominant-baseline="central" >3B</text>
+<text x="150.0" y="553.0" class="m b c" dominant-baseline="central" >;</text>
+<rect x="12.0" y="563.0" width="176.0" height="18.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="40.0" y="572.0" class="m c" dominant-baseline="central" >60</text>
+<text x="95.0" y="572.0" class="m c" dominant-baseline="central" >3C</text>
+<text x="150.0" y="572.0" class="m b c" dominant-baseline="central" >&lt;</text>
+<rect x="12.0" y="582.0" width="176.0" height="18.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="40.0" y="591.0" class="m c" dominant-baseline="central" >61</text>
+<text x="95.0" y="591.0" class="m c" dominant-baseline="central" >3D</text>
+<text x="150.0" y="591.0" class="m b c" dominant-baseline="central" >=</text>
+<rect x="12.0" y="601.0" width="176.0" height="18.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="40.0" y="610.0" class="m c" dominant-baseline="central" >62</text>
+<text x="95.0" y="610.0" class="m c" dominant-baseline="central" >3E</text>
+<text x="150.0" y="610.0" class="m b c" dominant-baseline="central" >&gt;</text>
+<rect x="12.0" y="620.0" width="176.0" height="18.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="40.0" y="629.0" class="m c" dominant-baseline="central" >63</text>
+<text x="95.0" y="629.0" class="m c" dominant-baseline="central" >3F</text>
+<text x="150.0" y="629.0" class="m b c" dominant-baseline="central" >?</text>
+<line x1="12.0" y1="31.0" x2="188.0" y2="31.0" class="s"/>
+<text x="230.0" y="20.0" class="t b c" dominant-baseline="central" >Déc.</text>
+<text x="285.0" y="20.0" class="t b c" dominant-baseline="central" >Hex.</text>
+<text x="340.0" y="20.0" class="t b c" dominant-baseline="central" >Car.</text>
+<rect x="202.0" y="31.0" width="176.0" height="18.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="230.0" y="40.0" class="m c" dominant-baseline="central" >64</text>
+<text x="285.0" y="40.0" class="m c" dominant-baseline="central" >40</text>
+<text x="340.0" y="40.0" class="m b c" dominant-baseline="central" >@</text>
+<text x="230.0" y="59.0" class="m c" dominant-baseline="central" >65</text>
+<text x="285.0" y="59.0" class="m c" dominant-baseline="central" >41</text>
+<text x="340.0" y="59.0" class="m b c" dominant-baseline="central" >A</text>
+<text x="230.0" y="78.0" class="m c" dominant-baseline="central" >66</text>
+<text x="285.0" y="78.0" class="m c" dominant-baseline="central" >42</text>
+<text x="340.0" y="78.0" class="m b c" dominant-baseline="central" >B</text>
+<text x="230.0" y="97.0" class="m c" dominant-baseline="central" >67</text>
+<text x="285.0" y="97.0" class="m c" dominant-baseline="central" >43</text>
+<text x="340.0" y="97.0" class="m b c" dominant-baseline="central" >C</text>
+<text x="230.0" y="116.0" class="m c" dominant-baseline="central" >68</text>
+<text x="285.0" y="116.0" class="m c" dominant-baseline="central" >44</text>
+<text x="340.0" y="116.0" class="m b c" dominant-baseline="central" >D</text>
+<text x="230.0" y="135.0" class="m c" dominant-baseline="central" >69</text>
+<text x="285.0" y="135.0" class="m c" dominant-baseline="central" >45</text>
+<text x="340.0" y="135.0" class="m b c" dominant-baseline="central" >E</text>
+<text x="230.0" y="154.0" class="m c" dominant-baseline="central" >70</text>
+<text x="285.0" y="154.0" class="m c" dominant-baseline="central" >46</text>
+<text x="340.0" y="154.0" class="m b c" dominant-baseline="central" >F</text>
+<text x="230.0" y="173.0" class="m c" dominant-baseline="central" >71</text>
+<text x="285.0" y="173.0" class="m c" dominant-baseline="central" >47</text>
+<text x="340.0" y="173.0" class="m b c" dominant-baseline="central" >G</text>
+<text x="230.0" y="192.0" class="m c" dominant-baseline="central" >72</text>
+<text x="285.0" y="192.0" class="m c" dominant-baseline="central" >48</text>
+<text x="340.0" y="192.0" class="m b c" dominant-baseline="central" >H</text>
+<text x="230.0" y="211.0" class="m c" dominant-baseline="central" >73</text>
+<text x="285.0" y="211.0" class="m c" dominant-baseline="central" >49</text>
+<text x="340.0" y="211.0" class="m b c" dominant-baseline="central" >I</text>
+<text x="230.0" y="230.0" class="m c" dominant-baseline="central" >74</text>
+<text x="285.0" y="230.0" class="m c" dominant-baseline="central" >4A</text>
+<text x="340.0" y="230.0" class="m b c" dominant-baseline="central" >J</text>
+<text x="230.0" y="249.0" class="m c" dominant-baseline="central" >75</text>
+<text x="285.0" y="249.0" class="m c" dominant-baseline="central" >4B</text>
+<text x="340.0" y="249.0" class="m b c" dominant-baseline="central" >K</text>
+<text x="230.0" y="268.0" class="m c" dominant-baseline="central" >76</text>
+<text x="285.0" y="268.0" class="m c" dominant-baseline="central" >4C</text>
+<text x="340.0" y="268.0" class="m b c" dominant-baseline="central" >L</text>
+<text x="230.0" y="287.0" class="m c" dominant-baseline="central" >77</text>
+<text x="285.0" y="287.0" class="m c" dominant-baseline="central" >4D</text>
+<text x="340.0" y="287.0" class="m b c" dominant-baseline="central" >M</text>
+<text x="230.0" y="306.0" class="m c" dominant-baseline="central" >78</text>
+<text x="285.0" y="306.0" class="m c" dominant-baseline="central" >4E</text>
+<text x="340.0" y="306.0" class="m b c" dominant-baseline="central" >N</text>
+<text x="230.0" y="325.0" class="m c" dominant-baseline="central" >79</text>
+<text x="285.0" y="325.0" class="m c" dominant-baseline="central" >4F</text>
+<text x="340.0" y="325.0" class="m b c" dominant-baseline="central" >O</text>
+<text x="230.0" y="344.0" class="m c" dominant-baseline="central" >80</text>
+<text x="285.0" y="344.0" class="m c" dominant-baseline="central" >50</text>
+<text x="340.0" y="344.0" class="m b c" dominant-baseline="central" >P</text>
+<text x="230.0" y="363.0" class="m c" dominant-baseline="central" >81</text>
+<text x="285.0" y="363.0" class="m c" dominant-baseline="central" >51</text>
+<text x="340.0" y="363.0" class="m b c" dominant-baseline="central" >Q</text>
+<text x="230.0" y="382.0" class="m c" dominant-baseline="central" >82</text>
+<text x="285.0" y="382.0" class="m c" dominant-baseline="central" >52</text>
+<text x="340.0" y="382.0" class="m b c" dominant-baseline="central" >R</text>
+<text x="230.0" y="401.0" class="m c" dominant-baseline="central" >83</text>
+<text x="285.0" y="401.0" class="m c" dominant-baseline="central" >53</text>
+<text x="340.0" y="401.0" class="m b c" dominant-baseline="central" >S</text>
+<text x="230.0" y="420.0" class="m c" dominant-baseline="central" >84</text>
+<text x="285.0" y="420.0" class="m c" dominant-baseline="central" >54</text>
+<text x="340.0" y="420.0" class="m b c" dominant-baseline="central" >T</text>
+<text x="230.0" y="439.0" class="m c" dominant-baseline="central" >85</text>
+<text x="285.0" y="439.0" class="m c" dominant-baseline="central" >55</text>
+<text x="340.0" y="439.0" class="m b c" dominant-baseline="central" >U</text>
+<text x="230.0" y="458.0" class="m c" dominant-baseline="central" >86</text>
+<text x="285.0" y="458.0" class="m c" dominant-baseline="central" >56</text>
+<text x="340.0" y="458.0" class="m b c" dominant-baseline="central" >V</text>
+<text x="230.0" y="477.0" class="m c" dominant-baseline="central" >87</text>
+<text x="285.0" y="477.0" class="m c" dominant-baseline="central" >57</text>
+<text x="340.0" y="477.0" class="m b c" dominant-baseline="central" >W</text>
+<text x="230.0" y="496.0" class="m c" dominant-baseline="central" >88</text>
+<text x="285.0" y="496.0" class="m c" dominant-baseline="central" >58</text>
+<text x="340.0" y="496.0" class="m b c" dominant-baseline="central" >X</text>
+<text x="230.0" y="515.0" class="m c" dominant-baseline="central" >89</text>
+<text x="285.0" y="515.0" class="m c" dominant-baseline="central" >59</text>
+<text x="340.0" y="515.0" class="m b c" dominant-baseline="central" >Y</text>
+<text x="230.0" y="534.0" class="m c" dominant-baseline="central" >90</text>
+<text x="285.0" y="534.0" class="m c" dominant-baseline="central" >5A</text>
+<text x="340.0" y="534.0" class="m b c" dominant-baseline="central" >Z</text>
+<text x="230.0" y="553.0" class="m c" dominant-baseline="central" >91</text>
+<text x="285.0" y="553.0" class="m c" dominant-baseline="central" >5B</text>
+<text x="340.0" y="553.0" class="m b c" dominant-baseline="central" >[</text>
+<text x="230.0" y="572.0" class="m c" dominant-baseline="central" >92</text>
+<text x="285.0" y="572.0" class="m c" dominant-baseline="central" >5C</text>
+<text x="340.0" y="572.0" class="m b c" dominant-baseline="central" >\</text>
+<text x="230.0" y="591.0" class="m c" dominant-baseline="central" >93</text>
+<text x="285.0" y="591.0" class="m c" dominant-baseline="central" >5D</text>
+<text x="340.0" y="591.0" class="m b c" dominant-baseline="central" >]</text>
+<text x="230.0" y="610.0" class="m c" dominant-baseline="central" >94</text>
+<text x="285.0" y="610.0" class="m c" dominant-baseline="central" >5E</text>
+<text x="340.0" y="610.0" class="m b c" dominant-baseline="central" >^</text>
+<text x="230.0" y="629.0" class="m c" dominant-baseline="central" >95</text>
+<text x="285.0" y="629.0" class="m c" dominant-baseline="central" >5F</text>
+<text x="340.0" y="629.0" class="m b c" dominant-baseline="central" >_</text>
+<line x1="202.0" y1="31.0" x2="378.0" y2="31.0" class="s"/>
+<text x="420.0" y="20.0" class="t b c" dominant-baseline="central" >Déc.</text>
+<text x="475.0" y="20.0" class="t b c" dominant-baseline="central" >Hex.</text>
+<text x="530.0" y="20.0" class="t b c" dominant-baseline="central" >Car.</text>
+<text x="420.0" y="40.0" class="m c" dominant-baseline="central" >96</text>
+<text x="475.0" y="40.0" class="m c" dominant-baseline="central" >60</text>
+<text x="530.0" y="40.0" class="m b c" dominant-baseline="central" >`</text>
+<text x="420.0" y="59.0" class="m c" dominant-baseline="central" >97</text>
+<text x="475.0" y="59.0" class="m c" dominant-baseline="central" >61</text>
+<text x="530.0" y="59.0" class="m b c" dominant-baseline="central" >a</text>
+<text x="420.0" y="78.0" class="m c" dominant-baseline="central" >98</text>
+<text x="475.0" y="78.0" class="m c" dominant-baseline="central" >62</text>
+<text x="530.0" y="78.0" class="m b c" dominant-baseline="central" >b</text>
+<text x="420.0" y="97.0" class="m c" dominant-baseline="central" >99</text>
+<text x="475.0" y="97.0" class="m c" dominant-baseline="central" >63</text>
+<text x="530.0" y="97.0" class="m b c" dominant-baseline="central" >c</text>
+<text x="420.0" y="116.0" class="m c" dominant-baseline="central" >100</text>
+<text x="475.0" y="116.0" class="m c" dominant-baseline="central" >64</text>
+<text x="530.0" y="116.0" class="m b c" dominant-baseline="central" >d</text>
+<text x="420.0" y="135.0" class="m c" dominant-baseline="central" >101</text>
+<text x="475.0" y="135.0" class="m c" dominant-baseline="central" >65</text>
+<text x="530.0" y="135.0" class="m b c" dominant-baseline="central" >e</text>
+<text x="420.0" y="154.0" class="m c" dominant-baseline="central" >102</text>
+<text x="475.0" y="154.0" class="m c" dominant-baseline="central" >66</text>
+<text x="530.0" y="154.0" class="m b c" dominant-baseline="central" >f</text>
+<text x="420.0" y="173.0" class="m c" dominant-baseline="central" >103</text>
+<text x="475.0" y="173.0" class="m c" dominant-baseline="central" >67</text>
+<text x="530.0" y="173.0" class="m b c" dominant-baseline="central" >g</text>
+<text x="420.0" y="192.0" class="m c" dominant-baseline="central" >104</text>
+<text x="475.0" y="192.0" class="m c" dominant-baseline="central" >68</text>
+<text x="530.0" y="192.0" class="m b c" dominant-baseline="central" >h</text>
+<text x="420.0" y="211.0" class="m c" dominant-baseline="central" >105</text>
+<text x="475.0" y="211.0" class="m c" dominant-baseline="central" >69</text>
+<text x="530.0" y="211.0" class="m b c" dominant-baseline="central" >i</text>
+<text x="420.0" y="230.0" class="m c" dominant-baseline="central" >106</text>
+<text x="475.0" y="230.0" class="m c" dominant-baseline="central" >6A</text>
+<text x="530.0" y="230.0" class="m b c" dominant-baseline="central" >j</text>
+<text x="420.0" y="249.0" class="m c" dominant-baseline="central" >107</text>
+<text x="475.0" y="249.0" class="m c" dominant-baseline="central" >6B</text>
+<text x="530.0" y="249.0" class="m b c" dominant-baseline="central" >k</text>
+<text x="420.0" y="268.0" class="m c" dominant-baseline="central" >108</text>
+<text x="475.0" y="268.0" class="m c" dominant-baseline="central" >6C</text>
+<text x="530.0" y="268.0" class="m b c" dominant-baseline="central" >l</text>
+<text x="420.0" y="287.0" class="m c" dominant-baseline="central" >109</text>
+<text x="475.0" y="287.0" class="m c" dominant-baseline="central" >6D</text>
+<text x="530.0" y="287.0" class="m b c" dominant-baseline="central" >m</text>
+<text x="420.0" y="306.0" class="m c" dominant-baseline="central" >110</text>
+<text x="475.0" y="306.0" class="m c" dominant-baseline="central" >6E</text>
+<text x="530.0" y="306.0" class="m b c" dominant-baseline="central" >n</text>
+<text x="420.0" y="325.0" class="m c" dominant-baseline="central" >111</text>
+<text x="475.0" y="325.0" class="m c" dominant-baseline="central" >6F</text>
+<text x="530.0" y="325.0" class="m b c" dominant-baseline="central" >o</text>
+<text x="420.0" y="344.0" class="m c" dominant-baseline="central" >112</text>
+<text x="475.0" y="344.0" class="m c" dominant-baseline="central" >70</text>
+<text x="530.0" y="344.0" class="m b c" dominant-baseline="central" >p</text>
+<text x="420.0" y="363.0" class="m c" dominant-baseline="central" >113</text>
+<text x="475.0" y="363.0" class="m c" dominant-baseline="central" >71</text>
+<text x="530.0" y="363.0" class="m b c" dominant-baseline="central" >q</text>
+<text x="420.0" y="382.0" class="m c" dominant-baseline="central" >114</text>
+<text x="475.0" y="382.0" class="m c" dominant-baseline="central" >72</text>
+<text x="530.0" y="382.0" class="m b c" dominant-baseline="central" >r</text>
+<text x="420.0" y="401.0" class="m c" dominant-baseline="central" >115</text>
+<text x="475.0" y="401.0" class="m c" dominant-baseline="central" >73</text>
+<text x="530.0" y="401.0" class="m b c" dominant-baseline="central" >s</text>
+<text x="420.0" y="420.0" class="m c" dominant-baseline="central" >116</text>
+<text x="475.0" y="420.0" class="m c" dominant-baseline="central" >74</text>
+<text x="530.0" y="420.0" class="m b c" dominant-baseline="central" >t</text>
+<text x="420.0" y="439.0" class="m c" dominant-baseline="central" >117</text>
+<text x="475.0" y="439.0" class="m c" dominant-baseline="central" >75</text>
+<text x="530.0" y="439.0" class="m b c" dominant-baseline="central" >u</text>
+<text x="420.0" y="458.0" class="m c" dominant-baseline="central" >118</text>
+<text x="475.0" y="458.0" class="m c" dominant-baseline="central" >76</text>
+<text x="530.0" y="458.0" class="m b c" dominant-baseline="central" >v</text>
+<text x="420.0" y="477.0" class="m c" dominant-baseline="central" >119</text>
+<text x="475.0" y="477.0" class="m c" dominant-baseline="central" >77</text>
+<text x="530.0" y="477.0" class="m b c" dominant-baseline="central" >w</text>
+<text x="420.0" y="496.0" class="m c" dominant-baseline="central" >120</text>
+<text x="475.0" y="496.0" class="m c" dominant-baseline="central" >78</text>
+<text x="530.0" y="496.0" class="m b c" dominant-baseline="central" >x</text>
+<text x="420.0" y="515.0" class="m c" dominant-baseline="central" >121</text>
+<text x="475.0" y="515.0" class="m c" dominant-baseline="central" >79</text>
+<text x="530.0" y="515.0" class="m b c" dominant-baseline="central" >y</text>
+<text x="420.0" y="534.0" class="m c" dominant-baseline="central" >122</text>
+<text x="475.0" y="534.0" class="m c" dominant-baseline="central" >7A</text>
+<text x="530.0" y="534.0" class="m b c" dominant-baseline="central" >z</text>
+<text x="420.0" y="553.0" class="m c" dominant-baseline="central" >123</text>
+<text x="475.0" y="553.0" class="m c" dominant-baseline="central" >7B</text>
+<text x="530.0" y="553.0" class="m b c" dominant-baseline="central" >{</text>
+<text x="420.0" y="572.0" class="m c" dominant-baseline="central" >124</text>
+<text x="475.0" y="572.0" class="m c" dominant-baseline="central" >7C</text>
+<text x="530.0" y="572.0" class="m b c" dominant-baseline="central" >|</text>
+<text x="420.0" y="591.0" class="m c" dominant-baseline="central" >125</text>
+<text x="475.0" y="591.0" class="m c" dominant-baseline="central" >7D</text>
+<text x="530.0" y="591.0" class="m b c" dominant-baseline="central" >}</text>
+<text x="420.0" y="610.0" class="m c" dominant-baseline="central" >126</text>
+<text x="475.0" y="610.0" class="m c" dominant-baseline="central" >7E</text>
+<text x="530.0" y="610.0" class="m b c" dominant-baseline="central" >~</text>
+<text x="420.0" y="629.0" class="m c" dominant-baseline="central" >127</text>
+<text x="475.0" y="629.0" class="m c" dominant-baseline="central" >7F</text>
+<text x="530.0" y="629.0" class="t i c" dominant-baseline="central" >DEL</text>
+<line x1="392.0" y1="31.0" x2="568.0" y2="31.0" class="s"/>
+</svg>

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="345" viewBox="0 0 900 345" style="background: transparent; color-scheme: light dark;">
+<style>
+.t { font-family: Inter, Helvetica, Arial, sans-serif; font-size: 13px; fill: light-dark(#000000, #ffffff); }
+.m { font-family: 'Fira Code', Menlo, Consolas, monospace; font-size: 12px; fill: light-dark(#000000, #ffffff); }
+.s { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; }
+.d { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; stroke-dasharray: 4 3; }
+.f { fill: light-dark(#000000, #ffffff); }
+.g { fill: light-dark(#d9d9d9, #444444); }
+.b { font-weight: 700; }
+.i { font-style: italic; }
+.c { text-anchor: middle; }
+.r { text-anchor: end; }
+</style>
+<rect x="120.0" y="20.0" width="330.0" height="85.0" rx="0" class="s"/>
+<text x="285.0" y="34.0" class="t b c" dominant-baseline="central" >Box</text>
+<line x1="60.0" y1="210.0" x2="180.0" y2="70.0" class="s"/>
+<line x1="180.0" y1="70.0" x2="390.0" y2="70.0" class="s"/>
+<line x1="390.0" y1="70.0" x2="600.0" y2="70.0" class="s"/>
+<line x1="600.0" y1="70.0" x2="650.0" y2="190.0" class="s"/>
+<path d="M390,70 Q260,110 260,236" class="s"/>
+<line x1="390.0" y1="70.0" x2="390.0" y2="236.0" class="s"/>
+<line x1="650.0" y1="190.0" x2="800.0" y2="50.0" class="d"/>
+<line x1="650.0" y1="190.0" x2="830.0" y2="150.0" class="d"/>
+<line x1="650.0" y1="190.0" x2="830.0" y2="250.0" class="d"/>
+<line x1="650.0" y1="190.0" x2="560.0" y2="300.0" class="d"/>
+<rect x="20.0" y="196.0" width="80.0" height="28.0" rx="14" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="60.0" y="210.0" class="t c" dominant-baseline="central" >Internet</text>
+<text x="60.0" y="238.0" class="m c" dominant-baseline="central" >210.82.44.185/24</text>
+<rect x="140.0" y="57.0" width="80.0" height="26.0" rx="3" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="180.0" y="70.0" class="t c" dominant-baseline="central" >Routeur A</text>
+<rect x="358.0" y="57.0" width="64.0" height="26.0" rx="3" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="390.0" y="70.0" class="t c" dominant-baseline="central" >Switch</text>
+<rect x="560.0" y="57.0" width="80.0" height="26.0" rx="3" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="600.0" y="70.0" class="t c" dominant-baseline="central" >Routeur B</text>
+<rect x="585.0" y="177.0" width="130.0" height="26.0" rx="3" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="650.0" y="190.0" class="t c" dominant-baseline="central" >Point d’accès Wifi</text>
+<text x="578.0" y="210.0" class="m r" dominant-baseline="central" >192.168.7.131/24</text>
+<rect x="212.0" y="237.0" width="96.0" height="26.0" rx="3" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="260.0" y="250.0" class="t c" dominant-baseline="central" >PC1</text>
+<text x="260.0" y="273.0" class="m c" dominant-baseline="central" >192.168.1.4/24</text>
+<rect x="342.0" y="237.0" width="96.0" height="26.0" rx="3" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="390.0" y="250.0" class="t c" dominant-baseline="central" >Téléviseur</text>
+<text x="390.0" y="273.0" class="m c" dominant-baseline="central" >192.168.1.15/24</text>
+<rect x="752.0" y="37.0" width="96.0" height="26.0" rx="3" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="800.0" y="50.0" class="t c" dominant-baseline="central" >Caméra</text>
+<text x="800.0" y="73.0" class="m c" dominant-baseline="central" >192.168.7.138/24</text>
+<rect x="782.0" y="137.0" width="96.0" height="26.0" rx="3" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="830.0" y="150.0" class="t c" dominant-baseline="central" >PC2</text>
+<text x="830.0" y="173.0" class="m c" dominant-baseline="central" >192.168.7.27/24</text>
+<rect x="782.0" y="237.0" width="96.0" height="26.0" rx="3" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="830.0" y="250.0" class="t c" dominant-baseline="central" >Téléphone</text>
+<text x="830.0" y="273.0" class="m c" dominant-baseline="central" >192.168.7.115/24</text>
+<rect x="512.0" y="287.0" width="96.0" height="26.0" rx="3" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="560.0" y="300.0" class="t c" dominant-baseline="central" >Imprimante</text>
+<text x="560.0" y="323.0" class="m c" dominant-baseline="central" >192.168.7.17/24</text>
+<text x="285.0" y="58.0" class="m c" dominant-baseline="central" >192.168.1.1/24</text>
+<text x="495.0" y="58.0" class="m c" dominant-baseline="central" >192.168.1.2/24</text>
+<text x="612.0" y="112.0" class="m r" dominant-baseline="central" >192.168.7.130/24</text>
+</svg>

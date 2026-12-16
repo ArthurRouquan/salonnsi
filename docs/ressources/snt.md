@@ -8,11 +8,12 @@ icon: lucide/sprout
 ## TP
 
 /// html | div.check-list
-* :lucide-circle-check:{ .done } [TP Capytale – Premier pas en Python](https://capytale2.ac-paris.fr/web/c/557a-11939519/atr)
+* :lucide-circle-check:{ .done } [TP – Premier pas en Python](https://capytale2.ac-paris.fr/web/c/557a-11939519/atr)
 * :lucide-circle-check:{ .done } [Jeu – Exécubot](https://execubot.fr)
-* :lucide-circle-check:{ .done } [TP Capytale – Répéter du code avec la boucle `#!py while`](https://capytale2.ac-paris.fr/web/c/c121-12730610/atr)
-* :lucide-circle-check:{ .done } [TP Capytale – Le paradoxe du duc de Toscane](https://capytale2.ac-paris.fr/web/c/2500-13124590/atr)
-* :lucide-circle:[TP Capytale – Le jeu des allumettes](https://capytale2.ac-paris.fr/web/c/dc7c-13317308/atr) (deux séances)
+* :lucide-circle-check:{ .done } [TP – Répéter du code avec la boucle `#!py while`](https://capytale2.ac-paris.fr/web/c/c121-12730610/atr)
+* :lucide-circle-check:{ .done } [TP – Le paradoxe du duc de Toscane](https://capytale2.ac-paris.fr/web/c/2500-13124590/atr)
+* :lucide-circle-check:{ .done } [TP – Le jeu des allumettes](https://capytale2.ac-paris.fr/web/c/dc7c-13317308/atr) (deux séances)
+* :lucide-circle:[TP – Livraison de Tasty Crousty™](https://capytale2.ac-paris.fr/web/c/db90-13707354/atr)
 ///
 
 ## Mémo Python

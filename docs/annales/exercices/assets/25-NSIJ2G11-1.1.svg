@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="196" viewBox="0 0 640 196" style="background: transparent; color-scheme: light dark;">
+<style>
+.t { font-family: Inter, Helvetica, Arial, sans-serif; font-size: 13px; fill: light-dark(#000000, #ffffff); }
+.m { font-family: 'Fira Code', Menlo, Consolas, monospace; font-size: 12px; fill: light-dark(#000000, #ffffff); }
+.s { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; }
+.d { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; stroke-dasharray: 4 3; }
+.f { fill: light-dark(#000000, #ffffff); }
+.g { fill: light-dark(#d9d9d9, #444444); }
+.b { font-weight: 700; }
+.i { font-style: italic; }
+.c { text-anchor: middle; }
+.r { text-anchor: end; }
+</style>
+<defs><marker id="fl" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="6" refX="0" refY="3.0" orient="auto"><path d="M0,0 L11,3.0 L0,6 Z" style="fill: light-dark(#000000, #ffffff);"/></marker><marker id="flr" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="6" refX="11" refY="3.0" orient="auto"><path d="M11,0 L0,3.0 L11,6 Z" style="fill: light-dark(#000000, #ffffff);"/></marker></defs>
+<rect x="10.0" y="10.0" width="160.0" height="158.0" rx="0" class="s"/>
+<line x1="10.0" y1="40.0" x2="170.0" y2="40.0" class="s"/>
+<text x="90.0" y="25.0" class="m b c" dominant-baseline="central" >joueur</text>
+<text x="22.0" y="55.0" class="m" dominant-baseline="central" text-decoration="underline">id_joueur : INT</text>
+<text x="22.0" y="75.0" class="m" dominant-baseline="central" >nom : TEXT</text>
+<text x="22.0" y="95.0" class="m" dominant-baseline="central" >prenom : TEXT</text>
+<text x="22.0" y="115.0" class="m" dominant-baseline="central" >ann_naiss : INT</text>
+<text x="22.0" y="135.0" class="m" dominant-baseline="central" >commune : TEXT</text>
+<text x="22.0" y="155.0" class="m" dominant-baseline="central" >num_port : TEXT</text>
+<rect x="240.0" y="10.0" width="160.0" height="178.0" rx="0" class="s"/>
+<line x1="240.0" y1="40.0" x2="400.0" y2="40.0" class="s"/>
+<text x="320.0" y="25.0" class="m b c" dominant-baseline="central" >equipe</text>
+<text x="252.0" y="55.0" class="m" dominant-baseline="central" text-decoration="underline">id_equipe : INT</text>
+<text x="252.0" y="75.0" class="m" dominant-baseline="central" >nom : TEXT</text>
+<text x="252.0" y="95.0" class="m" dominant-baseline="central" >#j_1 : INT</text>
+<text x="252.0" y="115.0" class="m" dominant-baseline="central" >#j_2 : INT</text>
+<text x="252.0" y="135.0" class="m" dominant-baseline="central" >#j_3 : INT</text>
+<text x="252.0" y="155.0" class="m" dominant-baseline="central" >#j_4 : INT</text>
+<text x="252.0" y="175.0" class="m" dominant-baseline="central" >points : INT</text>
+<rect x="470.0" y="10.0" width="160.0" height="138.0" rx="0" class="s"/>
+<line x1="470.0" y1="40.0" x2="630.0" y2="40.0" class="s"/>
+<text x="550.0" y="25.0" class="m b c" dominant-baseline="central" >match</text>
+<text x="482.0" y="55.0" class="m" dominant-baseline="central" text-decoration="underline">id_match : INT</text>
+<text x="482.0" y="75.0" class="m" dominant-baseline="central" >#eq_1 : INT</text>
+<text x="482.0" y="95.0" class="m" dominant-baseline="central" >#eq_2 : INT</text>
+<text x="482.0" y="115.0" class="m" dominant-baseline="central" >#eq_gagnante : INT</text>
+<text x="482.0" y="135.0" class="m" dominant-baseline="central" >score : TEXT</text>
+<path d="M240.0,95.0 L205.0,95.0 L205.0,55.0 L181.0,55.0" class="s" marker-end="url(#fl)"/>
+<path d="M240.0,115.0 L205.0,115.0 L205.0,55.0 L181.0,55.0" class="s" marker-end="url(#fl)"/>
+<path d="M240.0,135.0 L205.0,135.0 L205.0,55.0 L181.0,55.0" class="s" marker-end="url(#fl)"/>
+<path d="M240.0,155.0 L205.0,155.0 L205.0,55.0 L181.0,55.0" class="s" marker-end="url(#fl)"/>
+<path d="M470.0,75.0 L435.0,75.0 L435.0,55.0 L411.0,55.0" class="s" marker-end="url(#fl)"/>
+<path d="M470.0,95.0 L435.0,95.0 L435.0,55.0 L411.0,55.0" class="s" marker-end="url(#fl)"/>
+<path d="M470.0,115.0 L435.0,115.0 L435.0,55.0 L411.0,55.0" class="s" marker-end="url(#fl)"/>
+</svg>

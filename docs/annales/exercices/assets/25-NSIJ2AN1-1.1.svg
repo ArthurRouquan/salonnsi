@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="104" viewBox="0 0 512 104" style="background: transparent; color-scheme: light dark;">
+<style>
+.t { font-family: Inter, Helvetica, Arial, sans-serif; font-size: 13px; fill: light-dark(#000000, #ffffff); }
+.m { font-family: 'Fira Code', Menlo, Consolas, monospace; font-size: 12px; fill: light-dark(#000000, #ffffff); }
+.s { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; }
+.d { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; stroke-dasharray: 4 3; }
+.f { fill: light-dark(#000000, #ffffff); }
+.g { fill: light-dark(#d9d9d9, #444444); }
+.b { font-weight: 700; }
+.i { font-style: italic; }
+.c { text-anchor: middle; }
+.r { text-anchor: end; }
+</style>
+<text x="86.0" y="18.0" class="t c" dominant-baseline="central">b₃</text>
+<text x="256.0" y="18.0" class="t c" dominant-baseline="central">b₂</text>
+<text x="426.0" y="18.0" class="t c" dominant-baseline="central">bit de parité ligne 1</text>
+<text x="86.0" y="52.0" class="t c" dominant-baseline="central">b₁</text>
+<text x="256.0" y="52.0" class="t c" dominant-baseline="central">b₀</text>
+<text x="426.0" y="52.0" class="t c" dominant-baseline="central">bit de parité ligne 2</text>
+<text x="86.0" y="86.0" class="t c" dominant-baseline="central">bit de parité colonne 1</text>
+<text x="256.0" y="86.0" class="t c" dominant-baseline="central">bit de parité colonne 2</text>
+<text x="426.0" y="86.0" class="t c" dominant-baseline="central">bit de parité total</text>
+<line x1="1.0" y1="1.0" x2="511.0" y2="1.0" class="s"/>
+<line x1="1.0" y1="35.0" x2="511.0" y2="35.0" class="s"/>
+<line x1="1.0" y1="69.0" x2="511.0" y2="69.0" class="s"/>
+<line x1="1.0" y1="103.0" x2="511.0" y2="103.0" class="s"/>
+<line x1="1.0" y1="1.0" x2="1.0" y2="103.0" class="s"/>
+<line x1="171.0" y1="1.0" x2="171.0" y2="103.0" class="s"/>
+<line x1="341.0" y1="1.0" x2="341.0" y2="103.0" class="s"/>
+<line x1="511.0" y1="1.0" x2="511.0" y2="103.0" class="s"/>
+</svg>

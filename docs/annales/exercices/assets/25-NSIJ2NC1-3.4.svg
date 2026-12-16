@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="450" height="290" viewBox="0 0 450 290" style="background: transparent; color-scheme: light dark;">
+<style>
+.t { font-family: Inter, Helvetica, Arial, sans-serif; font-size: 13px; fill: light-dark(#000000, #ffffff); }
+.m { font-family: 'Fira Code', Menlo, Consolas, monospace; font-size: 12px; fill: light-dark(#000000, #ffffff); }
+.s { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; }
+.d { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; stroke-dasharray: 4 3; }
+.f { fill: light-dark(#000000, #ffffff); }
+.g { fill: light-dark(#d9d9d9, #444444); }
+.b { font-weight: 700; }
+.i { font-style: italic; }
+.c { text-anchor: middle; }
+.r { text-anchor: end; }
+</style>
+<defs><marker id="fl" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="6" refX="0" refY="3.0" orient="auto"><path d="M0,0 L11,3.0 L0,6 Z" style="fill: light-dark(#000000, #ffffff);"/></marker><marker id="flr" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="6" refX="11" refY="3.0" orient="auto"><path d="M11,0 L0,3.0 L11,6 Z" style="fill: light-dark(#000000, #ffffff);"/></marker></defs>
+<path d="M336.0,40.0 Q235.0,40.0 145.0,40.0" class="s" marker-end="url(#fl)"/>
+<text x="235.0" y="49.0" class="t c" dominant-baseline="central" >0</text>
+<path d="M96.1,53.9 Q37.3,264.5 225.4,252.8" class="s" marker-end="url(#fl)"/>
+<text x="109.6" y="202.5" class="t c" dominant-baseline="central" >0</text>
+<path d="M144.5,151.2 Q125.0,102.5 109.6,64.0" class="s" marker-end="url(#fl)"/>
+<text x="133.4" y="99.2" class="t c" dominant-baseline="central" >3</text>
+<path d="M163.3,152.1 Q189.5,126.7 206.3,119.4" class="s" marker-end="url(#fl)"/>
+<text x="185.2" y="123.5" class="t c" dominant-baseline="central" >4</text>
+<path d="M226.7,117.9 Q200.5,143.3 183.7,150.6" class="s" marker-end="url(#fl)"/>
+<text x="204.8" y="146.5" class="t c" dominant-baseline="central" >0</text>
+<path d="M336.0,165.0 Q260.0,165.0 195.0,165.0" class="s" marker-end="url(#fl)"/>
+<text x="260.0" y="174.0" class="t c" dominant-baseline="central" >1</text>
+<path d="M370.0,151.0 Q370.0,102.5 370.0,65.0" class="s" marker-end="url(#fl)"/>
+<text x="361.0" y="102.5" class="t c" dominant-baseline="central" >4</text>
+<path d="M357.7,151.9 Q260.2,48.1 144.7,42.2" class="s" marker-end="url(#fl)"/>
+<text x="301.7" y="87.5" class="t c" dominant-baseline="central" >2</text>
+<path d="M284.8,237.4 Q320.0,207.5 346.8,184.7" class="s" marker-end="url(#fl)"/>
+<text x="314.2" y="200.6" class="t c" dominant-baseline="central" >4</text>
+<path d="M245.5,240.3 Q199.6,222.2 168.6,186.5" class="s" marker-end="url(#fl)"/>
+<text x="195.7" y="223.9" class="t c" dominant-baseline="central" >3</text>
+<path d="M174.5,174.7 Q220.4,192.8 251.4,228.5" class="s" marker-end="url(#fl)"/>
+<text x="224.3" y="191.1" class="t c" dominant-baseline="central" >1</text>
+<path d="M258,237 C240,195 300,195 283,227" class="s" marker-end="url(#fl)"/>
+<text x="270.0" y="198.0" class="t c" dominant-baseline="central" >2</text>
+<ellipse cx="100" cy="40" rx="34" ry="14" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="100.0" y="40.0" class="m c" dominant-baseline="central" >01100</text>
+<ellipse cx="370" cy="40" rx="34" ry="14" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="370.0" y="40.0" class="m c" dominant-baseline="central" >00110</text>
+<ellipse cx="240" cy="105" rx="34" ry="14" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="240.0" y="105.0" class="m c" dominant-baseline="central" >01010</text>
+<ellipse cx="150" cy="165" rx="34" ry="14" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="150.0" y="165.0" class="m c" dominant-baseline="central" >10100</text>
+<ellipse cx="370" cy="165" rx="34" ry="14" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="370.0" y="165.0" class="m c" dominant-baseline="central" >10010</text>
+<ellipse cx="270" cy="250" rx="34" ry="14" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="270.0" y="250.0" class="m c" dominant-baseline="central" >11000</text>
+</svg>

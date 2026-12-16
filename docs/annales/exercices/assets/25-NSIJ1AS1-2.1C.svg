@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="175" viewBox="0 0 440 175" style="background: transparent; color-scheme: light dark;">
+<style>
+.t { font-family: Inter, Helvetica, Arial, sans-serif; font-size: 13px; fill: light-dark(#000000, #ffffff); }
+.m { font-family: 'Fira Code', Menlo, Consolas, monospace; font-size: 12px; fill: light-dark(#000000, #ffffff); }
+.s { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; }
+.d { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; stroke-dasharray: 4 3; }
+.f { fill: light-dark(#000000, #ffffff); }
+.g { fill: light-dark(#d9d9d9, #444444); }
+.b { font-weight: 700; }
+.i { font-style: italic; }
+.c { text-anchor: middle; }
+.r { text-anchor: end; }
+</style>
+<defs><marker id="fl" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="6" refX="0" refY="3.0" orient="auto"><path d="M0,0 L11,3.0 L0,6 Z" style="fill: light-dark(#000000, #ffffff);"/></marker><marker id="flr" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="6" refX="11" refY="3.0" orient="auto"><path d="M11,0 L0,3.0 L11,6 Z" style="fill: light-dark(#000000, #ffffff);"/></marker></defs>
+<text x="28.0" y="45.0" class="t c" dominant-baseline="central" >Réveil</text>
+<line x1="55.0" y1="45.0" x2="77.0" y2="45.0" class="s" marker-end="url(#fl)"/>
+<line x1="172.0" y1="45.0" x2="237.0" y2="45.0" class="s" marker-end="url(#fl)"/>
+<text x="210.0" y="30.0" class="t c" dominant-baseline="central" >élection</text>
+<line x1="332.0" y1="35.0" x2="359.2" y2="14.6" class="s" marker-end="url(#fl)"/>
+<text x="385.0" y="10.0" class="t c" dominant-baseline="central" >Fin</text>
+<line x1="320.0" y1="64.0" x2="258.0" y2="122.5" class="s" marker-end="url(#fl)"/>
+<text x="325.0" y="105.0" class="t" dominant-baseline="central" >blocage</text>
+<line x1="172.0" y1="135.0" x2="144.6" y2="76.0" class="s" marker-end="url(#fl)"/>
+<text x="120.0" y="112.0" class="t r" dominant-baseline="central" >déblocage</text>
+<rect x="88.0" y="30.0" width="84.0" height="30.0" rx="2" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="130.0" y="45.0" class="t c" dominant-baseline="central" >prêt</text>
+<rect x="248.0" y="30.0" width="84.0" height="30.0" rx="2" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="290.0" y="45.0" class="t c" dominant-baseline="central" >élu</text>
+<rect x="168.0" y="130.0" width="84.0" height="30.0" rx="2" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="210.0" y="145.0" class="t c" dominant-baseline="central" >bloqué</text>
+</svg>

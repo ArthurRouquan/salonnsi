@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="170" viewBox="0 0 420 170" style="background: transparent; color-scheme: light dark;">
+<style>
+.t { font-family: Inter, Helvetica, Arial, sans-serif; font-size: 13px; fill: light-dark(#000000, #ffffff); }
+.m { font-family: 'Fira Code', Menlo, Consolas, monospace; font-size: 12px; fill: light-dark(#000000, #ffffff); }
+.s { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; }
+.d { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; stroke-dasharray: 4 3; }
+.f { fill: light-dark(#000000, #ffffff); }
+.g { fill: light-dark(#d9d9d9, #444444); }
+.b { font-weight: 700; }
+.i { font-style: italic; }
+.c { text-anchor: middle; }
+.r { text-anchor: end; }
+</style>
+<line x1="105.0" y1="99.0" x2="52.5" y2="131.0" class="s"/>
+<line x1="105.0" y1="99.0" x2="157.5" y2="131.0" class="s"/>
+<line x1="315.0" y1="99.0" x2="262.5" y2="131.0" class="s"/>
+<line x1="210.0" y1="39.0" x2="105.0" y2="71.0" class="s"/>
+<line x1="210.0" y1="39.0" x2="315.0" y2="71.0" class="s"/>
+<ellipse cx="210.0" cy="25" rx="34" ry="14" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="210.0" y="25.0" class="m c" dominant-baseline="central" >(29, 21)</text>
+<ellipse cx="105.0" cy="85" rx="34" ry="14" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="105.0" y="85.0" class="m c" dominant-baseline="central" >(15, 20)</text>
+<ellipse cx="52.5" cy="145" rx="34" ry="14" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="52.5" y="145.0" class="m c" dominant-baseline="central" >(10, 30)</text>
+<ellipse cx="157.5" cy="145" rx="34" ry="14" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="157.5" y="145.0" class="m c" dominant-baseline="central" >(17, 14)</text>
+<ellipse cx="315.0" cy="85" rx="34" ry="14" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="315.0" y="85.0" class="m c" dominant-baseline="central" >(35, 13)</text>
+<ellipse cx="262.5" cy="145" rx="34" ry="14" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="262.5" y="145.0" class="m c" dominant-baseline="central" >(30, 63)</text>
+</svg>

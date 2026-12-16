@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="250" viewBox="0 0 600 250" style="background: transparent; color-scheme: light dark;">
+<style>
+.t { font-family: Inter, Helvetica, Arial, sans-serif; font-size: 13px; fill: light-dark(#000000, #ffffff); }
+.m { font-family: 'Fira Code', Menlo, Consolas, monospace; font-size: 12px; fill: light-dark(#000000, #ffffff); }
+.s { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; }
+.d { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; stroke-dasharray: 4 3; }
+.f { fill: light-dark(#000000, #ffffff); }
+.g { fill: light-dark(#d9d9d9, #444444); }
+.b { font-weight: 700; }
+.i { font-style: italic; }
+.c { text-anchor: middle; }
+.r { text-anchor: end; }
+</style>
+<line x1="60.0" y1="50.0" x2="200.0" y2="50.0" class="s"/>
+<line x1="520.0" y1="50.0" x2="380.0" y2="50.0" class="s"/>
+<line x1="60.0" y1="200.0" x2="200.0" y2="200.0" class="s"/>
+<line x1="520.0" y1="200.0" x2="380.0" y2="200.0" class="s"/>
+<line x1="218.0" y1="50.0" x2="362.0" y2="50.0" class="s"/>
+<text x="290.0" y="39.0" class="t c" dominant-baseline="central" transform="rotate(0.0 290.0 39.0)">Liaison1</text>
+<line x1="380.0" y1="68.0" x2="380.0" y2="182.0" class="s"/>
+<text x="393.2" y="125.0" class="t c" dominant-baseline="central" transform="rotate(90.0 393.2 125.0)">Liaison2</text>
+<line x1="366.2" y1="61.5" x2="303.8" y2="113.5" class="s"/>
+<text x="328.0" y="79.0" class="t c" dominant-baseline="central" transform="rotate(-39.8 328.0 79.0)">Liaison3</text>
+<line x1="213.8" y1="61.5" x2="276.2" y2="113.5" class="s"/>
+<text x="252.0" y="79.0" class="t c" dominant-baseline="central" transform="rotate(39.8 252.0 79.0)">Liaison4</text>
+<line x1="276.2" y1="136.5" x2="213.8" y2="188.5" class="s"/>
+<text x="238.0" y="154.0" class="t c" dominant-baseline="central" transform="rotate(-39.8 238.0 154.0)">Liaison5</text>
+<line x1="218.0" y1="200.0" x2="362.0" y2="200.0" class="s"/>
+<text x="290.0" y="189.0" class="t c" dominant-baseline="central" transform="rotate(0.0 290.0 189.0)">Liaison6</text>
+<circle cx="200.0" cy="50.0" r="18" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="200.0" y="50.0" class="t c" dominant-baseline="central" >R1</text>
+<circle cx="380.0" cy="50.0" r="18" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="380.0" y="50.0" class="t c" dominant-baseline="central" >R2</text>
+<circle cx="290.0" cy="125.0" r="18" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="290.0" y="125.0" class="t c" dominant-baseline="central" >R3</text>
+<circle cx="200.0" cy="200.0" r="18" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="200.0" y="200.0" class="t c" dominant-baseline="central" >R4</text>
+<circle cx="380.0" cy="200.0" r="18" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="380.0" y="200.0" class="t c" dominant-baseline="central" >R5</text>
+<rect x="25.0" y="36.0" width="70.0" height="28.0" rx="0" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="60.0" y="50.0" class="t c" dominant-baseline="central" >SiteA</text>
+<rect x="485.0" y="36.0" width="70.0" height="28.0" rx="0" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="520.0" y="50.0" class="t c" dominant-baseline="central" >SiteB</text>
+<rect x="25.0" y="186.0" width="70.0" height="28.0" rx="0" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="60.0" y="200.0" class="t c" dominant-baseline="central" >SiteD</text>
+<rect x="485.0" y="186.0" width="70.0" height="28.0" rx="0" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="520.0" y="200.0" class="t c" dominant-baseline="central" >SiteC</text>
+</svg>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="390" viewBox="0 0 480 390" style="background: transparent; color-scheme: light dark;">
+<style>
+.t { font-family: Inter, Helvetica, Arial, sans-serif; font-size: 13px; fill: light-dark(#000000, #ffffff); }
+.m { font-family: 'Fira Code', Menlo, Consolas, monospace; font-size: 12px; fill: light-dark(#000000, #ffffff); }
+.s { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; }
+.d { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; stroke-dasharray: 4 3; }
+.f { fill: light-dark(#000000, #ffffff); }
+.g { fill: light-dark(#d9d9d9, #444444); }
+.b { font-weight: 700; }
+.i { font-style: italic; }
+.c { text-anchor: middle; }
+.r { text-anchor: end; }
+</style>
+<line x1="63.7" y1="45.8" x2="177.2" y2="76.0" class="s"/>
+<text x="123.0" y="51.2" class="t b c" dominant-baseline="central" transform="rotate(14.9 123.0 51.2)">FE</text>
+<line x1="206.7" y1="80.1" x2="309.7" y2="81.6" class="s"/>
+<text x="258.3" y="70.9" class="t b c" dominant-baseline="central" transform="rotate(0.8 258.3 70.9)">FE</text>
+<line x1="59.9" y1="52.4" x2="188.6" y2="177.7" class="s"/>
+<text x="131.2" y="107.9" class="t b c" dominant-baseline="central" transform="rotate(44.3 131.2 107.9)">F</text>
+<line x1="192.8" y1="94.9" x2="198.2" y2="173.2" class="s"/>
+<text x="205.5" y="133.3" class="t b c" dominant-baseline="central" transform="rotate(86.0 205.5 133.3)">F</text>
+<line x1="332.5" y1="94.6" x2="427.1" y2="249.5" class="s"/>
+<text x="388.3" y="166.8" class="t b c" dominant-baseline="central" transform="rotate(58.6 388.3 166.8)">F</text>
+<line x1="213.6" y1="192.7" x2="420.6" y2="257.8" class="s"/>
+<text x="320.1" y="215.7" class="t b c" dominant-baseline="central" transform="rotate(17.5 320.1 215.7)">E</text>
+<line x1="200.4" y1="203.2" x2="205.8" y2="273.9" class="s"/>
+<text x="213.1" y="237.8" class="t b c" dominant-baseline="central" transform="rotate(85.7 213.1 237.8)">E</text>
+<line x1="221.8" y1="287.2" x2="420.0" y2="264.0" class="s"/>
+<text x="319.7" y="265.7" class="t b c" dominant-baseline="central" transform="rotate(-6.7 319.7 265.7)">F</text>
+<line x1="435.7" y1="277.3" x2="439.8" y2="348.0" class="s"/>
+<text x="447.7" y="312.1" class="t b c" dominant-baseline="central" transform="rotate(86.8 447.7 312.1)">FE</text>
+<line x1="221.2" y1="293.4" x2="426.3" y2="358.5" class="s"/>
+<text x="326.8" y="316.4" class="t b c" dominant-baseline="central" transform="rotate(17.6 326.8 316.4)">F</text>
+<circle cx="49.2" cy="41.9" r="15" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="49.2" y="41.9" class="t c" dominant-baseline="central" >R1</text>
+<circle cx="191.7" cy="79.9" r="15" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="191.7" y="79.9" class="t c" dominant-baseline="central" >R2</text>
+<circle cx="324.7" cy="81.8" r="15" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="324.7" y="81.8" class="t c" dominant-baseline="central" >R5</text>
+<circle cx="199.3" cy="188.2" r="15" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="199.3" y="188.2" class="t c" dominant-baseline="central" >R3</text>
+<circle cx="434.9" cy="262.3" r="15" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="434.9" y="262.3" class="t c" dominant-baseline="central" >R6</text>
+<circle cx="206.9" cy="288.9" r="15" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="206.9" y="288.9" class="t c" dominant-baseline="central" >R4</text>
+<circle cx="440.6" cy="363.0" r="15" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="440.6" y="363.0" class="t c" dominant-baseline="central" >R7</text>
+</svg>

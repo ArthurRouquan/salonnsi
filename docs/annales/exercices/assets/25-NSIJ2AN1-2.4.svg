@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="135" height="100" viewBox="0 0 135 100" style="background: transparent; color-scheme: light dark;">
+<style>
+.t { font-family: Inter, Helvetica, Arial, sans-serif; font-size: 13px; fill: light-dark(#000000, #ffffff); }
+.m { font-family: 'Fira Code', Menlo, Consolas, monospace; font-size: 12px; fill: light-dark(#000000, #ffffff); }
+.s { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; }
+.d { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; stroke-dasharray: 4 3; }
+.f { fill: light-dark(#000000, #ffffff); }
+.g { fill: light-dark(#d9d9d9, #444444); }
+.b { font-weight: 700; }
+.i { font-style: italic; }
+.c { text-anchor: middle; }
+.r { text-anchor: end; }
+</style>
+<defs><marker id="fl" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="6" refX="0" refY="3.0" orient="auto"><path d="M0,0 L11,3.0 L0,6 Z" style="fill: light-dark(#000000, #ffffff);"/></marker><marker id="flr" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="6" refX="11" refY="3.0" orient="auto"><path d="M11,0 L0,3.0 L11,6 Z" style="fill: light-dark(#000000, #ffffff);"/></marker></defs>
+<rect x="25.0" y="30.0" width="70.0" height="34.0" rx="0" class="s"/>
+<line x1="39.0" y1="30.0" x2="39.0" y2="64.0" class="s"/>
+<line x1="81.0" y1="30.0" x2="81.0" y2="64.0" class="s"/>
+<text x="60.0" y="47.0" class="m c" dominant-baseline="central" >3</text>
+<circle cx="32" cy="47.0" r="2" class="f"/><circle cx="88" cy="47.0" r="2" class="f"/>
+<text x="88.0" y="22.0" class="m c" dominant-baseline="central" style="font-size: 10px;">succ</text>
+<text x="32.0" y="74.0" class="m c" dominant-baseline="central" style="font-size: 10px;">pred</text>
+<path d="M88,47.0 L107,47.0 L107,8 L60.0,8 L60.0,17" class="d" marker-end="url(#fl)"/>
+<path d="M32,47.0 L13,47.0 L13,86 L60.0,86 L60.0,77" class="d" marker-end="url(#fl)"/>
+</svg>

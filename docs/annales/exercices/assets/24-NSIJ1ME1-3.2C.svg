@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="218" viewBox="0 0 560 218" style="background: transparent; color-scheme: light dark;">
+<style>
+.t { font-family: Inter, Helvetica, Arial, sans-serif; font-size: 13px; fill: light-dark(#000000, #ffffff); }
+.m { font-family: 'Fira Code', Menlo, Consolas, monospace; font-size: 12px; fill: light-dark(#000000, #ffffff); }
+.s { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; }
+.d { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; stroke-dasharray: 4 3; }
+.f { fill: light-dark(#000000, #ffffff); }
+.g { fill: light-dark(#d9d9d9, #444444); }
+.b { font-weight: 700; }
+.i { font-style: italic; }
+.c { text-anchor: middle; }
+.r { text-anchor: end; }
+</style>
+<line x1="280.0" y1="22.0" x2="150.0" y2="80.0" class="s"/>
+<line x1="280.0" y1="22.0" x2="410.0" y2="80.0" class="s"/>
+<line x1="150.0" y1="80.0" x2="100.0" y2="138.0" class="s"/>
+<line x1="150.0" y1="80.0" x2="200.0" y2="138.0" class="s"/>
+<line x1="410.0" y1="80.0" x2="350.0" y2="138.0" class="s"/>
+<line x1="410.0" y1="80.0" x2="470.0" y2="138.0" class="s"/>
+<line x1="350.0" y1="138.0" x2="310.0" y2="196.0" class="s"/>
+<line x1="470.0" y1="138.0" x2="510.0" y2="196.0" class="s"/>
+<ellipse cx="280" cy="22" rx="24" ry="14" style="fill: light-dark(#d9d9d9, #444444); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="280.0" y="22.0" class="m c" dominant-baseline="central" >eq1</text>
+<ellipse cx="150" cy="80" rx="24" ry="14" style="fill: light-dark(#d9d9d9, #444444); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="150.0" y="80.0" class="m c" dominant-baseline="central" >eq3</text>
+<ellipse cx="410" cy="80" rx="24" ry="14" style="fill: light-dark(#d9d9d9, #444444); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="410.0" y="80.0" class="m c" dominant-baseline="central" >eq9</text>
+<ellipse cx="100" cy="138" rx="24" ry="14" style="fill: light-dark(#d9d9d9, #444444); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="100.0" y="138.0" class="m c" dominant-baseline="central" >eq11</text>
+<ellipse cx="200" cy="138" rx="24" ry="14" style="fill: light-dark(#d9d9d9, #444444); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="200.0" y="138.0" class="m c" dominant-baseline="central" >eq4</text>
+<ellipse cx="350" cy="138" rx="24" ry="14" style="fill: light-dark(#d9d9d9, #444444); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="350.0" y="138.0" class="m c" dominant-baseline="central" >eq8</text>
+<ellipse cx="470" cy="138" rx="24" ry="14" style="fill: light-dark(#d9d9d9, #444444); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="470.0" y="138.0" class="m c" dominant-baseline="central" >eq6</text>
+<ellipse cx="310" cy="196" rx="24" ry="14" style="fill: light-dark(#d9d9d9, #444444); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="310.0" y="196.0" class="m c" dominant-baseline="central" >eq10</text>
+<ellipse cx="510" cy="196" rx="24" ry="14" style="fill: light-dark(#d9d9d9, #444444); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="510.0" y="196.0" class="m c" dominant-baseline="central" >eq7</text>
+</svg>

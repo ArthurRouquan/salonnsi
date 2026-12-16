@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="150" viewBox="0 0 640 150" style="background: transparent; color-scheme: light dark;">
+<style>
+.t { font-family: Inter, Helvetica, Arial, sans-serif; font-size: 13px; fill: light-dark(#000000, #ffffff); }
+.m { font-family: 'Fira Code', Menlo, Consolas, monospace; font-size: 12px; fill: light-dark(#000000, #ffffff); }
+.s { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; }
+.d { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; stroke-dasharray: 4 3; }
+.f { fill: light-dark(#000000, #ffffff); }
+.g { fill: light-dark(#d9d9d9, #444444); }
+.b { font-weight: 700; }
+.i { font-style: italic; }
+.c { text-anchor: middle; }
+.r { text-anchor: end; }
+</style>
+<defs><marker id="fl" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="6" refX="0" refY="3.0" orient="auto"><path d="M0,0 L11,3.0 L0,6 Z" style="fill: light-dark(#000000, #ffffff);"/></marker><marker id="flr" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="6" refX="11" refY="3.0" orient="auto"><path d="M11,0 L0,3.0 L11,6 Z" style="fill: light-dark(#000000, #ffffff);"/></marker></defs>
+<rect x="10.0" y="20.0" width="150.0" height="118.0" rx="0" class="s"/>
+<line x1="10.0" y1="50.0" x2="160.0" y2="50.0" class="s"/>
+<text x="85.0" y="35.0" class="m b c" dominant-baseline="central" >visiteur</text>
+<text x="22.0" y="65.0" class="m" dominant-baseline="central" text-decoration="underline">id : int</text>
+<text x="22.0" y="85.0" class="m" dominant-baseline="central" >nom : text</text>
+<text x="22.0" y="105.0" class="m" dominant-baseline="central" >prenom : text</text>
+<text x="22.0" y="125.0" class="m" dominant-baseline="central" >date : text</text>
+<rect x="240.0" y="10.0" width="180.0" height="138.0" rx="0" class="s"/>
+<line x1="240.0" y1="40.0" x2="420.0" y2="40.0" class="s"/>
+<text x="330.0" y="25.0" class="m b c" dominant-baseline="central" >photo</text>
+<text x="252.0" y="55.0" class="m" dominant-baseline="central" text-decoration="underline">id : int</text>
+<text x="252.0" y="75.0" class="m" dominant-baseline="central" >#id_visiteur : int</text>
+<text x="252.0" y="95.0" class="m" dominant-baseline="central" >#id_attraction : int</text>
+<text x="252.0" y="115.0" class="m" dominant-baseline="central" >heure : text</text>
+<text x="252.0" y="135.0" class="m" dominant-baseline="central" >prix : float</text>
+<rect x="480.0" y="20.0" width="150.0" height="98.0" rx="0" class="s"/>
+<line x1="480.0" y1="50.0" x2="630.0" y2="50.0" class="s"/>
+<text x="555.0" y="35.0" class="m b c" dominant-baseline="central" >attraction</text>
+<text x="492.0" y="65.0" class="m" dominant-baseline="central" text-decoration="underline">id : int</text>
+<text x="492.0" y="85.0" class="m" dominant-baseline="central" >nom : text</text>
+<text x="492.0" y="105.0" class="m" dominant-baseline="central" >duree : int</text>
+<path d="M240.0,75.0 L200.0,75.0 L200.0,65.0 L171.0,65.0" class="s" marker-end="url(#fl)"/>
+<path d="M420.0,95.0 L450.0,95.0 L450.0,65.0 L469.0,65.0" class="s" marker-end="url(#fl)"/>
+</svg>

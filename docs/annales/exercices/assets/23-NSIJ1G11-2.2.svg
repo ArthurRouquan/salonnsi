@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="730" height="300" viewBox="0 0 730 300" style="background: transparent; color-scheme: light dark;">
+<style>
+.t { font-family: Inter, Helvetica, Arial, sans-serif; font-size: 13px; fill: light-dark(#000000, #ffffff); }
+.m { font-family: 'Fira Code', Menlo, Consolas, monospace; font-size: 12px; fill: light-dark(#000000, #ffffff); }
+.s { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; }
+.d { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; stroke-dasharray: 4 3; }
+.f { fill: light-dark(#000000, #ffffff); }
+.g { fill: light-dark(#d9d9d9, #444444); }
+.b { font-weight: 700; }
+.i { font-style: italic; }
+.c { text-anchor: middle; }
+.r { text-anchor: end; }
+</style>
+<line x1="55.7" y1="138.5" x2="194.3" y2="81.5" class="s"/>
+<text x="120.8" y="99.8" class="t c" dominant-baseline="central" transform="rotate(-22.4 120.8 99.8)">Fast-Ethernet</text>
+<line x1="55.8" y1="151.2" x2="204.2" y2="208.8" class="s"/>
+<text x="134.0" y="169.7" class="t c" dominant-baseline="central" transform="rotate(21.3 134.0 169.7)">Ethernet</text>
+<line x1="226.2" y1="69.8" x2="333.8" y2="35.2" class="s"/>
+<text x="276.6" y="42.0" class="t c" dominant-baseline="central" transform="rotate(-17.8 276.6 42.0)">Ethernet</text>
+<line x1="225.6" y1="81.9" x2="364.4" y2="143.1" class="s"/>
+<text x="299.4" y="102.4" class="t c" dominant-baseline="central" transform="rotate(23.8 299.4 102.4)">Ethernet</text>
+<line x1="235.7" y1="208.6" x2="364.3" y2="156.4" class="s"/>
+<text x="295.9" y="172.3" class="t c" dominant-baseline="central" transform="rotate(-22.1 295.9 172.3)">Fibre</text>
+<line x1="236.1" y1="220.5" x2="363.9" y2="264.5" class="s"/>
+<text x="303.6" y="232.1" class="t c" dominant-baseline="central" transform="rotate(19.0 303.6 232.1)">Fast-Ethernet</text>
+<line x1="394.4" y1="159.1" x2="555.6" y2="260.9" class="s"/>
+<text x="480.9" y="200.7" class="t c" dominant-baseline="central" transform="rotate(32.3 480.9 200.7)">Ethernet</text>
+<line x1="365.7" y1="36.5" x2="674.3" y2="163.5" class="s"/>
+<text x="524.2" y="89.8" class="t c" dominant-baseline="central" transform="rotate(22.4 524.2 89.8)">Fibre</text>
+<line x1="397.0" y1="270.0" x2="553.0" y2="270.0" class="s"/>
+<text x="475.0" y="259.0" class="t c" dominant-baseline="central" transform="rotate(0.0 475.0 259.0)">Fast-Ethernet</text>
+<line x1="583.1" y1="259.1" x2="676.9" y2="180.9" class="s"/>
+<text x="623.0" y="211.5" class="t c" dominant-baseline="central" transform="rotate(-39.8 623.0 211.5)">Fast-Ethernet</text>
+<circle cx="40.0" cy="145.0" r="17" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="40.0" y="145.0" class="t c" dominant-baseline="central" >A</text>
+<circle cx="210.0" cy="75.0" r="17" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="210.0" y="75.0" class="t c" dominant-baseline="central" >B</text>
+<circle cx="350.0" cy="30.0" r="17" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="350.0" y="30.0" class="t c" dominant-baseline="central" >C</text>
+<circle cx="220.0" cy="215.0" r="17" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="220.0" y="215.0" class="t c" dominant-baseline="central" >D</text>
+<circle cx="380.0" cy="150.0" r="17" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="380.0" y="150.0" class="t c" dominant-baseline="central" >E</text>
+<circle cx="380.0" cy="270.0" r="17" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="380.0" y="270.0" class="t c" dominant-baseline="central" >F</text>
+<circle cx="570.0" cy="270.0" r="17" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="570.0" y="270.0" class="t c" dominant-baseline="central" >G</text>
+<circle cx="690.0" cy="170.0" r="17" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="690.0" y="170.0" class="t c" dominant-baseline="central" >H</text>
+</svg>

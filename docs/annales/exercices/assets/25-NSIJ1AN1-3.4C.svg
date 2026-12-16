@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="738" height="246" viewBox="0 0 738 246" style="background: transparent; color-scheme: light dark;">
+<style>
+.t { font-family: Inter, Helvetica, Arial, sans-serif; font-size: 13px; fill: light-dark(#000000, #ffffff); }
+.m { font-family: 'Fira Code', Menlo, Consolas, monospace; font-size: 12px; fill: light-dark(#000000, #ffffff); }
+.s { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; }
+.d { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; stroke-dasharray: 4 3; }
+.f { fill: light-dark(#000000, #ffffff); }
+.g { fill: light-dark(#d9d9d9, #444444); }
+.b { font-weight: 700; }
+.i { font-style: italic; }
+.c { text-anchor: middle; }
+.r { text-anchor: end; }
+</style>
+<line x1="246.0" y1="50.0" x2="334.0" y2="50.0" class="s"/>
+<line x1="174.0" y1="50.0" x2="86.0" y2="50.0" class="s"/>
+<line x1="396.3" y1="74.6" x2="503.7" y2="175.4" class="s"/>
+<line x1="370.0" y1="86.0" x2="370.0" y2="164.0" class="s"/>
+<line x1="566.0" y1="200.0" x2="654.0" y2="200.0" class="s"/>
+<line x1="494.0" y1="200.0" x2="406.0" y2="200.0" class="s"/>
+<circle cx="50.0" cy="50.0" r="36" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="50.0" y="50.0" class="t c" dominant-baseline="central" >Lea</text>
+<circle cx="210.0" cy="50.0" r="36" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="210.0" y="50.0" class="t c" dominant-baseline="central" >Adrien</text>
+<circle cx="370.0" cy="50.0" r="36" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="370.0" y="50.0" class="t c" dominant-baseline="central" >Elisabeth</text>
+<circle cx="370.0" cy="200.0" r="36" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="370.0" y="200.0" class="t c" dominant-baseline="central" >Luca</text>
+<circle cx="530.0" cy="200.0" r="36" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="530.0" y="200.0" class="t c" dominant-baseline="central" >Ian</text>
+<circle cx="690.0" cy="200.0" r="36" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="690.0" y="200.0" class="t c" dominant-baseline="central" >Joseph</text>
+</svg>

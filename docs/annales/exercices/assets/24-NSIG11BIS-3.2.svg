@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="210" viewBox="0 0 560 210" style="background: transparent; color-scheme: light dark;">
+<style>
+.t { font-family: Inter, Helvetica, Arial, sans-serif; font-size: 13px; fill: light-dark(#000000, #ffffff); }
+.m { font-family: 'Fira Code', Menlo, Consolas, monospace; font-size: 12px; fill: light-dark(#000000, #ffffff); }
+.s { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; }
+.d { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; stroke-dasharray: 4 3; }
+.f { fill: light-dark(#000000, #ffffff); }
+.g { fill: light-dark(#d9d9d9, #444444); }
+.b { font-weight: 700; }
+.i { font-style: italic; }
+.c { text-anchor: middle; }
+.r { text-anchor: end; }
+</style>
+<line x1="40.0" y1="165.0" x2="520.0" y2="165.0" class="s"/>
+<text x="520.0" y="183.0" class="t r" dominant-baseline="central" >surface terrestre</text>
+<line x1="110.0" y1="165.0" x2="110.0" y2="125.0" class="d"/>
+<line x1="430.0" y1="165.0" x2="430.0" y2="45.0" class="d"/>
+<text x="102.0" y="145.0" class="t r" dominant-baseline="central" >altitude de A</text>
+<text x="438.0" y="85.0" class="t" dominant-baseline="central" >altitude de B</text>
+<line x1="110.0" y1="125.0" x2="430.0" y2="125.0" class="d"/>
+<polyline points="420.0,125.0 420.0,115.0 430.0,115.0" class="s"/>
+<text x="270.0" y="137.0" class="t c" dominant-baseline="central" >distance de A à B (sans l’altitude)</text>
+<line x1="110.0" y1="125.0" x2="430.0" y2="45.0" class="s"/>
+<text x="267.3" y="74.3" class="t c" dominant-baseline="central" transform="rotate(-14.0 267.3 74.3)">distance de A à B (avec l’altitude)</text>
+<circle cx="110" cy="125" r="5" class="f"/>
+<circle cx="430" cy="45" r="5" class="f"/>
+<text x="105.0" y="183.0" class="t" dominant-baseline="central" >A (latitude, longitude, altitude)</text>
+<text x="440.0" y="29.0" class="t r" dominant-baseline="central" >B (latitude, longitude, altitude)</text>
+</svg>

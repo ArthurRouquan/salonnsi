@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="130" height="130" viewBox="0 0 130 130" style="background: transparent; color-scheme: light dark;">
+<style>
+.t { font-family: Inter, Helvetica, Arial, sans-serif; font-size: 13px; fill: light-dark(#000000, #ffffff); }
+.m { font-family: 'Fira Code', Menlo, Consolas, monospace; font-size: 12px; fill: light-dark(#000000, #ffffff); }
+.s { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; }
+.d { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; stroke-dasharray: 4 3; }
+.f { fill: light-dark(#000000, #ffffff); }
+.g { fill: light-dark(#d9d9d9, #444444); }
+.b { font-weight: 700; }
+.i { font-style: italic; }
+.c { text-anchor: middle; }
+.r { text-anchor: end; }
+</style>
+<text x="37.0" y="15.0" class="t c" dominant-baseline="central" >0</text>
+<text x="61.0" y="15.0" class="t c" dominant-baseline="central" >1</text>
+<text x="85.0" y="15.0" class="t c" dominant-baseline="central" >2</text>
+<text x="15.0" y="37.0" class="t c" dominant-baseline="central" >0</text>
+<text x="15.0" y="61.0" class="t c" dominant-baseline="central" >1</text>
+<text x="15.0" y="85.0" class="t c" dominant-baseline="central" >2</text>
+<text x="15.0" y="109.0" class="t c" dominant-baseline="central" >3</text>
+<text x="37.0" y="37.0" class="t c" dominant-baseline="central">3</text>
+<rect x="49.0" y="25.0" width="24.0" height="24.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="61.0" y="37.0" class="t c" dominant-baseline="central">4</text>
+<text x="85.0" y="37.0" class="t c" dominant-baseline="central">2</text>
+<rect x="25.0" y="49.0" width="24.0" height="24.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="37.0" y="61.0" class="t c" dominant-baseline="central">4</text>
+<text x="61.0" y="61.0" class="t c" dominant-baseline="central">5</text>
+<text x="85.0" y="61.0" class="t c" dominant-baseline="central">6</text>
+<text x="37.0" y="85.0" class="t c" dominant-baseline="central">3</text>
+<rect x="49.0" y="73.0" width="24.0" height="24.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="61.0" y="85.0" class="t c" dominant-baseline="central">2</text>
+<text x="85.0" y="85.0" class="t c" dominant-baseline="central">1</text>
+<text x="37.0" y="109.0" class="t c" dominant-baseline="central">7</text>
+<text x="61.0" y="109.0" class="t c" dominant-baseline="central">8</text>
+<rect x="73.0" y="97.0" width="24.0" height="24.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="85.0" y="109.0" class="t c" dominant-baseline="central">6</text>
+<line x1="25.0" y1="25.0" x2="97.0" y2="25.0" class="s"/>
+<line x1="25.0" y1="49.0" x2="97.0" y2="49.0" class="s"/>
+<line x1="25.0" y1="73.0" x2="97.0" y2="73.0" class="s"/>
+<line x1="25.0" y1="97.0" x2="97.0" y2="97.0" class="s"/>
+<line x1="25.0" y1="121.0" x2="97.0" y2="121.0" class="s"/>
+<line x1="25.0" y1="25.0" x2="25.0" y2="121.0" class="s"/>
+<line x1="49.0" y1="25.0" x2="49.0" y2="121.0" class="s"/>
+<line x1="73.0" y1="25.0" x2="73.0" y2="121.0" class="s"/>
+<line x1="97.0" y1="25.0" x2="97.0" y2="121.0" class="s"/>
+</svg>

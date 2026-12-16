@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="240" viewBox="0 0 400 240" style="background: transparent; color-scheme: light dark;">
+<style>
+.t { font-family: Inter, Helvetica, Arial, sans-serif; font-size: 13px; fill: light-dark(#000000, #ffffff); }
+.m { font-family: 'Fira Code', Menlo, Consolas, monospace; font-size: 12px; fill: light-dark(#000000, #ffffff); }
+.s { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; }
+.d { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; stroke-dasharray: 4 3; }
+.f { fill: light-dark(#000000, #ffffff); }
+.g { fill: light-dark(#d9d9d9, #444444); }
+.b { font-weight: 700; }
+.i { font-style: italic; }
+.c { text-anchor: middle; }
+.r { text-anchor: end; }
+</style>
+<line x1="98.0" y1="49.3" x2="312.0" y2="40.7" class="s"/>
+<line x1="75.9" y1="67.5" x2="64.1" y2="117.5" class="s"/>
+<line x1="76.8" y1="128.5" x2="173.2" y2="91.5" class="s"/>
+<line x1="205.7" y1="93.7" x2="264.3" y2="126.3" class="s"/>
+<line x1="288.4" y1="119.1" x2="321.6" y2="55.9" class="s"/>
+<line x1="72.7" y1="147.7" x2="117.3" y2="192.3" class="s"/>
+<line x1="148.0" y1="205.0" x2="322.0" y2="205.0" class="s"/>
+<line x1="291.7" y1="148.7" x2="328.3" y2="191.3" class="s"/>
+<circle cx="80.0" cy="50.0" r="18" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="80.0" y="50.0" class="t c" dominant-baseline="central" >G</text>
+<circle cx="330.0" cy="40.0" r="18" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="330.0" y="40.0" class="t c" dominant-baseline="central" >F</text>
+<circle cx="190.0" cy="85.0" r="18" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="190.0" y="85.0" class="t c" dominant-baseline="central" >A</text>
+<circle cx="60.0" cy="135.0" r="18" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="60.0" y="135.0" class="t c" dominant-baseline="central" >B</text>
+<circle cx="280.0" cy="135.0" r="18" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="280.0" y="135.0" class="t c" dominant-baseline="central" >C</text>
+<circle cx="130.0" cy="205.0" r="18" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="130.0" y="205.0" class="t c" dominant-baseline="central" >E</text>
+<circle cx="340.0" cy="205.0" r="18" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="340.0" y="205.0" class="t c" dominant-baseline="central" >D</text>
+</svg>

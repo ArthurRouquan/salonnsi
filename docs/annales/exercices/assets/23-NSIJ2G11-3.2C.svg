@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="360" viewBox="0 0 420 360" style="background: transparent; color-scheme: light dark;">
+<style>
+.t { font-family: Inter, Helvetica, Arial, sans-serif; font-size: 13px; fill: light-dark(#000000, #ffffff); }
+.m { font-family: 'Fira Code', Menlo, Consolas, monospace; font-size: 12px; fill: light-dark(#000000, #ffffff); }
+.s { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; }
+.d { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; stroke-dasharray: 4 3; }
+.f { fill: light-dark(#000000, #ffffff); }
+.g { fill: light-dark(#d9d9d9, #444444); }
+.b { font-weight: 700; }
+.i { font-style: italic; }
+.c { text-anchor: middle; }
+.r { text-anchor: end; }
+</style>
+<line x1="75.6" y1="62.4" x2="104.4" y2="87.6" class="s"/>
+<line x1="155.6" y1="132.4" x2="184.4" y2="157.6" class="s"/>
+<line x1="235.6" y1="202.4" x2="264.4" y2="227.6" class="s"/>
+<line x1="315.6" y1="272.4" x2="344.4" y2="297.6" class="s"/>
+<circle cx="50.0" cy="40.0" r="34" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="50.0" y="40.0" class="t c" dominant-baseline="central" >chameau</text>
+<circle cx="130.0" cy="110.0" r="34" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="130.0" y="110.0" class="t c" dominant-baseline="central" >gnou</text>
+<circle cx="210.0" cy="180.0" r="34" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="210.0" y="180.0" class="t c" dominant-baseline="central" >pingouin</text>
+<circle cx="290.0" cy="250.0" r="34" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="290.0" y="250.0" class="t c" dominant-baseline="central" >python</text>
+<circle cx="370.0" cy="320.0" r="34" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="370.0" y="320.0" class="t c" dominant-baseline="central" >renard</text>
+</svg>

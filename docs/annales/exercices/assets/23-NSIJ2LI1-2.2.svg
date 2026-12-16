@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="250" viewBox="0 0 560 250" style="background: transparent; color-scheme: light dark;">
+<style>
+.t { font-family: Inter, Helvetica, Arial, sans-serif; font-size: 13px; fill: light-dark(#000000, #ffffff); }
+.m { font-family: 'Fira Code', Menlo, Consolas, monospace; font-size: 12px; fill: light-dark(#000000, #ffffff); }
+.s { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; }
+.d { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; stroke-dasharray: 4 3; }
+.f { fill: light-dark(#000000, #ffffff); }
+.g { fill: light-dark(#d9d9d9, #444444); }
+.b { font-weight: 700; }
+.i { font-style: italic; }
+.c { text-anchor: middle; }
+.r { text-anchor: end; }
+</style>
+<defs><marker id="fl" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="6" refX="0" refY="3.0" orient="auto"><path d="M0,0 L11,3.0 L0,6 Z" style="fill: light-dark(#000000, #ffffff);"/></marker><marker id="flr" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="6" refX="11" refY="3.0" orient="auto"><path d="M11,0 L0,3.0 L11,6 Z" style="fill: light-dark(#000000, #ffffff);"/></marker></defs>
+<text x="280.0" y="20.0" class="m c" dominant-baseline="central" >[140,78,115,94]</text>
+<text x="140.0" y="70.0" class="m c" dominant-baseline="central" >[140,78]</text>
+<text x="420.0" y="70.0" class="m c" dominant-baseline="central" >[115,94]</text>
+<text x="80.0" y="120.0" class="m c" dominant-baseline="central" >[140]</text>
+<text x="200.0" y="120.0" class="m c" dominant-baseline="central" >[78]</text>
+<text x="360.0" y="120.0" class="m c" dominant-baseline="central" >[115]</text>
+<text x="480.0" y="120.0" class="m c" dominant-baseline="central" >[94]</text>
+<text x="140.0" y="170.0" class="m c" dominant-baseline="central" >[78,140]</text>
+<text x="420.0" y="170.0" class="m c" dominant-baseline="central" >[94,115]</text>
+<text x="280.0" y="220.0" class="m c" dominant-baseline="central" >[78,94,115,140]</text>
+<line x1="250.0" y1="30.0" x2="170.4" y2="56.5" class="s" marker-end="url(#fl)"/>
+<line x1="310.0" y1="30.0" x2="389.6" y2="56.5" class="s" marker-end="url(#fl)"/>
+<line x1="125.0" y1="80.0" x2="98.4" y2="102.8" class="s" marker-end="url(#fl)"/>
+<line x1="155.0" y1="80.0" x2="181.6" y2="102.8" class="s" marker-end="url(#fl)"/>
+<line x1="405.0" y1="80.0" x2="378.4" y2="102.8" class="s" marker-end="url(#fl)"/>
+<line x1="435.0" y1="80.0" x2="461.6" y2="102.8" class="s" marker-end="url(#fl)"/>
+<line x1="90.0" y1="130.0" x2="116.6" y2="152.8" class="s" marker-end="url(#fl)"/>
+<line x1="190.0" y1="130.0" x2="163.4" y2="152.8" class="s" marker-end="url(#fl)"/>
+<line x1="370.0" y1="130.0" x2="396.6" y2="152.8" class="s" marker-end="url(#fl)"/>
+<line x1="470.0" y1="130.0" x2="443.4" y2="152.8" class="s" marker-end="url(#fl)"/>
+<line x1="160.0" y1="180.0" x2="239.6" y2="206.5" class="s" marker-end="url(#fl)"/>
+<line x1="400.0" y1="180.0" x2="320.4" y2="206.5" class="s" marker-end="url(#fl)"/>
+</svg>

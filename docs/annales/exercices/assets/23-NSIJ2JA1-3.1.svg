@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="592" height="80" viewBox="0 0 592 80" style="background: transparent; color-scheme: light dark;">
+<style>
+.t { font-family: Inter, Helvetica, Arial, sans-serif; font-size: 13px; fill: light-dark(#000000, #ffffff); }
+.m { font-family: 'Fira Code', Menlo, Consolas, monospace; font-size: 12px; fill: light-dark(#000000, #ffffff); }
+.s { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; }
+.d { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; stroke-dasharray: 4 3; }
+.f { fill: light-dark(#000000, #ffffff); }
+.g { fill: light-dark(#d9d9d9, #444444); }
+.b { font-weight: 700; }
+.i { font-style: italic; }
+.c { text-anchor: middle; }
+.r { text-anchor: end; }
+</style>
+<rect x="10.0" y="15.0" width="90.0" height="50.0" rx="0" class="s"/>
+<text x="55.0" y="40.0" class="t c" dominant-baseline="central" >Départ</text>
+<rect x="100.0" y="15.0" width="62.0" height="50.0" rx="0" class="s"/>
+<text x="131.0" y="40.0" class="t c" dominant-baseline="central" >4</text>
+<rect x="162.0" y="15.0" width="62.0" height="50.0" rx="0" class="s"/>
+<text x="193.0" y="40.0" class="t c" dominant-baseline="central" >-3</text>
+<rect x="224.0" y="15.0" width="62.0" height="50.0" rx="0" class="s"/>
+<text x="255.0" y="40.0" class="t c" dominant-baseline="central" >-1</text>
+<rect x="286.0" y="15.0" width="62.0" height="50.0" rx="0" class="s"/>
+<text x="317.0" y="40.0" class="t c" dominant-baseline="central" >3</text>
+<rect x="348.0" y="15.0" width="62.0" height="50.0" rx="0" class="s"/>
+<text x="379.0" y="40.0" class="t c" dominant-baseline="central" >-2</text>
+<rect x="410.0" y="15.0" width="62.0" height="50.0" rx="0" class="s"/>
+<text x="441.0" y="40.0" class="t c" dominant-baseline="central" >-3</text>
+<rect x="472.0" y="15.0" width="100.0" height="50.0" rx="0" class="s"/>
+<text x="522.0" y="40.0" class="t c" dominant-baseline="central" >Arrivée</text>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="270" viewBox="0 0 640 270" style="background: transparent; color-scheme: light dark;">
+<style>
+.t { font-family: Inter, Helvetica, Arial, sans-serif; font-size: 13px; fill: light-dark(#000000, #ffffff); }
+.m { font-family: 'Fira Code', Menlo, Consolas, monospace; font-size: 12px; fill: light-dark(#000000, #ffffff); }
+.s { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; }
+.d { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; stroke-dasharray: 4 3; }
+.f { fill: light-dark(#000000, #ffffff); }
+.g { fill: light-dark(#d9d9d9, #444444); }
+.b { font-weight: 700; }
+.i { font-style: italic; }
+.c { text-anchor: middle; }
+.r { text-anchor: end; }
+</style>
+<line x1="220.0" y1="50.0" x2="420.0" y2="50.0" class="s"/>
+<line x1="220.0" y1="50.0" x2="220.0" y2="210.0" class="s"/>
+<line x1="220.0" y1="210.0" x2="420.0" y2="50.0" class="s"/>
+<line x1="420.0" y1="50.0" x2="420.0" y2="210.0" class="s"/>
+<line x1="220.0" y1="210.0" x2="420.0" y2="210.0" class="s"/>
+<line x1="70.0" y1="50.0" x2="220.0" y2="50.0" class="s"/>
+<line x1="420.0" y1="50.0" x2="530.0" y2="50.0" class="s"/>
+<line x1="420.0" y1="210.0" x2="530.0" y2="210.0" class="s"/>
+<line x1="80.0" y1="210.0" x2="220.0" y2="210.0" class="s"/>
+<rect x="15.0" y="25.0" width="110.0" height="50.0" rx="10" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="70.0" y="50.0" class="t c" dominant-baseline="central" >Siège social</text>
+<rect x="515.0" y="25.0" width="110.0" height="50.0" rx="10" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="570.0" y="50.0" class="t c" dominant-baseline="central" >Réseau café 1</text>
+<rect x="515.0" y="185.0" width="110.0" height="50.0" rx="10" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="570.0" y="210.0" class="t c" dominant-baseline="central" >Réseau café 2</text>
+<rect x="40.0" y="195.0" width="80.0" height="30.0" rx="15" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="80.0" y="210.0" class="t c" dominant-baseline="central" >Internet</text>
+<text x="320.0" y="38.0" class="t c" dominant-baseline="central" >Fibre</text>
+<text x="320.0" y="198.0" class="t c" dominant-baseline="central" >Fast Ethernet</text>
+<text x="205.0" y="130.0" class="t c" dominant-baseline="central" transform="rotate(-90 205 130)">Ethernet</text>
+<text x="435.0" y="130.0" class="t c" dominant-baseline="central" transform="rotate(-90 435 130)">Fast Ethernet</text>
+<text x="326.2" y="137.8" class="t c" dominant-baseline="central" transform="rotate(-38.7 326.2 137.8)">Ethernet</text>
+<circle cx="220.0" cy="50.0" r="17" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="220.0" y="50.0" class="t c" dominant-baseline="central" >4</text>
+<circle cx="420.0" cy="50.0" r="17" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="420.0" y="50.0" class="t c" dominant-baseline="central" >3</text>
+<circle cx="220.0" cy="210.0" r="17" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="220.0" y="210.0" class="t c" dominant-baseline="central" >1</text>
+<circle cx="420.0" cy="210.0" r="17" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="420.0" y="210.0" class="t c" dominant-baseline="central" >2</text>
+</svg>

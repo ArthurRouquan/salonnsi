@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="710" height="335" viewBox="0 0 710 335" style="background: transparent; color-scheme: light dark;">
+<style>
+.t { font-family: Inter, Helvetica, Arial, sans-serif; font-size: 13px; fill: light-dark(#000000, #ffffff); }
+.m { font-family: 'Fira Code', Menlo, Consolas, monospace; font-size: 12px; fill: light-dark(#000000, #ffffff); }
+.s { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; }
+.d { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; stroke-dasharray: 4 3; }
+.f { fill: light-dark(#000000, #ffffff); }
+.g { fill: light-dark(#d9d9d9, #444444); }
+.b { font-weight: 700; }
+.i { font-style: italic; }
+.c { text-anchor: middle; }
+.r { text-anchor: end; }
+</style>
+<defs><marker id="fl" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="6" refX="0" refY="3.0" orient="auto"><path d="M0,0 L11,3.0 L0,6 Z" style="fill: light-dark(#000000, #ffffff);"/></marker><marker id="flr" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="6" refX="11" refY="3.0" orient="auto"><path d="M11,0 L0,3.0 L11,6 Z" style="fill: light-dark(#000000, #ffffff);"/></marker></defs>
+<rect x="40.0" y="10.0" width="128.2" height="138.0" rx="0" class="s"/>
+<line x1="40.0" y1="40.0" x2="168.2" y2="40.0" class="s"/>
+<text x="104.1" y="25.0" class="m b c" dominant-baseline="central" >patient</text>
+<text x="52.0" y="55.0" class="m" dominant-baseline="central" text-decoration="underline">num_SS</text>
+<text x="52.0" y="75.0" class="m" dominant-baseline="central" >nom</text>
+<text x="52.0" y="95.0" class="m" dominant-baseline="central" >prenom</text>
+<text x="52.0" y="115.0" class="m" dominant-baseline="central" >date_naissance</text>
+<text x="52.0" y="135.0" class="m" dominant-baseline="central" >lieu_naissance</text>
+<rect x="330.0" y="10.0" width="157.4" height="138.0" rx="0" class="s"/>
+<line x1="330.0" y1="40.0" x2="487.4" y2="40.0" class="s"/>
+<text x="408.7" y="25.0" class="m b c" dominant-baseline="central" >hospitalisation</text>
+<text x="342.0" y="55.0" class="m" dominant-baseline="central" text-decoration="underline">id_hospitalisation</text>
+<text x="342.0" y="75.0" class="m" dominant-baseline="central" >#num_SS</text>
+<text x="342.0" y="95.0" class="m" dominant-baseline="central" >date</text>
+<text x="342.0" y="115.0" class="m" dominant-baseline="central" >duree</text>
+<text x="342.0" y="135.0" class="m" dominant-baseline="central" >service</text>
+<rect x="40.0" y="200.0" width="91.7" height="138.0" rx="0" class="s"/>
+<line x1="40.0" y1="230.0" x2="131.7" y2="230.0" class="s"/>
+<text x="85.8" y="215.0" class="m b c" dominant-baseline="central" >examen</text>
+<text x="52.0" y="245.0" class="m" dominant-baseline="central" text-decoration="underline">id_examen</text>
+<text x="52.0" y="265.0" class="m" dominant-baseline="central" >#num_SS</text>
+<text x="52.0" y="285.0" class="m" dominant-baseline="central" >date</text>
+<text x="52.0" y="305.0" class="m" dominant-baseline="central" >type</text>
+<text x="52.0" y="325.0" class="m" dominant-baseline="central" >fichiers</text>
+<rect x="330.0" y="200.0" width="135.5" height="118.0" rx="0" class="s"/>
+<line x1="330.0" y1="230.0" x2="465.5" y2="230.0" class="s"/>
+<text x="397.8" y="215.0" class="m b c" dominant-baseline="central" >consultation</text>
+<text x="342.0" y="245.0" class="m" dominant-baseline="central" text-decoration="underline">id_consultation</text>
+<text x="342.0" y="265.0" class="m" dominant-baseline="central" >#num_SS</text>
+<text x="342.0" y="285.0" class="m" dominant-baseline="central" >#id_medecin</text>
+<text x="342.0" y="305.0" class="m" dominant-baseline="central" >date</text>
+<rect x="580.0" y="200.0" width="99.0" height="118.0" rx="0" class="s"/>
+<line x1="580.0" y1="230.0" x2="679.0" y2="230.0" class="s"/>
+<text x="629.5" y="215.0" class="m b c" dominant-baseline="central" >medecin</text>
+<text x="592.0" y="245.0" class="m" dominant-baseline="central" text-decoration="underline">id_medecin</text>
+<text x="592.0" y="265.0" class="m" dominant-baseline="central" >nom</text>
+<text x="592.0" y="285.0" class="m" dominant-baseline="central" >prenom</text>
+<text x="592.0" y="305.0" class="m" dominant-baseline="central" >service</text>
+<path d="M330.0,75.0 L249.1,75.0 L249.1,55.0 L179.2,55.0" class="s" marker-end="url(#fl)"/>
+<path d="M40,265 L18,265 L18,55 L29,55" class="s" marker-end="url(#fl)"/>
+<path d="M330,265 L285,265 L285,63 L179.2,63" class="s" marker-end="url(#fl)"/>
+<path d="M465.5,285.0 L522.8,285.0 L522.8,245.0 L569.0,245.0" class="s" marker-end="url(#fl)"/>
+</svg>

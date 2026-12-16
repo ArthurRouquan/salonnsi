@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="290" viewBox="0 0 700 290" style="background: transparent; color-scheme: light dark;">
+<style>
+.t { font-family: Inter, Helvetica, Arial, sans-serif; font-size: 13px; fill: light-dark(#000000, #ffffff); }
+.m { font-family: 'Fira Code', Menlo, Consolas, monospace; font-size: 12px; fill: light-dark(#000000, #ffffff); }
+.s { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; }
+.d { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; stroke-dasharray: 4 3; }
+.f { fill: light-dark(#000000, #ffffff); }
+.g { fill: light-dark(#d9d9d9, #444444); }
+.b { font-weight: 700; }
+.i { font-style: italic; }
+.c { text-anchor: middle; }
+.r { text-anchor: end; }
+</style>
+<rect x="20.0" y="70.0" width="150.0" height="118.0" rx="0" class="s"/>
+<line x1="20.0" y1="100.0" x2="170.0" y2="100.0" class="s"/>
+<text x="95.0" y="85.0" class="m b c" dominant-baseline="central" >Membre</text>
+<text x="32.0" y="115.0" class="m" dominant-baseline="central" text-decoration="underline">id_membre</text>
+<text x="32.0" y="135.0" class="m" dominant-baseline="central" >nom</text>
+<text x="32.0" y="155.0" class="m" dominant-baseline="central" >prenom</text>
+<text x="32.0" y="175.0" class="m" dominant-baseline="central" >cp</text>
+<rect x="270.0" y="10.0" width="150.0" height="78.0" rx="0" class="s"/>
+<line x1="270.0" y1="40.0" x2="420.0" y2="40.0" class="s"/>
+<text x="345.0" y="25.0" class="m b c" dominant-baseline="central" >Possede</text>
+<text x="282.0" y="55.0" class="m" dominant-baseline="central" text-decoration="underline">#id_membre</text>
+<text x="282.0" y="75.0" class="m" dominant-baseline="central" text-decoration="underline">#id_objet</text>
+<rect x="260.0" y="120.0" width="170.0" height="138.0" rx="0" class="s"/>
+<line x1="260.0" y1="150.0" x2="430.0" y2="150.0" class="s"/>
+<text x="345.0" y="135.0" class="m b c" dominant-baseline="central" >Reservation</text>
+<text x="272.0" y="165.0" class="m" dominant-baseline="central" text-decoration="underline">id_reservation</text>
+<text x="272.0" y="185.0" class="m" dominant-baseline="central" >#id_objet</text>
+<text x="272.0" y="205.0" class="m" dominant-baseline="central" >#id_membre</text>
+<text x="272.0" y="225.0" class="m" dominant-baseline="central" >date_location</text>
+<text x="272.0" y="245.0" class="m" dominant-baseline="central" >date_retour</text>
+<rect x="520.0" y="70.0" width="150.0" height="98.0" rx="0" class="s"/>
+<line x1="520.0" y1="100.0" x2="670.0" y2="100.0" class="s"/>
+<text x="595.0" y="85.0" class="m b c" dominant-baseline="central" >Objet</text>
+<text x="532.0" y="115.0" class="m" dominant-baseline="central" text-decoration="underline">id_objet</text>
+<text x="532.0" y="135.0" class="m" dominant-baseline="central" >description</text>
+<text x="532.0" y="155.0" class="m" dominant-baseline="central" >tarif</text>
+<path d="M170,115 C220.0,115 220.0,55 270,55" class="s"/>
+<path d="M170,115 C215.0,115 215.0,205 260,205" class="s"/>
+<path d="M520,115 C470.0,115 470.0,75 420,75" class="s"/>
+<path d="M520,115 C475.0,115 475.0,185 430,185" class="s"/>
+</svg>
