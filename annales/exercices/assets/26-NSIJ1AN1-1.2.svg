@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="466" height="86" viewBox="0 0 466 86" style="background: transparent; color-scheme: light dark;">
+<style>
+.t { font-family: Inter, Helvetica, Arial, sans-serif; font-size: 13px; fill: light-dark(#000000, #ffffff); }
+.m { font-family: 'Fira Code', Menlo, Consolas, monospace; font-size: 12px; fill: light-dark(#000000, #ffffff); }
+.s { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; }
+.d { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; stroke-dasharray: 4 3; }
+.f { fill: light-dark(#000000, #ffffff); }
+.b { font-weight: 700; }
+.c { text-anchor: middle; }
+.r { text-anchor: end; }
+</style>
+
+<rect x="1" y="1" width="14" height="14" class="f"/>
+<rect x="15" y="1" width="14" height="14" class="f"/>
+<rect x="29" y="1" width="14" height="14" class="f"/>
+<rect x="43" y="1" width="14" height="14" class="f"/>
+<line x1="1" y1="1" x2="1" y2="85" class="s"/>
+<line x1="15" y1="1" x2="15" y2="85" class="s"/>
+<line x1="29" y1="1" x2="29" y2="85" class="s"/>
+<line x1="43" y1="1" x2="43" y2="85" class="s"/>
+<line x1="57" y1="1" x2="57" y2="85" class="s"/>
+<line x1="71" y1="1" x2="71" y2="85" class="s"/>
+<line x1="85" y1="1" x2="85" y2="85" class="s"/>
+<line x1="99" y1="1" x2="99" y2="85" class="s"/>
+<line x1="1" y1="1" x2="99" y2="1" class="s"/>
+<line x1="1" y1="15" x2="99" y2="15" class="s"/>
+<line x1="1" y1="29" x2="99" y2="29" class="s"/>
+<line x1="1" y1="43" x2="99" y2="43" class="s"/>
+<line x1="1" y1="57" x2="99" y2="57" class="s"/>
+<line x1="1" y1="71" x2="99" y2="71" class="s"/>
+<line x1="1" y1="85" x2="99" y2="85" class="s"/>
+<circle cx="22.0" cy="8.0" r="2.2" style="fill: light-dark(#ffffff, #000000);"/>
+<rect x="137" y="1" width="14" height="14" class="f"/>
+<rect x="151" y="1" width="14" height="14" class="f"/>
+<rect x="165" y="1" width="14" height="14" class="f"/>
+<rect x="179" y="1" width="14" height="14" class="f"/>
+<line x1="123" y1="1" x2="123" y2="85" class="s"/>
+<line x1="137" y1="1" x2="137" y2="85" class="s"/>
+<line x1="151" y1="1" x2="151" y2="85" class="s"/>
+<line x1="165" y1="1" x2="165" y2="85" class="s"/>
+<line x1="179" y1="1" x2="179" y2="85" class="s"/>
+<line x1="193" y1="1" x2="193" y2="85" class="s"/>
+<line x1="207" y1="1" x2="207" y2="85" class="s"/>
+<line x1="221" y1="1" x2="221" y2="85" class="s"/>
+<line x1="123" y1="1" x2="221" y2="1" class="s"/>
+<line x1="123" y1="15" x2="221" y2="15" class="s"/>
+<line x1="123" y1="29" x2="221" y2="29" class="s"/>
+<line x1="123" y1="43" x2="221" y2="43" class="s"/>
+<line x1="123" y1="57" x2="221" y2="57" class="s"/>
+<line x1="123" y1="71" x2="221" y2="71" class="s"/>
+<line x1="123" y1="85" x2="221" y2="85" class="s"/>
+<circle cx="144.0" cy="8.0" r="2.2" style="fill: light-dark(#ffffff, #000000);"/>
+<rect x="259" y="1" width="14" height="14" class="f"/>
+<rect x="259" y="15" width="14" height="14" class="f"/>
+<rect x="259" y="29" width="14" height="14" class="f"/>
+<rect x="259" y="43" width="14" height="14" class="f"/>
+<line x1="245" y1="1" x2="245" y2="85" class="s"/>
+<line x1="259" y1="1" x2="259" y2="85" class="s"/>
+<line x1="273" y1="1" x2="273" y2="85" class="s"/>
+<line x1="287" y1="1" x2="287" y2="85" class="s"/>
+<line x1="301" y1="1" x2="301" y2="85" class="s"/>
+<line x1="315" y1="1" x2="315" y2="85" class="s"/>
+<line x1="329" y1="1" x2="329" y2="85" class="s"/>
+<line x1="343" y1="1" x2="343" y2="85" class="s"/>
+<line x1="245" y1="1" x2="343" y2="1" class="s"/>
+<line x1="245" y1="15" x2="343" y2="15" class="s"/>
+<line x1="245" y1="29" x2="343" y2="29" class="s"/>
+<line x1="245" y1="43" x2="343" y2="43" class="s"/>
+<line x1="245" y1="57" x2="343" y2="57" class="s"/>
+<line x1="245" y1="71" x2="343" y2="71" class="s"/>
+<line x1="245" y1="85" x2="343" y2="85" class="s"/>
+<circle cx="266.0" cy="8.0" r="2.2" style="fill: light-dark(#ffffff, #000000);"/>
+<rect x="381" y="1" width="14" height="14" class="f"/>
+<rect x="395" y="15" width="14" height="14" class="f"/>
+<rect x="409" y="29" width="14" height="14" class="f"/>
+<rect x="423" y="43" width="14" height="14" class="f"/>
+<line x1="367" y1="1" x2="367" y2="85" class="s"/>
+<line x1="381" y1="1" x2="381" y2="85" class="s"/>
+<line x1="395" y1="1" x2="395" y2="85" class="s"/>
+<line x1="409" y1="1" x2="409" y2="85" class="s"/>
+<line x1="423" y1="1" x2="423" y2="85" class="s"/>
+<line x1="437" y1="1" x2="437" y2="85" class="s"/>
+<line x1="451" y1="1" x2="451" y2="85" class="s"/>
+<line x1="465" y1="1" x2="465" y2="85" class="s"/>
+<line x1="367" y1="1" x2="465" y2="1" class="s"/>
+<line x1="367" y1="15" x2="465" y2="15" class="s"/>
+<line x1="367" y1="29" x2="465" y2="29" class="s"/>
+<line x1="367" y1="43" x2="465" y2="43" class="s"/>
+<line x1="367" y1="57" x2="465" y2="57" class="s"/>
+<line x1="367" y1="71" x2="465" y2="71" class="s"/>
+<line x1="367" y1="85" x2="465" y2="85" class="s"/>
+<circle cx="388.0" cy="8.0" r="2.2" style="fill: light-dark(#ffffff, #000000);"/>
+</svg>

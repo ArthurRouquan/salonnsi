@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="355" viewBox="0 0 660 355" style="background: transparent; color-scheme: light dark;">
+<style>
+.t { font-family: Inter, Helvetica, Arial, sans-serif; font-size: 13px; fill: light-dark(#000000, #ffffff); }
+.m { font-family: 'Fira Code', Menlo, Consolas, monospace; font-size: 12px; fill: light-dark(#000000, #ffffff); }
+.s { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; }
+.d { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; stroke-dasharray: 4 3; }
+.f { fill: light-dark(#000000, #ffffff); }
+.g { fill: light-dark(#d9d9d9, #444444); }
+.b { font-weight: 700; }
+.i { font-style: italic; }
+.c { text-anchor: middle; }
+.r { text-anchor: end; }
+</style>
+<defs><marker id="fl" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="6" refX="0" refY="3.0" orient="auto"><path d="M0,0 L11,3.0 L0,6 Z" style="fill: light-dark(#000000, #ffffff);"/></marker><marker id="flr" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="6" refX="11" refY="3.0" orient="auto"><path d="M11,0 L0,3.0 L11,6 Z" style="fill: light-dark(#000000, #ffffff);"/></marker></defs>
+<line x1="383.9" y1="30.0" x2="248.4" y2="77.7" class="s" marker-end="url(#fl)"/>
+<text x="314.0" y="67.3" class="t b c" dominant-baseline="central" transform="rotate(-19.4 314.0 67.3)">« o »</text>
+<line x1="209.1" y1="94.7" x2="130.9" y2="141.3" class="s"/>
+<line x1="108.4" y1="160.5" x2="75.6" y2="199.5" class="s"/>
+<line x1="60.2" y1="224.8" x2="45.8" y2="259.2" class="s"/>
+<line x1="71.8" y1="224.8" x2="86.2" y2="259.2" class="s"/>
+<line x1="127.6" y1="160.5" x2="160.4" y2="199.5" class="s"/>
+<line x1="164.2" y1="224.8" x2="149.8" y2="259.2" class="s"/>
+<line x1="175.8" y1="224.8" x2="190.2" y2="259.2" class="s"/>
+<line x1="234.9" y1="94.7" x2="301.9" y2="134.7" class="s" marker-end="url(#fl)"/>
+<text x="280.1" y="107.7" class="t b c" dominant-baseline="central" transform="rotate(30.8 280.1 107.7)">« - »</text>
+<line x1="316.4" y1="160.5" x2="283.6" y2="199.5" class="s"/>
+<line x1="268.2" y1="224.8" x2="253.8" y2="259.2" class="s"/>
+<line x1="279.8" y1="224.8" x2="294.2" y2="259.2" class="s"/>
+<line x1="335.6" y1="160.5" x2="360.0" y2="189.5" class="s" marker-end="url(#fl)"/>
+<text x="361.2" y="172.3" class="t b c" dominant-baseline="central" transform="rotate(50.0 361.2 172.3)">« - »</text>
+<line x1="372.2" y1="224.8" x2="362.8" y2="247.2" class="s" marker-end="url(#fl)"/>
+<text x="376.1" y="246.6" class="t b c" dominant-baseline="central" transform="rotate(-67.2 376.1 246.6)">« o »</text>
+<line x1="383.8" y1="224.8" x2="398.2" y2="259.2" class="s"/>
+<line x1="412.1" y1="30.0" x2="559.9" y2="82.0" class="s"/>
+<line x1="565.9" y1="99.6" x2="542.1" y2="136.4" class="s"/>
+<line x1="524.4" y1="160.5" x2="491.6" y2="199.5" class="s"/>
+<line x1="476.2" y1="224.8" x2="461.8" y2="259.2" class="s"/>
+<line x1="487.8" y1="224.8" x2="502.2" y2="259.2" class="s"/>
+<line x1="543.6" y1="160.5" x2="576.4" y2="199.5" class="s"/>
+<line x1="580.2" y1="224.8" x2="565.8" y2="259.2" class="s"/>
+<line x1="591.8" y1="224.8" x2="606.2" y2="259.2" class="s"/>
+<line x1="33.5" y1="287.0" x2="27.0" y2="325.0" class="s"/>
+<circle cx="27.0" cy="335.0" r="10" style="fill: light-dark(#e3e3e3, #3a3a3a); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="27.0" y="335.0" class="t c" dominant-baseline="central" >5</text>
+<line x1="46.5" y1="287.0" x2="53.0" y2="325.0" class="s"/>
+<circle cx="53.0" cy="335.0" r="10" style="fill: light-dark(#e3e3e3, #3a3a3a); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="53.0" y="335.0" class="t c" dominant-baseline="central" >4</text>
+<line x1="98.5" y1="287.0" x2="105.0" y2="325.0" class="s"/>
+<circle cx="105.0" cy="335.0" r="10" style="fill: light-dark(#e3e3e3, #3a3a3a); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="105.0" y="335.0" class="t c" dominant-baseline="central" >3</text>
+<line x1="202.5" y1="287.0" x2="209.0" y2="325.0" class="s"/>
+<circle cx="209.0" cy="335.0" r="10" style="fill: light-dark(#e3e3e3, #3a3a3a); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="209.0" y="335.0" class="t c" dominant-baseline="central" >2</text>
+<line x1="293.5" y1="287.0" x2="287.0" y2="325.0" class="s"/>
+<circle cx="287.0" cy="335.0" r="10" style="fill: light-dark(#e3e3e3, #3a3a3a); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="287.0" y="335.0" class="t c" dominant-baseline="central" >+</text>
+<line x1="410.5" y1="287.0" x2="417.0" y2="325.0" class="s"/>
+<circle cx="417.0" cy="335.0" r="10" style="fill: light-dark(#e3e3e3, #3a3a3a); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="417.0" y="335.0" class="t c" dominant-baseline="central" >1</text>
+<line x1="449.5" y1="287.0" x2="443.0" y2="325.0" class="s"/>
+<circle cx="443.0" cy="335.0" r="10" style="fill: light-dark(#e3e3e3, #3a3a3a); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="443.0" y="335.0" class="t c" dominant-baseline="central" >6</text>
+<line x1="462.5" y1="287.0" x2="469.0" y2="325.0" class="s"/>
+<circle cx="469.0" cy="335.0" r="10" style="fill: light-dark(#e3e3e3, #3a3a3a); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="469.0" y="335.0" class="t c" dominant-baseline="central" >=</text>
+<line x1="501.5" y1="287.0" x2="495.0" y2="325.0" class="s"/>
+<circle cx="495.0" cy="335.0" r="10" style="fill: light-dark(#e3e3e3, #3a3a3a); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="495.0" y="335.0" class="t c" dominant-baseline="central" >/</text>
+<circle cx="40.0" cy="273.0" r="15" style="fill: light-dark(#e3e3e3, #3a3a3a); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="40.0" y="273.0" class="t c" dominant-baseline="central" >H</text>
+<circle cx="92.0" cy="273.0" r="15" style="fill: light-dark(#e3e3e3, #3a3a3a); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="92.0" y="273.0" class="t c" dominant-baseline="central" >V</text>
+<circle cx="66.0" cy="211.0" r="15" style="fill: light-dark(#e3e3e3, #3a3a3a); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="66.0" y="211.0" class="t c" dominant-baseline="central" >S</text>
+<circle cx="144.0" cy="273.0" r="15" style="fill: light-dark(#e3e3e3, #3a3a3a); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="144.0" y="273.0" class="t c" dominant-baseline="central" >F</text>
+<circle cx="196.0" cy="273.0" r="15" style="fill: light-dark(#e3e3e3, #3a3a3a); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="196.0" y="273.0" class="t c" dominant-baseline="central" ></text>
+<circle cx="170.0" cy="211.0" r="15" style="fill: light-dark(#e3e3e3, #3a3a3a); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="170.0" y="211.0" class="t c" dominant-baseline="central" >U</text>
+<circle cx="118.0" cy="149.0" r="15" style="fill: light-dark(#e3e3e3, #3a3a3a); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="118.0" y="149.0" class="t c" dominant-baseline="central" >I</text>
+<circle cx="248.0" cy="273.0" r="15" style="fill: light-dark(#e3e3e3, #3a3a3a); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="248.0" y="273.0" class="t c" dominant-baseline="central" >L</text>
+<circle cx="300.0" cy="273.0" r="15" style="fill: light-dark(#e3e3e3, #3a3a3a); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="300.0" y="273.0" class="t c" dominant-baseline="central" ></text>
+<circle cx="274.0" cy="211.0" r="15" style="fill: light-dark(#e3e3e3, #3a3a3a); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="274.0" y="211.0" class="t c" dominant-baseline="central" >R</text>
+<circle cx="352.0" cy="273.0" r="15" style="fill: light-dark(#e3e3e3, #3a3a3a); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="352.0" y="273.0" class="t c" dominant-baseline="central" >P</text>
+<circle cx="404.0" cy="273.0" r="15" style="fill: light-dark(#e3e3e3, #3a3a3a); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="404.0" y="273.0" class="t c" dominant-baseline="central" >J</text>
+<circle cx="378.0" cy="211.0" r="15" style="fill: light-dark(#e3e3e3, #3a3a3a); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="378.0" y="211.0" class="t c" dominant-baseline="central" >W</text>
+<circle cx="326.0" cy="149.0" r="15" style="fill: light-dark(#e3e3e3, #3a3a3a); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="326.0" y="149.0" class="t c" dominant-baseline="central" >A</text>
+<circle cx="222.0" cy="87.0" r="15" style="fill: light-dark(#e3e3e3, #3a3a3a); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="222.0" y="87.0" class="t c" dominant-baseline="central" >E</text>
+<circle cx="456.0" cy="273.0" r="15" style="fill: light-dark(#e3e3e3, #3a3a3a); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="456.0" y="273.0" class="t c" dominant-baseline="central" >B</text>
+<circle cx="508.0" cy="273.0" r="15" style="fill: light-dark(#e3e3e3, #3a3a3a); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="508.0" y="273.0" class="t c" dominant-baseline="central" >X</text>
+<circle cx="482.0" cy="211.0" r="15" style="fill: light-dark(#e3e3e3, #3a3a3a); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="482.0" y="211.0" class="t c" dominant-baseline="central" >D</text>
+<circle cx="560.0" cy="273.0" r="15" style="fill: light-dark(#e3e3e3, #3a3a3a); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="560.0" y="273.0" class="t c" dominant-baseline="central" >C</text>
+<circle cx="612.0" cy="273.0" r="15" style="fill: light-dark(#e3e3e3, #3a3a3a); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="612.0" y="273.0" class="t c" dominant-baseline="central" >Y</text>
+<circle cx="586.0" cy="211.0" r="15" style="fill: light-dark(#e3e3e3, #3a3a3a); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="586.0" y="211.0" class="t c" dominant-baseline="central" >K</text>
+<circle cx="534.0" cy="149.0" r="15" style="fill: light-dark(#e3e3e3, #3a3a3a); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="534.0" y="149.0" class="t c" dominant-baseline="central" >N</text>
+<circle cx="574.0" cy="87.0" r="15" style="fill: light-dark(#e3e3e3, #3a3a3a); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="574.0" y="87.0" class="t c" dominant-baseline="central" >T</text>
+<rect x="363.0" y="12.0" width="70.0" height="26.0" rx="5" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="398.0" y="25.0" class="t c" dominant-baseline="central" >Racine</text>
+<circle cx="352" cy="273" r="19" class="s"/>
+<text x="70.0" y="25.0" class="t b c" dominant-baseline="central" >« o » point (gauche)</text>
+<text x="560.0" y="25.0" class="t b c" dominant-baseline="central" >« - » tiret (droite)</text>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="320" viewBox="0 0 580 320" style="background: transparent; color-scheme: light dark;">
+<style>
+.t { font-family: Inter, Helvetica, Arial, sans-serif; font-size: 13px; fill: light-dark(#000000, #ffffff); }
+.m { font-family: 'Fira Code', Menlo, Consolas, monospace; font-size: 12px; fill: light-dark(#000000, #ffffff); }
+.s { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; }
+.d { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; stroke-dasharray: 4 3; }
+.f { fill: light-dark(#000000, #ffffff); }
+.g { fill: light-dark(#d9d9d9, #444444); }
+.b { font-weight: 700; }
+.i { font-style: italic; }
+.c { text-anchor: middle; }
+.r { text-anchor: end; }
+</style>
+<defs><marker id="fl" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="6" refX="0" refY="3.0" orient="auto"><path d="M0,0 L11,3.0 L0,6 Z" style="fill: light-dark(#000000, #ffffff);"/></marker><marker id="flr" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="6" refX="11" refY="3.0" orient="auto"><path d="M11,0 L0,3.0 L11,6 Z" style="fill: light-dark(#000000, #ffffff);"/></marker></defs>
+<ellipse cx="150" cy="130" rx="58" ry="34" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<ellipse cx="410" cy="130" rx="58" ry="34" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<ellipse cx="280" cy="260" rx="58" ry="34" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<rect x="15.0" y="21.0" width="80.0" height="28.0" rx="14" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="55.0" y="35.0" class="t c" dominant-baseline="central" >Nouveau</text>
+<rect x="490.0" y="201.0" width="80.0" height="28.0" rx="14" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="530.0" y="215.0" class="t c" dominant-baseline="central" >Terminé</text>
+<path d="M95,40 Q125,50 125,99" class="s" marker-end="url(#fl)"/>
+<path d="M160,96 Q280,10 400,95" class="s" marker-end="url(#fl)"/>
+<path d="M455,152 Q490,190 495,203" class="s" marker-end="url(#fl)"/>
+<path d="M410,164 Q410,260 339,260" class="s" marker-end="url(#fl)"/>
+<path d="M222,260 Q150,260 150,165" class="s" marker-end="url(#fl)"/>
+<line x1="110.0" y1="135.0" x2="190.0" y2="135.0" class="d"/>
+<line x1="370.0" y1="135.0" x2="450.0" y2="135.0" class="d"/>
+<line x1="240.0" y1="265.0" x2="320.0" y2="265.0" class="d"/>
+<line x1="220.0" y1="43.0" x2="340.0" y2="43.0" class="d"/>
+<line x1="420.0" y1="245.0" x2="520.0" y2="245.0" class="d"/>
+<line x1="40.0" y1="245.0" x2="140.0" y2="245.0" class="d"/>
+</svg>

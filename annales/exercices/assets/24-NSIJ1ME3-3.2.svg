@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="152" viewBox="0 0 80 152" style="background: transparent; color-scheme: light dark;">
+<style>
+.t { font-family: Inter, Helvetica, Arial, sans-serif; font-size: 13px; fill: light-dark(#000000, #ffffff); }
+.m { font-family: 'Fira Code', Menlo, Consolas, monospace; font-size: 12px; fill: light-dark(#000000, #ffffff); }
+.s { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; }
+.d { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; stroke-dasharray: 4 3; }
+.f { fill: light-dark(#000000, #ffffff); }
+.g { fill: light-dark(#d9d9d9, #444444); }
+.b { font-weight: 700; }
+.i { font-style: italic; }
+.c { text-anchor: middle; }
+.r { text-anchor: end; }
+</style>
+<rect x="2.0" y="2.0" width="76.0" height="148.0" rx="0" class="s"/>
+<circle cx="40.0" cy="40" r="3.5" class="f"/>
+<ellipse cx="40" cy="82" rx="15.0" ry="6.5" class="s"/>
+<path d="M30,86.5 Q33,74.5 36,86.5" class="s"/>
+<path d="M37,86.5 Q40,74.5 43,86.5" class="s"/>
+<path d="M44,86.5 Q47,74.5 50,86.5" class="s"/>
+<line x1="27.0" y1="83.0" x2="53.0" y2="83.0" class="s"/>
+<rect x="23.0" y="131.0" width="34.0" height="5.0" style="fill: light-dark(#000000, #ffffff);"/>
+<circle cx="35.5" cy="124" r="3.5" class="f"/>
+<circle cx="44.5" cy="124" r="3.5" class="f"/>
+</svg>

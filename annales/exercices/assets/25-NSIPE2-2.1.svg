@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="400" viewBox="0 0 720 400" style="background: transparent; color-scheme: light dark;">
+<style>
+.t { font-family: Inter, Helvetica, Arial, sans-serif; font-size: 13px; fill: light-dark(#000000, #ffffff); }
+.m { font-family: 'Fira Code', Menlo, Consolas, monospace; font-size: 12px; fill: light-dark(#000000, #ffffff); }
+.s { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; }
+.d { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; stroke-dasharray: 4 3; }
+.f { fill: light-dark(#000000, #ffffff); }
+.g { fill: light-dark(#d9d9d9, #444444); }
+.b { font-weight: 700; }
+.i { font-style: italic; }
+.c { text-anchor: middle; }
+.r { text-anchor: end; }
+</style>
+<line x1="330.0" y1="39.0" x2="175.0" y2="81.0" class="s"/>
+<text x="243.5" y="56.0" class="t c" dominant-baseline="central" >0</text>
+<line x1="330.0" y1="39.0" x2="480.0" y2="81.0" class="s"/>
+<text x="414.0" y="56.0" class="t c" dominant-baseline="central" >1</text>
+<line x1="175.0" y1="109.0" x2="95.0" y2="151.0" class="s"/>
+<text x="126.0" y="126.0" class="t c" dominant-baseline="central" >0</text>
+<line x1="175.0" y1="109.0" x2="250.0" y2="151.0" class="s"/>
+<text x="221.5" y="126.0" class="t c" dominant-baseline="central" >1</text>
+<line x1="480.0" y1="109.0" x2="420.0" y2="151.0" class="s"/>
+<text x="441.0" y="126.0" class="t c" dominant-baseline="central" >0</text>
+<line x1="480.0" y1="109.0" x2="600.0" y2="151.0" class="s"/>
+<text x="549.0" y="126.0" class="t c" dominant-baseline="central" >1</text>
+<line x1="250.0" y1="179.0" x2="185.0" y2="221.0" class="s"/>
+<text x="208.5" y="196.0" class="t c" dominant-baseline="central" >0</text>
+<line x1="250.0" y1="179.0" x2="310.0" y2="221.0" class="s"/>
+<text x="289.0" y="196.0" class="t c" dominant-baseline="central" >1</text>
+<line x1="420.0" y1="179.0" x2="370.0" y2="221.0" class="s"/>
+<text x="386.0" y="196.0" class="t c" dominant-baseline="central" >0</text>
+<line x1="420.0" y1="179.0" x2="450.0" y2="221.0" class="s"/>
+<text x="444.0" y="196.0" class="t c" dominant-baseline="central" >1</text>
+<line x1="600.0" y1="179.0" x2="560.0" y2="221.0" class="s"/>
+<text x="571.0" y="196.0" class="t c" dominant-baseline="central" >0</text>
+<line x1="600.0" y1="179.0" x2="670.0" y2="221.0" class="s"/>
+<text x="644.0" y="196.0" class="t c" dominant-baseline="central" >1</text>
+<line x1="185.0" y1="249.0" x2="140.0" y2="291.0" class="s"/>
+<text x="153.5" y="266.0" class="t c" dominant-baseline="central" >0</text>
+<line x1="185.0" y1="249.0" x2="230.0" y2="291.0" class="s"/>
+<text x="216.5" y="266.0" class="t c" dominant-baseline="central" >1</text>
+<line x1="560.0" y1="249.0" x2="515.0" y2="291.0" class="s"/>
+<text x="528.5" y="266.0" class="t c" dominant-baseline="central" >0</text>
+<line x1="560.0" y1="249.0" x2="610.0" y2="291.0" class="s"/>
+<text x="594.0" y="266.0" class="t c" dominant-baseline="central" >1</text>
+<line x1="610.0" y1="319.0" x2="565.0" y2="361.0" class="s"/>
+<text x="578.5" y="336.0" class="t c" dominant-baseline="central" >0</text>
+<line x1="610.0" y1="319.0" x2="655.0" y2="361.0" class="s"/>
+<text x="641.5" y="336.0" class="t c" dominant-baseline="central" >1</text>
+<ellipse cx="330" cy="25" rx="96.0" ry="14" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="330.0" y="25.0" class="t c" dominant-baseline="central" >( -j-f-e-l-i-p-t-a-u,19)</text>
+<ellipse cx="175" cy="95" rx="50.5" ry="14" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="175.0" y="95.0" class="t c" dominant-baseline="central" >( -j-f-e,7)</text>
+<ellipse cx="480" cy="95" rx="68.0" ry="14" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="480.0" y="95.0" class="t c" dominant-baseline="central" >(l-i-p-t-a-u,12)</text>
+<ellipse cx="95" cy="165" rx="29.5" ry="14" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="95.0" y="165.0" class="t c" dominant-baseline="central" >( ,3)</text>
+<ellipse cx="250" cy="165" rx="43.5" ry="14" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="250.0" y="165.0" class="t c" dominant-baseline="central" >(j-f-e,4)</text>
+<ellipse cx="420" cy="165" rx="36.5" ry="14" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="420.0" y="165.0" class="t c" dominant-baseline="central" >(l-i,6)</text>
+<ellipse cx="600" cy="165" rx="50.5" ry="14" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="600.0" y="165.0" class="t c" dominant-baseline="central" >(p-t-a-u,6)</text>
+<ellipse cx="185" cy="235" rx="36.5" ry="14" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="185.0" y="235.0" class="t c" dominant-baseline="central" >(j-f,2)</text>
+<ellipse cx="310" cy="235" rx="29.5" ry="14" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="310.0" y="235.0" class="t c" dominant-baseline="central" >(e,2)</text>
+<ellipse cx="370" cy="235" rx="29.5" ry="14" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="370.0" y="235.0" class="t c" dominant-baseline="central" >(l,3)</text>
+<ellipse cx="450" cy="235" rx="29.5" ry="14" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="450.0" y="235.0" class="t c" dominant-baseline="central" >(i,3)</text>
+<ellipse cx="560" cy="235" rx="43.5" ry="14" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="560.0" y="235.0" class="t c" dominant-baseline="central" >(p-t-a,3)</text>
+<ellipse cx="670" cy="235" rx="29.5" ry="14" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="670.0" y="235.0" class="t c" dominant-baseline="central" >(u,3)</text>
+<ellipse cx="140" cy="305" rx="29.5" ry="14" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="140.0" y="305.0" class="t c" dominant-baseline="central" >(j,1)</text>
+<ellipse cx="230" cy="305" rx="29.5" ry="14" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="230.0" y="305.0" class="t c" dominant-baseline="central" >(f,1)</text>
+<ellipse cx="515" cy="305" rx="29.5" ry="14" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="515.0" y="305.0" class="t c" dominant-baseline="central" >(p,1)</text>
+<ellipse cx="610" cy="305" rx="36.5" ry="14" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="610.0" y="305.0" class="t c" dominant-baseline="central" >(t-a,2)</text>
+<ellipse cx="565" cy="375" rx="29.5" ry="14" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="565.0" y="375.0" class="t c" dominant-baseline="central" >(t,1)</text>
+<ellipse cx="655" cy="375" rx="29.5" ry="14" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="655.0" y="375.0" class="t c" dominant-baseline="central" >(a,1)</text>
+</svg>

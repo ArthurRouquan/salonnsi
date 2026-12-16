@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="200" viewBox="0 0 590 200" style="background: transparent; color-scheme: light dark;">
+<style>
+.t { font-family: Inter, Helvetica, Arial, sans-serif; font-size: 13px; fill: light-dark(#000000, #ffffff); }
+.m { font-family: 'Fira Code', Menlo, Consolas, monospace; font-size: 12px; fill: light-dark(#000000, #ffffff); }
+.s { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; }
+.d { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; stroke-dasharray: 4 3; }
+.f { fill: light-dark(#000000, #ffffff); }
+.g { fill: light-dark(#d9d9d9, #444444); }
+.b { font-weight: 700; }
+.i { font-style: italic; }
+.c { text-anchor: middle; }
+.r { text-anchor: end; }
+</style>
+<defs><marker id="fl" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="6" refX="0" refY="3.0" orient="auto"><path d="M0,0 L11,3.0 L0,6 Z" style="fill: light-dark(#000000, #ffffff);"/></marker><marker id="flr" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="6" refX="11" refY="3.0" orient="auto"><path d="M11,0 L0,3.0 L11,6 Z" style="fill: light-dark(#000000, #ffffff);"/></marker></defs>
+<circle cx="40.0" cy="50.0" r="17" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="40.0" y="50.0" class="t i c" dominant-baseline="central" >x₁</text>
+<circle cx="40.0" cy="120.0" r="17" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="40.0" y="120.0" class="t i c" dominant-baseline="central" >x₂</text>
+<circle cx="240.0" cy="85.0" r="18" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="240.0" y="85.0" class="t c" dominant-baseline="central" >Σ</text>
+<circle cx="240.0" cy="160.0" r="15" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="240.0" y="160.0" class="t i c" dominant-baseline="central" >b</text>
+<line x1="56.7" y1="52.9" x2="211.4" y2="80.0" class="s" marker-end="url(#fl)"/>
+<line x1="56.7" y1="117.1" x2="211.4" y2="90.0" class="s" marker-end="url(#fl)"/>
+<text x="130.0" y="55.0" class="t i c" dominant-baseline="central" >p₁</text>
+<text x="130.0" y="117.0" class="t i c" dominant-baseline="central" >p₂</text>
+<line x1="240.0" y1="145.0" x2="240.0" y2="114.0" class="s" marker-end="url(#fl)"/>
+<rect x="350.0" y="65.0" width="80.0" height="40.0" rx="20" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="390.0" y="76.5" class="t c" dominant-baseline="central" >fonction</text>
+<text x="390.0" y="93.5" class="t c" dominant-baseline="central" >seuil</text>
+<line x1="258.0" y1="85.0" x2="339.0" y2="85.0" class="s" marker-end="url(#fl)"/>
+<line x1="430.0" y1="85.0" x2="534.0" y2="85.0" class="s" marker-end="url(#fl)"/>
+<text x="240.0" y="30.0" class="t i c" dominant-baseline="central" >somme = x₁p₁ + x₂p₂ + b</text>
+<text x="470.0" y="22.0" class="t" dominant-baseline="central" >1 si somme ≥ 0</text>
+<text x="470.0" y="42.0" class="t" dominant-baseline="central" >0 sinon</text>
+<path d="M462,14 Q455,14 455,24 Q455,32 450,32 Q455,32 455,40 Q455,50 462,50" class="s"/>
+<text x="420.0" y="32.0" class="t r" dominant-baseline="central" >sortie =</text>
+<text x="40.0" y="192.0" class="t c" dominant-baseline="central" >entrées</text>
+<text x="130.0" y="192.0" class="t c" dominant-baseline="central" >poids</text>
+<text x="240.0" y="192.0" class="t c" dominant-baseline="central" >biais</text>
+<text x="390.0" y="192.0" class="t c" dominant-baseline="central" >fonction d’activation</text>
+<text x="530.0" y="192.0" class="t c" dominant-baseline="central" >sortie</text>
+</svg>

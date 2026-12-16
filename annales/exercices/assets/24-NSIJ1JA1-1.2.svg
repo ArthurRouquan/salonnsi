@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="135" viewBox="0 0 420 135" style="background: transparent; color-scheme: light dark;">
+<style>
+.t { font-family: Inter, Helvetica, Arial, sans-serif; font-size: 13px; fill: light-dark(#000000, #ffffff); }
+.m { font-family: 'Fira Code', Menlo, Consolas, monospace; font-size: 12px; fill: light-dark(#000000, #ffffff); }
+.s { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; }
+.d { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; stroke-dasharray: 4 3; }
+.f { fill: light-dark(#000000, #ffffff); }
+.g { fill: light-dark(#d9d9d9, #444444); }
+.b { font-weight: 700; }
+.i { font-style: italic; }
+.c { text-anchor: middle; }
+.r { text-anchor: end; }
+</style>
+<defs><marker id="fl" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="6" refX="0" refY="3.0" orient="auto"><path d="M0,0 L11,3.0 L0,6 Z" style="fill: light-dark(#000000, #ffffff);"/></marker><marker id="flr" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="6" refX="11" refY="3.0" orient="auto"><path d="M11,0 L0,3.0 L11,6 Z" style="fill: light-dark(#000000, #ffffff);"/></marker></defs>
+<line x1="40.0" y1="100" x2="340.0" y2="100" class="s" style="stroke-width: 2.5"/>
+<line x1="60.0" y1="95.0" x2="60.0" y2="105.0" class="s"/>
+<text x="60.0" y="115.0" class="t c" dominant-baseline="central" style="font-size: 12px">0</text>
+<line x1="110.0" y1="95.0" x2="110.0" y2="105.0" class="s"/>
+<text x="110.0" y="115.0" class="t c" dominant-baseline="central" style="font-size: 12px">1</text>
+<line x1="160.0" y1="95.0" x2="160.0" y2="105.0" class="s"/>
+<text x="160.0" y="115.0" class="t c" dominant-baseline="central" style="font-size: 12px">2</text>
+<line x1="210.0" y1="95.0" x2="210.0" y2="105.0" class="s"/>
+<text x="210.0" y="115.0" class="t c" dominant-baseline="central" style="font-size: 12px">3</text>
+<line x1="260.0" y1="95.0" x2="260.0" y2="105.0" class="s"/>
+<text x="260.0" y="115.0" class="t c" dominant-baseline="central" style="font-size: 12px">4</text>
+<line x1="310.0" y1="95.0" x2="310.0" y2="105.0" class="s"/>
+<text x="310.0" y="115.0" class="t c" dominant-baseline="central" style="font-size: 12px">5</text>
+<polygon points="102.0,98.0 102.0,84.0 110.0,75.0 118.0,84.0 118.0,98.0" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<rect x="107.0" y="91.0" width="6.0" height="7.0" rx="0" class="s"/>
+<polygon points="227.0,98.0 227.0,84.0 235.0,75.0 243.0,84.0 243.0,98.0" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<rect x="232.0" y="91.0" width="6.0" height="7.0" rx="0" class="s"/>
+<polyline points="178.0,98.0 185.0,64.0 192.0,98.0" class="s"/>
+<line x1="181.0" y1="82.7" x2="189.0" y2="82.7" class="s"/>
+<circle cx="185.0" cy="60" r="4" class="s"/>
+<line x1="146.0" y1="22.0" x2="224.0" y2="22.0" class="s" marker-end="url(#fl)" marker-start="url(#flr)"/>
+<text x="110.0" y="62.0" class="t c" dominant-baseline="central" style="font-size: 11px">maison non couverte</text>
+<text x="227.0" y="62.0" class="t" dominant-baseline="central" style="font-size: 11px">maison couverte</text>
+<text x="185.0" y="128.0" class="t c" dominant-baseline="central" style="font-size: 11px">antenne</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="190" viewBox="0 0 360 190" style="background: transparent; color-scheme: light dark;">
+<style>
+.t { font-family: Inter, Helvetica, Arial, sans-serif; font-size: 13px; fill: light-dark(#000000, #ffffff); }
+.m { font-family: 'Fira Code', Menlo, Consolas, monospace; font-size: 12px; fill: light-dark(#000000, #ffffff); }
+.s { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; }
+.d { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; stroke-dasharray: 4 3; }
+.f { fill: light-dark(#000000, #ffffff); }
+.g { fill: light-dark(#d9d9d9, #444444); }
+.b { font-weight: 700; }
+.i { font-style: italic; }
+.c { text-anchor: middle; }
+.r { text-anchor: end; }
+</style>
+<defs><marker id="fl" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="6" refX="0" refY="3.0" orient="auto"><path d="M0,0 L11,3.0 L0,6 Z" style="fill: light-dark(#000000, #ffffff);"/></marker><marker id="flr" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="6" refX="11" refY="3.0" orient="auto"><path d="M11,0 L0,3.0 L11,6 Z" style="fill: light-dark(#000000, #ffffff);"/></marker></defs>
+<line x1="120.0" y1="150.0" x2="319.0" y2="150.0" class="s" marker-end="url(#fl)"/>
+<line x1="120.0" y1="155.0" x2="120.0" y2="20.0" class="s"/>
+<text x="120.0" y="170.0" class="t c" dominant-baseline="central" >0</text>
+<text x="300.0" y="170.0" class="t c" dominant-baseline="central" >temps</text>
+<text x="50.0" y="80.0" class="t c" dominant-baseline="central" >processus</text>
+<text x="105.0" y="105.0" class="t r" dominant-baseline="central" >P1</text>
+<text x="105.0" y="60.0" class="t r" dominant-baseline="central" >P2</text>
+<line x1="175.0" y1="25.0" x2="175.0" y2="160.0" class="d"/>
+<line x1="225.0" y1="25.0" x2="225.0" y2="160.0" class="d"/>
+<rect x="150.0" y="93.0" width="25.0" height="24.0" rx="0" style="fill: light-dark(#e6e6e6, #3a3a3a); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<rect x="175.0" y="48.0" width="50.0" height="24.0" rx="0" style="fill: light-dark(#bdbdbd, #6a6a6a); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<rect x="225.0" y="93.0" width="25.0" height="24.0" rx="0" style="fill: light-dark(#e6e6e6, #3a3a3a); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+</svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="270" viewBox="0 0 640 270" style="background: transparent; color-scheme: light dark;">
+<style>
+.t { font-family: Inter, Helvetica, Arial, sans-serif; font-size: 13px; fill: light-dark(#000000, #ffffff); }
+.m { font-family: 'Fira Code', Menlo, Consolas, monospace; font-size: 12px; fill: light-dark(#000000, #ffffff); }
+.s { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; }
+.d { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; stroke-dasharray: 4 3; }
+.f { fill: light-dark(#000000, #ffffff); }
+.g { fill: light-dark(#d9d9d9, #444444); }
+.b { font-weight: 700; }
+.i { font-style: italic; }
+.c { text-anchor: middle; }
+.r { text-anchor: end; }
+</style>
+<defs><marker id="fl" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="6" refX="0" refY="3.0" orient="auto"><path d="M0,0 L11,3.0 L0,6 Z" style="fill: light-dark(#000000, #ffffff);"/></marker><marker id="flr" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="6" refX="11" refY="3.0" orient="auto"><path d="M11,0 L0,3.0 L11,6 Z" style="fill: light-dark(#000000, #ffffff);"/></marker></defs>
+<rect x="10.0" y="10.0" width="180.0" height="138.0" rx="0" class="s"/>
+<line x1="10.0" y1="40.0" x2="190.0" y2="40.0" class="s"/>
+<text x="100.0" y="25.0" class="m b c" dominant-baseline="central" >clients</text>
+<text x="22.0" y="55.0" class="m" dominant-baseline="central" text-decoration="underline">id_client : INT</text>
+<text x="22.0" y="75.0" class="m" dominant-baseline="central" >nom : TEXT</text>
+<text x="22.0" y="95.0" class="m" dominant-baseline="central" >prenom : TEXT</text>
+<text x="22.0" y="115.0" class="m" dominant-baseline="central" >date_naissance : TEXT</text>
+<text x="22.0" y="135.0" class="m" dominant-baseline="central" >pays : TEXT</text>
+<rect x="230.0" y="10.0" width="190.0" height="98.0" rx="0" class="s"/>
+<line x1="230.0" y1="40.0" x2="420.0" y2="40.0" class="s"/>
+<text x="325.0" y="25.0" class="m b c" dominant-baseline="central" >reservations</text>
+<text x="242.0" y="55.0" class="m" dominant-baseline="central" text-decoration="underline">id_reservation : INT</text>
+<text x="242.0" y="75.0" class="m" dominant-baseline="central" >#id_client : INT</text>
+<text x="242.0" y="95.0" class="m" dominant-baseline="central" >#nom_croisiere : TEXT</text>
+<rect x="470.0" y="10.0" width="160.0" height="138.0" rx="0" class="s"/>
+<line x1="470.0" y1="40.0" x2="630.0" y2="40.0" class="s"/>
+<text x="550.0" y="25.0" class="m b c" dominant-baseline="central" >croisieres</text>
+<text x="482.0" y="55.0" class="m" dominant-baseline="central" text-decoration="underline">nom : TEXT</text>
+<text x="482.0" y="75.0" class="m" dominant-baseline="central" >#escale_1 : TEXT</text>
+<text x="482.0" y="95.0" class="m" dominant-baseline="central" >#escale_2 : TEXT</text>
+<text x="482.0" y="115.0" class="m" dominant-baseline="central" >#escale_3 : TEXT</text>
+<text x="482.0" y="135.0" class="m" dominant-baseline="central" >#escale_4 : TEXT</text>
+<rect x="250.0" y="160.0" width="150.0" height="98.0" rx="0" class="s"/>
+<line x1="250.0" y1="190.0" x2="400.0" y2="190.0" class="s"/>
+<text x="325.0" y="175.0" class="m b c" dominant-baseline="central" >villes</text>
+<text x="262.0" y="205.0" class="m" dominant-baseline="central" text-decoration="underline">nom : TEXT</text>
+<text x="262.0" y="225.0" class="m" dominant-baseline="central" >latitude : REAL</text>
+<text x="262.0" y="245.0" class="m" dominant-baseline="central" >longitude : REAL</text>
+<path d="M230,75 L210,75 L210,55 L201,55" class="s" marker-end="url(#fl)"/>
+<path d="M420,95 L445,95 L445,55 L459,55" class="s" marker-end="url(#fl)"/>
+<line x1="470.0" y1="75.0" x2="455.0" y2="75.0" class="s"/>
+<line x1="470.0" y1="95.0" x2="455.0" y2="95.0" class="s"/>
+<line x1="470.0" y1="115.0" x2="455.0" y2="115.0" class="s"/>
+<line x1="470.0" y1="135.0" x2="455.0" y2="135.0" class="s"/>
+<path d="M455,75 L455,205 L411,205" class="s" marker-end="url(#fl)"/>
+</svg>

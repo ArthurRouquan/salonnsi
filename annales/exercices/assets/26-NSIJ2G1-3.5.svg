@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="100" viewBox="0 0 200 100" style="background: transparent; color-scheme: light dark;">
+<style>
+.t { font-family: Inter, Helvetica, Arial, sans-serif; font-size: 13px; fill: light-dark(#000000, #ffffff); }
+.m { font-family: 'Fira Code', Menlo, Consolas, monospace; font-size: 12px; fill: light-dark(#000000, #ffffff); }
+.s { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; }
+.d { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; stroke-dasharray: 4 3; }
+.f { fill: light-dark(#000000, #ffffff); }
+.g { fill: light-dark(#d9d9d9, #444444); }
+.b { font-weight: 700; }
+.i { font-style: italic; }
+.c { text-anchor: middle; }
+.r { text-anchor: end; }
+</style>
+<rect x="5.0" y="5.0" width="38.0" height="24.0" rx="0" class="s"/>
+<text x="24.0" y="17.0" class="m c" dominant-baseline="central" style="font-size: 12px;">4</text>
+<text x="24.0" y="39.0" class="t c" dominant-baseline="central" >0</text>
+<rect x="43.0" y="5.0" width="38.0" height="24.0" rx="0" class="s"/>
+<text x="62.0" y="17.0" class="m c" dominant-baseline="central" style="font-size: 12px;">6</text>
+<text x="62.0" y="39.0" class="t c" dominant-baseline="central" >1</text>
+<rect x="81.0" y="5.0" width="38.0" height="24.0" rx="0" class="s"/>
+<text x="100.0" y="17.0" class="m c" dominant-baseline="central" style="font-size: 12px;">9</text>
+<text x="100.0" y="39.0" class="t c" dominant-baseline="central" >2</text>
+<rect x="119.0" y="5.0" width="38.0" height="24.0" rx="0" class="s"/>
+<text x="138.0" y="17.0" class="m c" dominant-baseline="central" style="font-size: 11px;">None</text>
+<text x="138.0" y="39.0" class="t c" dominant-baseline="central" >3</text>
+<rect x="157.0" y="5.0" width="38.0" height="24.0" rx="0" class="s"/>
+<text x="176.0" y="17.0" class="m c" dominant-baseline="central" style="font-size: 11px;">None</text>
+<text x="176.0" y="39.0" class="t c" dominant-baseline="central" >4</text>
+<line x1="24.0" y1="63" x2="24.0" y2="56" style="stroke: light-dark(#1f5fbf, #7fb0ff); stroke-width: 1.2;"/>
+<path d="M21.0,57 L24.0,49 L27.0,57 Z" style="fill: light-dark(#1f5fbf, #7fb0ff);"/>
+<text x="24.0" y="71" class="t c" dominant-baseline="central" style="fill: light-dark(#1f5fbf, #7fb0ff); font-size: 12px;">debut</text>
+<line x1="138.0" y1="77" x2="138.0" y2="56" style="stroke: light-dark(#c0392b, #ff8a7a); stroke-width: 1.2;"/>
+<path d="M135.0,57 L138.0,49 L141.0,57 Z" style="fill: light-dark(#c0392b, #ff8a7a);"/>
+<text x="138.0" y="85" class="t c" dominant-baseline="central" style="fill: light-dark(#c0392b, #ff8a7a); font-size: 12px;">fin</text>
+</svg>

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="650" height="280" viewBox="0 0 650 280" style="background: transparent; color-scheme: light dark;">
+<style>
+.t { font-family: Inter, Helvetica, Arial, sans-serif; font-size: 13px; fill: light-dark(#000000, #ffffff); }
+.m { font-family: 'Fira Code', Menlo, Consolas, monospace; font-size: 12px; fill: light-dark(#000000, #ffffff); }
+.s { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; }
+.d { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; stroke-dasharray: 4 3; }
+.f { fill: light-dark(#000000, #ffffff); }
+.g { fill: light-dark(#d9d9d9, #444444); }
+.b { font-weight: 700; }
+.i { font-style: italic; }
+.c { text-anchor: middle; }
+.r { text-anchor: end; }
+</style>
+<line x1="300.0" y1="21.0" x2="60.0" y2="53.0" class="s"/>
+<line x1="300.0" y1="21.0" x2="170.0" y2="53.0" class="s"/>
+<line x1="300.0" y1="21.0" x2="300.0" y2="53.0" class="s"/>
+<line x1="300.0" y1="21.0" x2="420.0" y2="53.0" class="s"/>
+<line x1="300.0" y1="77.0" x2="170.0" y2="103.0" class="s"/>
+<line x1="300.0" y1="77.0" x2="290.0" y2="103.0" class="s"/>
+<line x1="300.0" y1="77.0" x2="420.0" y2="103.0" class="s"/>
+<line x1="420.0" y1="127.0" x2="250.0" y2="153.0" class="s"/>
+<line x1="420.0" y1="127.0" x2="380.0" y2="153.0" class="s"/>
+<line x1="420.0" y1="127.0" x2="480.0" y2="153.0" class="s"/>
+<line x1="420.0" y1="127.0" x2="580.0" y2="153.0" class="s"/>
+<line x1="250.0" y1="177.0" x2="190.0" y2="203.0" class="s"/>
+<line x1="250.0" y1="177.0" x2="300.0" y2="203.0" class="s"/>
+<line x1="380.0" y1="177.0" x2="380.0" y2="203.0" class="s"/>
+<line x1="580.0" y1="177.0" x2="580.0" y2="203.0" class="s"/>
+<line x1="190.0" y1="227.0" x2="190.0" y2="248.0" class="s"/>
+<text x="300.0" y="11.0" class="t c" dominant-baseline="central" >/</text>
+<rect x="37.5" y="53.0" width="45.0" height="24.0" rx="2" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="60.0" y="65.0" class="t c" dominant-baseline="central" >bin</text>
+<rect x="147.5" y="53.0" width="45.0" height="24.0" rx="2" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="170.0" y="65.0" class="t c" dominant-baseline="central" >etc</text>
+<rect x="274.0" y="53.0" width="52.0" height="24.0" rx="2" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="300.0" y="65.0" class="t c" dominant-baseline="central" >home</text>
+<rect x="397.5" y="53.0" width="45.0" height="24.0" rx="2" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="420.0" y="65.0" class="t c" dominant-baseline="central" >lib</text>
+<rect x="140.5" y="103.0" width="59.0" height="24.0" rx="2" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="170.0" y="115.0" class="t c" dominant-baseline="central" >picky</text>
+<rect x="253.5" y="103.0" width="73.0" height="24.0" rx="2" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="290.0" y="115.0" class="t c" dominant-baseline="central" >maurice</text>
+<rect x="380.0" y="103.0" width="80.0" height="24.0" rx="2" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="420.0" y="115.0" class="t c" dominant-baseline="central" >timothee</text>
+<rect x="213.5" y="153.0" width="73.0" height="24.0" rx="2" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="250.0" y="165.0" class="t c" dominant-baseline="central" >travail</text>
+<rect x="347.0" y="153.0" width="66.0" height="24.0" rx="2" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="380.0" y="165.0" class="t c" dominant-baseline="central" >photos</text>
+<text x="480.0" y="165.0" class="t c" dominant-baseline="central" >fic1.txt</text>
+<rect x="536.5" y="153.0" width="87.0" height="24.0" rx="2" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="580.0" y="165.0" class="t c" dominant-baseline="central" >important</text>
+<rect x="171.0" y="203.0" width="38.0" height="24.0" rx="2" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="190.0" y="215.0" class="t c" dominant-baseline="central" >TP</text>
+<rect x="270.5" y="203.0" width="59.0" height="24.0" rx="2" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="300.0" y="215.0" class="t c" dominant-baseline="central" >cours</text>
+<text x="380.0" y="215.0" class="t c" dominant-baseline="central" >photo1.png</text>
+<text x="580.0" y="215.0" class="t c" dominant-baseline="central" >prog1.py</text>
+<text x="190.0" y="260.0" class="t c" dominant-baseline="central" >prog2.py</text>
+</svg>

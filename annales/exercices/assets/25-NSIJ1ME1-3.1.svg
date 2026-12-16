@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="910" height="470" viewBox="0 0 910 470" style="background: transparent; color-scheme: light dark;">
+<style>
+.t { font-family: Inter, Helvetica, Arial, sans-serif; font-size: 13px; fill: light-dark(#000000, #ffffff); }
+.m { font-family: 'Fira Code', Menlo, Consolas, monospace; font-size: 12px; fill: light-dark(#000000, #ffffff); }
+.s { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; }
+.d { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; stroke-dasharray: 4 3; }
+.f { fill: light-dark(#000000, #ffffff); }
+.g { fill: light-dark(#d9d9d9, #444444); }
+.b { font-weight: 700; }
+.i { font-style: italic; }
+.c { text-anchor: middle; }
+.r { text-anchor: end; }
+</style>
+<line x1="380.0" y1="80.0" x2="570.0" y2="80.0" class="s"/>
+<line x1="380.0" y1="80.0" x2="380.0" y2="270.0" class="s"/>
+<line x1="570.0" y1="80.0" x2="380.0" y2="270.0" class="s"/>
+<line x1="570.0" y1="80.0" x2="570.0" y2="270.0" class="s"/>
+<line x1="380.0" y1="270.0" x2="570.0" y2="270.0" class="s"/>
+<rect x="10.0" y="30.0" width="250.0" height="230.0" rx="14" class="s"/>
+<text x="135.0" y="18.0" class="t c" dominant-baseline="central" >Réseau Siège Social</text>
+<rect x="690.0" y="30.0" width="215.0" height="150.0" rx="14" class="s"/>
+<text x="797.0" y="18.0" class="t c" dominant-baseline="central" >Réseau Café 2</text>
+<rect x="450.0" y="335.0" width="270.0" height="110.0" rx="14" class="s"/>
+<text x="585.0" y="460.0" class="t c" dominant-baseline="central" >Réseau Café 1</text>
+<line x1="175.0" y1="80.0" x2="380.0" y2="80.0" class="s"/>
+<line x1="175.0" y1="80.0" x2="75.0" y2="125.0" class="s"/>
+<line x1="175.0" y1="80.0" x2="185.0" y2="170.0" class="s"/>
+<line x1="175.0" y1="80.0" x2="100.0" y2="220.0" class="s"/>
+<rect x="146.0" y="69.0" width="58.0" height="22.0" rx="0" style="fill: light-dark(#d9d9d9, #444444); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="175.0" y="80.0" class="m c" dominant-baseline="central" >Switch</text>
+<rect x="20.0" y="107.0" width="110.0" height="36.0" rx="4" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="75.0" y="116.5" class="m c" dominant-baseline="central" >Ordinateur</text>
+<text x="75.0" y="133.5" class="m c" dominant-baseline="central" >192.168.10.2</text>
+<rect x="130.0" y="152.0" width="110.0" height="36.0" rx="4" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="185.0" y="161.5" class="m c" dominant-baseline="central" >Imprimante</text>
+<text x="185.0" y="178.5" class="m c" dominant-baseline="central" >192.168.10.3</text>
+<rect x="15.0" y="202.0" width="170.0" height="36.0" rx="4" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="100.0" y="211.5" class="m c" dominant-baseline="central" >Serveur de sauvegarde</text>
+<text x="100.0" y="228.5" class="m c" dominant-baseline="central" >192.168.10.10</text>
+<line x1="570.0" y1="80.0" x2="797.0" y2="60.0" class="s"/>
+<line x1="797.0" y1="60.0" x2="745.0" y2="135.0" class="s"/>
+<line x1="797.0" y1="60.0" x2="850.0" y2="135.0" class="s"/>
+<rect x="768.0" y="49.0" width="58.0" height="22.0" rx="0" style="fill: light-dark(#d9d9d9, #444444); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="797.0" y="60.0" class="m c" dominant-baseline="central" >Switch</text>
+<rect x="695.0" y="117.0" width="100.0" height="36.0" rx="4" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="745.0" y="126.5" class="m c" dominant-baseline="central" >Borne</text>
+<text x="745.0" y="143.5" class="m c" dominant-baseline="central" >192.168.30.10</text>
+<rect x="802.0" y="117.0" width="100.0" height="36.0" rx="4" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="852.0" y="126.5" class="m c" dominant-baseline="central" >Borne</text>
+<text x="852.0" y="143.5" class="m c" dominant-baseline="central" >192.168.30.11</text>
+<line x1="570.0" y1="270.0" x2="650.0" y2="360.0" class="s"/>
+<line x1="650.0" y1="360.0" x2="520.0" y2="405.0" class="s"/>
+<line x1="650.0" y1="360.0" x2="640.0" y2="415.0" class="s"/>
+<rect x="621.0" y="349.0" width="58.0" height="22.0" rx="0" style="fill: light-dark(#d9d9d9, #444444); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="650.0" y="360.0" class="m c" dominant-baseline="central" >Switch</text>
+<rect x="468.0" y="387.0" width="104.0" height="36.0" rx="4" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="520.0" y="396.5" class="m c" dominant-baseline="central" >Borne</text>
+<text x="520.0" y="413.5" class="m c" dominant-baseline="central" >192.168.20.10</text>
+<rect x="596.0" y="394.0" width="104.0" height="36.0" rx="4" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="648.0" y="403.5" class="m c" dominant-baseline="central" >Borne</text>
+<text x="648.0" y="420.5" class="m c" dominant-baseline="central" >192.168.20.11</text>
+<line x1="380.0" y1="270.0" x2="380.0" y2="360.0" class="s"/>
+<line x1="380.0" y1="360.0" x2="260.0" y2="360.0" class="s"/>
+<rect x="180.0" y="345.0" width="80.0" height="30.0" rx="15" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="220.0" y="360.0" class="t c" dominant-baseline="central" >Internet</text>
+<text x="432.0" y="70.0" class="m c" dominant-baseline="central" >172.16.2.1</text>
+<text x="518.0" y="70.0" class="m c" dominant-baseline="central" >172.16.2.2</text>
+<text x="344.0" y="120.0" class="m c" dominant-baseline="central" >172.16.1.1</text>
+<text x="344.0" y="230.0" class="m c" dominant-baseline="central" >172.16.1.2</text>
+<text x="522.0" y="116.0" class="m r" dominant-baseline="central" >172.16.0.1</text>
+<text x="395.6" y="203.5" class="m c" dominant-baseline="central" >172.16.0.2</text>
+<text x="606.0" y="120.0" class="m c" dominant-baseline="central" >172.16.4.2</text>
+<text x="606.0" y="230.0" class="m c" dominant-baseline="central" >172.16.4.1</text>
+<text x="432.0" y="280.0" class="m c" dominant-baseline="central" >172.16.3.2</text>
+<text x="518.0" y="280.0" class="m c" dominant-baseline="central" >172.16.3.1</text>
+<text x="355.0" y="62.0" class="m r" dominant-baseline="central" >192.168.10.1</text>
+<text x="596.0" y="54.0" class="m" dominant-baseline="central" >192.168.30.1</text>
+<text x="605.0" y="296.0" class="m" dominant-baseline="central" >192.168.20.1</text>
+<text x="370.0" y="300.0" class="m r" dominant-baseline="central" >203.0.113.1</text>
+<circle cx="380.0" cy="80.0" r="17" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="380.0" y="80.0" class="t c" dominant-baseline="central" >4</text>
+<circle cx="570.0" cy="80.0" r="17" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="570.0" y="80.0" class="t c" dominant-baseline="central" >3</text>
+<circle cx="380.0" cy="270.0" r="17" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="380.0" y="270.0" class="t c" dominant-baseline="central" >1</text>
+<circle cx="570.0" cy="270.0" r="17" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="570.0" y="270.0" class="t c" dominant-baseline="central" >2</text>
+</svg>

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="330" viewBox="0 0 520 330" style="background: transparent; color-scheme: light dark;">
+<style>
+.t { font-family: Inter, Helvetica, Arial, sans-serif; font-size: 13px; fill: light-dark(#000000, #ffffff); }
+.m { font-family: 'Fira Code', Menlo, Consolas, monospace; font-size: 12px; fill: light-dark(#000000, #ffffff); }
+.s { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; }
+.d { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; stroke-dasharray: 4 3; }
+.f { fill: light-dark(#000000, #ffffff); }
+.g { fill: light-dark(#d9d9d9, #444444); }
+.b { font-weight: 700; }
+.i { font-style: italic; }
+.c { text-anchor: middle; }
+.r { text-anchor: end; }
+</style>
+<line x1="130.0" y1="290.0" x2="500.0" y2="290.0" class="s"/>
+<line x1="130.0" y1="290.0" x2="130.0" y2="30.0" class="s"/>
+<line x1="130.0" y1="290" x2="130.0" y2="30" style="stroke: light-dark(#d9d9d9, #444444); stroke-width: 1;"/>
+<text x="130.0" y="304.0" class="m c" dominant-baseline="central" >0</text>
+<line x1="188.0" y1="290" x2="188.0" y2="30" style="stroke: light-dark(#d9d9d9, #444444); stroke-width: 1;"/>
+<text x="188.0" y="304.0" class="m c" dominant-baseline="central" >50</text>
+<line x1="245.9" y1="290" x2="245.9" y2="30" style="stroke: light-dark(#d9d9d9, #444444); stroke-width: 1;"/>
+<text x="245.9" y="304.0" class="m c" dominant-baseline="central" >100</text>
+<line x1="303.9" y1="290" x2="303.9" y2="30" style="stroke: light-dark(#d9d9d9, #444444); stroke-width: 1;"/>
+<text x="303.9" y="304.0" class="m c" dominant-baseline="central" >150</text>
+<line x1="361.9" y1="290" x2="361.9" y2="30" style="stroke: light-dark(#d9d9d9, #444444); stroke-width: 1;"/>
+<text x="361.9" y="304.0" class="m c" dominant-baseline="central" >200</text>
+<line x1="419.8" y1="290" x2="419.8" y2="30" style="stroke: light-dark(#d9d9d9, #444444); stroke-width: 1;"/>
+<text x="419.8" y="304.0" class="m c" dominant-baseline="central" >250</text>
+<line x1="477.8" y1="290" x2="477.8" y2="30" style="stroke: light-dark(#d9d9d9, #444444); stroke-width: 1;"/>
+<text x="477.8" y="304.0" class="m c" dominant-baseline="central" >300</text>
+<line x1="130" y1="290.0" x2="500" y2="290.0" style="stroke: light-dark(#d9d9d9, #444444); stroke-width: 1;"/>
+<text x="122.0" y="290.0" class="m r" dominant-baseline="central" >0 million</text>
+<line x1="130" y1="235.3" x2="500" y2="235.3" style="stroke: light-dark(#d9d9d9, #444444); stroke-width: 1;"/>
+<text x="122.0" y="235.3" class="m r" dominant-baseline="central" >2 millions</text>
+<line x1="130" y1="180.5" x2="500" y2="180.5" style="stroke: light-dark(#d9d9d9, #444444); stroke-width: 1;"/>
+<text x="122.0" y="180.5" class="m r" dominant-baseline="central" >4 millions</text>
+<line x1="130" y1="125.8" x2="500" y2="125.8" style="stroke: light-dark(#d9d9d9, #444444); stroke-width: 1;"/>
+<text x="122.0" y="125.8" class="m r" dominant-baseline="central" >6 millions</text>
+<line x1="130" y1="71.1" x2="500" y2="71.1" style="stroke: light-dark(#d9d9d9, #444444); stroke-width: 1;"/>
+<text x="122.0" y="71.1" class="m r" dominant-baseline="central" >8 millions</text>
+<line x1="130.0" y1="290.0" x2="500.0" y2="290.0" class="s"/>
+<line x1="130.0" y1="290.0" x2="130.0" y2="30.0" class="s"/>
+<circle cx="130.0" cy="290.0" r="3.5" class="f"/>
+<circle cx="159.0" cy="289.8" r="3.5" class="f"/>
+<circle cx="188.0" cy="288.8" r="3.5" class="f"/>
+<circle cx="216.9" cy="286.1" r="3.5" class="f"/>
+<circle cx="245.9" cy="280.7" r="3.5" class="f"/>
+<circle cx="274.9" cy="272.0" r="3.5" class="f"/>
+<circle cx="303.9" cy="258.9" r="3.5" class="f"/>
+<circle cx="332.9" cy="240.7" r="3.5" class="f"/>
+<circle cx="361.9" cy="216.5" r="3.5" class="f"/>
+<circle cx="390.8" cy="185.4" r="3.5" class="f"/>
+<circle cx="419.8" cy="146.6" r="3.5" class="f"/>
+<circle cx="448.8" cy="99.2" r="3.5" class="f"/>
+<circle cx="477.8" cy="42.5" r="3.5" class="f"/>
+<text x="315.0" y="322.0" class="t c" dominant-baseline="central" >Largeur de la carte</text>
+<text x="16.0" y="160.0" class="t c" dominant-baseline="central" transform="rotate(-90 16 160.0)">Nombre de carrés à étudier</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="140" viewBox="0 0 620 140" style="background: transparent; color-scheme: light dark;">
+<style>
+.t { font-family: Inter, Helvetica, Arial, sans-serif; font-size: 13px; fill: light-dark(#000000, #ffffff); }
+.m { font-family: 'Fira Code', Menlo, Consolas, monospace; font-size: 12px; fill: light-dark(#000000, #ffffff); }
+.s { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; }
+.d { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; stroke-dasharray: 4 3; }
+.f { fill: light-dark(#000000, #ffffff); }
+.g { fill: light-dark(#d9d9d9, #444444); }
+.b { font-weight: 700; }
+.i { font-style: italic; }
+.c { text-anchor: middle; }
+.r { text-anchor: end; }
+</style>
+<defs><marker id="fl" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="6" refX="0" refY="3.0" orient="auto"><path d="M0,0 L11,3.0 L0,6 Z" style="fill: light-dark(#000000, #ffffff);"/></marker><marker id="flr" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="6" refX="11" refY="3.0" orient="auto"><path d="M11,0 L0,3.0 L11,6 Z" style="fill: light-dark(#000000, #ffffff);"/></marker></defs>
+<rect x="10.0" y="10.0" width="130.0" height="118.0" rx="0" class="s"/>
+<line x1="10.0" y1="40.0" x2="140.0" y2="40.0" class="s"/>
+<text x="75.0" y="25.0" class="m b c" dominant-baseline="central" >parking</text>
+<text x="22.0" y="55.0" class="m" dominant-baseline="central" text-decoration="underline">idP</text>
+<text x="22.0" y="75.0" class="m" dominant-baseline="central" >commune</text>
+<text x="22.0" y="95.0" class="m" dominant-baseline="central" >altitude</text>
+<text x="22.0" y="115.0" class="m" dominant-baseline="central" >coord_GPS</text>
+<rect x="245.0" y="10.0" width="130.0" height="98.0" rx="0" class="s"/>
+<line x1="245.0" y1="40.0" x2="375.0" y2="40.0" class="s"/>
+<text x="310.0" y="25.0" class="m b c" dominant-baseline="central" >rando</text>
+<text x="257.0" y="55.0" class="m" dominant-baseline="central" text-decoration="underline">idR</text>
+<text x="257.0" y="75.0" class="m" dominant-baseline="central" >depart</text>
+<text x="257.0" y="95.0" class="m" dominant-baseline="central" >arrivee</text>
+<rect x="480.0" y="10.0" width="130.0" height="98.0" rx="0" class="s"/>
+<line x1="480.0" y1="40.0" x2="610.0" y2="40.0" class="s"/>
+<text x="545.0" y="25.0" class="m b c" dominant-baseline="central" >lac</text>
+<text x="492.0" y="55.0" class="m" dominant-baseline="central" text-decoration="underline">idL</text>
+<text x="492.0" y="75.0" class="m" dominant-baseline="central" >nom</text>
+<text x="492.0" y="95.0" class="m" dominant-baseline="central" >altitude</text>
+<path d="M245.0,75.0 L192.5,75.0 L192.5,55.0 L151.0,55.0" class="s" marker-end="url(#fl)"/>
+<path d="M375.0,95.0 L427.5,95.0 L427.5,55.0 L469.0,55.0" class="s" marker-end="url(#fl)"/>
+</svg>

@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="792" height="405" viewBox="0 0 792 405" style="background: transparent; color-scheme: light dark;">
+<style>
+.t { font-family: Inter, Helvetica, Arial, sans-serif; font-size: 13px; fill: light-dark(#000000, #ffffff); }
+.m { font-family: 'Fira Code', Menlo, Consolas, monospace; font-size: 12px; fill: light-dark(#000000, #ffffff); }
+.s { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; }
+.d { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; stroke-dasharray: 4 3; }
+.f { fill: light-dark(#000000, #ffffff); }
+.g { fill: light-dark(#d9d9d9, #444444); }
+.b { font-weight: 700; }
+.i { font-style: italic; }
+.c { text-anchor: middle; }
+.r { text-anchor: end; }
+</style>
+<defs><marker id="fl" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="6" refX="0" refY="3.0" orient="auto"><path d="M0,0 L11,3.0 L0,6 Z" style="fill: light-dark(#000000, #ffffff);"/></marker><marker id="flr" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="6" refX="11" refY="3.0" orient="auto"><path d="M11,0 L0,3.0 L11,6 Z" style="fill: light-dark(#000000, #ffffff);"/></marker></defs>
+<line x1="380.0" y1="60.0" x2="380.0" y2="77.5" class="s"/>
+<line x1="80.0" y1="77.5" x2="600.0" y2="77.5" class="s"/>
+<line x1="80.0" y1="77.5" x2="80.0" y2="84.0" class="s" marker-end="url(#fl)"/>
+<line x1="235.0" y1="77.5" x2="235.0" y2="84.0" class="s" marker-end="url(#fl)"/>
+<line x1="395.0" y1="77.5" x2="395.0" y2="84.0" class="s" marker-end="url(#fl)"/>
+<line x1="600.0" y1="77.5" x2="600.0" y2="84.0" class="s" marker-end="url(#fl)"/>
+<line x1="80.0" y1="165.0" x2="80.0" y2="187.5" class="s"/>
+<line x1="80.0" y1="187.5" x2="80.0" y2="187.5" class="s"/>
+<line x1="80.0" y1="187.5" x2="80.0" y2="199.0" class="s" marker-end="url(#fl)"/>
+<line x1="235.0" y1="165.0" x2="235.0" y2="187.5" class="s"/>
+<line x1="235.0" y1="187.5" x2="235.0" y2="187.5" class="s"/>
+<line x1="235.0" y1="187.5" x2="235.0" y2="199.0" class="s" marker-end="url(#fl)"/>
+<line x1="395.0" y1="165.0" x2="395.0" y2="187.5" class="s"/>
+<line x1="395.0" y1="187.5" x2="395.0" y2="187.5" class="s"/>
+<line x1="395.0" y1="187.5" x2="395.0" y2="199.0" class="s" marker-end="url(#fl)"/>
+<line x1="600.0" y1="165.0" x2="600.0" y2="187.5" class="s"/>
+<line x1="560.0" y1="187.5" x2="710.0" y2="187.5" class="s"/>
+<line x1="560.0" y1="187.5" x2="560.0" y2="199.0" class="s" marker-end="url(#fl)"/>
+<line x1="710.0" y1="187.5" x2="710.0" y2="199.0" class="s" marker-end="url(#fl)"/>
+<line x1="80.0" y1="280.0" x2="80.0" y2="305.0" class="s"/>
+<line x1="80.0" y1="305.0" x2="85.0" y2="305.0" class="s"/>
+<line x1="85.0" y1="305.0" x2="85.0" y2="319.0" class="s" marker-end="url(#fl)"/>
+<line x1="560.0" y1="280.0" x2="560.0" y2="305.0" class="s"/>
+<line x1="420.0" y1="305.0" x2="718.0" y2="305.0" class="s"/>
+<line x1="420.0" y1="305.0" x2="420.0" y2="319.0" class="s" marker-end="url(#fl)"/>
+<line x1="570.0" y1="305.0" x2="570.0" y2="319.0" class="s" marker-end="url(#fl)"/>
+<line x1="718.0" y1="305.0" x2="718.0" y2="319.0" class="s" marker-end="url(#fl)"/>
+<polygon points="317.0,4.0 455.0,4.0 443.0,60.0 305.0,60.0" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="380.0" y="18.9" class="t c" dominant-baseline="central" style="font-size: 10.5px;">La Science est une</text>
+<text x="380.0" y="32.0" class="t c" dominant-baseline="central" style="font-size: 10.5px;">activité humaine</text>
+<text x="380.0" y="45.1" class="t c" dominant-baseline="central" style="font-size: 10.5px;">objective.</text>
+<rect x="10.0" y="95.0" width="140" height="70" rx="10" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="80.0" y="110.3" class="t c" dominant-baseline="central" style="font-size: 10.5px;">La Science se base</text>
+<text x="80.0" y="123.4" class="t c" dominant-baseline="central" style="font-size: 10.5px;">sur les faits, qui sont</text>
+<text x="80.0" y="136.6" class="t c" dominant-baseline="central" style="font-size: 10.5px;">objectifs par</text>
+<text x="80.0" y="149.7" class="t c" dominant-baseline="central" style="font-size: 10.5px;">définition.</text>
+<rect x="165.0" y="95.0" width="140" height="70" rx="10" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="235.0" y="116.9" class="t c" dominant-baseline="central" style="font-size: 10.5px;">La Science promeut</text>
+<text x="235.0" y="130.0" class="t c" dominant-baseline="central" style="font-size: 10.5px;">l’objectivité dans sa</text>
+<text x="235.0" y="143.1" class="t c" dominant-baseline="central" style="font-size: 10.5px;">méthode.</text>
+<polygon points="330.0,95.0 460.0,95.0 470.0,130 460.0,165.0 330.0,165.0 320.0,130" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="395.0" y="110.3" class="t c" dominant-baseline="central" style="font-size: 10.5px;">La Science est faite</text>
+<text x="395.0" y="123.4" class="t c" dominant-baseline="central" style="font-size: 10.5px;">par des humains, qui</text>
+<text x="395.0" y="136.6" class="t c" dominant-baseline="central" style="font-size: 10.5px;">ont leur propre</text>
+<text x="395.0" y="149.7" class="t c" dominant-baseline="central" style="font-size: 10.5px;">subjectivité.</text>
+<polygon points="530.0,95.0 670.0,95.0 680.0,130 670.0,165.0 530.0,165.0 520.0,130" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="600.0" y="103.8" class="t c" dominant-baseline="central" style="font-size: 10.5px;">La Science subit des</text>
+<text x="600.0" y="116.9" class="t c" dominant-baseline="central" style="font-size: 10.5px;">pressions sociales et</text>
+<text x="600.0" y="130.0" class="t c" dominant-baseline="central" style="font-size: 10.5px;">institutionnelles qui</text>
+<text x="600.0" y="143.1" class="t c" dominant-baseline="central" style="font-size: 10.5px;">compromettent son</text>
+<text x="600.0" y="156.2" class="t c" dominant-baseline="central" style="font-size: 10.5px;">objectivité.</text>
+<polygon points="20.0,210.0 140.0,210.0 150.0,245 140.0,280.0 20.0,280.0 10.0,245" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="80.0" y="231.9" class="t c" dominant-baseline="central" style="font-size: 10.5px;">Les faits observés</text>
+<text x="80.0" y="245.0" class="t c" dominant-baseline="central" style="font-size: 10.5px;">restent interprétés</text>
+<text x="80.0" y="258.1" class="t c" dominant-baseline="central" style="font-size: 10.5px;">par des scientifiques.</text>
+<rect x="165.0" y="210.0" width="140" height="70" rx="10" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="235.0" y="225.3" class="t c" dominant-baseline="central" style="font-size: 10.5px;">La méthode</text>
+<text x="235.0" y="238.4" class="t c" dominant-baseline="central" style="font-size: 10.5px;">scientifique s’efforce</text>
+<text x="235.0" y="251.6" class="t c" dominant-baseline="central" style="font-size: 10.5px;">de corriger les biais</text>
+<text x="235.0" y="264.7" class="t c" dominant-baseline="central" style="font-size: 10.5px;">existants.</text>
+<polygon points="330.0,210.0 460.0,210.0 470.0,245 460.0,280.0 330.0,280.0 320.0,245" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="395.0" y="218.8" class="t c" dominant-baseline="central" style="font-size: 10.5px;">Les théories</text>
+<text x="395.0" y="231.9" class="t c" dominant-baseline="central" style="font-size: 10.5px;">scientifiques établies se</text>
+<text x="395.0" y="245.0" class="t c" dominant-baseline="central" style="font-size: 10.5px;">vérifient quelles que</text>
+<text x="395.0" y="258.1" class="t c" dominant-baseline="central" style="font-size: 10.5px;">soient les personnes</text>
+<text x="395.0" y="271.2" class="t c" dominant-baseline="central" style="font-size: 10.5px;">qui les appliquent.</text>
+<rect x="495.0" y="210.0" width="130" height="70" rx="10" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="560.0" y="218.8" class="t c" dominant-baseline="central" style="font-size: 10.5px;">La recherche</text>
+<text x="560.0" y="231.9" class="t c" dominant-baseline="central" style="font-size: 10.5px;">financée par des</text>
+<text x="560.0" y="245.0" class="t c" dominant-baseline="central" style="font-size: 10.5px;">organismes</text>
+<text x="560.0" y="258.1" class="t c" dominant-baseline="central" style="font-size: 10.5px;">commerciaux peut</text>
+<text x="560.0" y="271.2" class="t c" dominant-baseline="central" style="font-size: 10.5px;">tordre les faits.</text>
+<polygon points="642.0,210.0 778.0,210.0 788.0,245 778.0,280.0 642.0,280.0 632.0,245" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="710.0" y="218.8" class="t c" dominant-baseline="central" style="font-size: 10.5px;">La communauté</text>
+<text x="710.0" y="231.9" class="t c" dominant-baseline="central" style="font-size: 10.5px;">scientifique elle-même</text>
+<text x="710.0" y="245.0" class="t c" dominant-baseline="central" style="font-size: 10.5px;">est une institution</text>
+<text x="710.0" y="258.1" class="t c" dominant-baseline="central" style="font-size: 10.5px;">qui fait valoir</text>
+<text x="710.0" y="271.2" class="t c" dominant-baseline="central" style="font-size: 10.5px;">l’objectivité scientifique.</text>
+<rect x="10.0" y="330.0" width="150" height="70" rx="10" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="85.0" y="338.8" class="t c" dominant-baseline="central" style="font-size: 10.5px;">Les théories scientifiques</text>
+<text x="85.0" y="351.9" class="t c" dominant-baseline="central" style="font-size: 10.5px;">constituent une</text>
+<text x="85.0" y="365.0" class="t c" dominant-baseline="central" style="font-size: 10.5px;">généralisation des faits,</text>
+<text x="85.0" y="378.1" class="t c" dominant-baseline="central" style="font-size: 10.5px;">qui va au-delà des</text>
+<text x="85.0" y="391.2" class="t c" dominant-baseline="central" style="font-size: 10.5px;">simples faits observés.</text>
+<rect x="350.0" y="330.0" width="140" height="70" rx="10" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="420.0" y="338.8" class="t c" dominant-baseline="central" style="font-size: 10.5px;">Les géants pétroliers</text>
+<text x="420.0" y="351.9" class="t c" dominant-baseline="central" style="font-size: 10.5px;">ont minimisé l’impact</text>
+<text x="420.0" y="365.0" class="t c" dominant-baseline="central" style="font-size: 10.5px;">de l’effet de serre</text>
+<text x="420.0" y="378.1" class="t c" dominant-baseline="central" style="font-size: 10.5px;">causé par les énergies</text>
+<text x="420.0" y="391.2" class="t c" dominant-baseline="central" style="font-size: 10.5px;">fossiles.</text>
+<rect x="500.0" y="330.0" width="140" height="70" rx="10" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="570.0" y="338.8" class="t c" dominant-baseline="central" style="font-size: 10.5px;">Les méfaits du</text>
+<text x="570.0" y="351.9" class="t c" dominant-baseline="central" style="font-size: 10.5px;">tabagisme sur la santé</text>
+<text x="570.0" y="365.0" class="t c" dominant-baseline="central" style="font-size: 10.5px;">ont longtemps été</text>
+<text x="570.0" y="378.1" class="t c" dominant-baseline="central" style="font-size: 10.5px;">sous-estimés par des</text>
+<text x="570.0" y="391.2" class="t c" dominant-baseline="central" style="font-size: 10.5px;">médecins.</text>
+<polygon points="654.0,330.0 782.0,330.0 792.0,365 782.0,400.0 654.0,400.0 644.0,365" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="718.0" y="338.8" class="t c" dominant-baseline="central" style="font-size: 10.5px;">La recherche</text>
+<text x="718.0" y="351.9" class="t c" dominant-baseline="central" style="font-size: 10.5px;">dispose de</text>
+<text x="718.0" y="365.0" class="t c" dominant-baseline="central" style="font-size: 10.5px;">financements publics</text>
+<text x="718.0" y="378.1" class="t c" dominant-baseline="central" style="font-size: 10.5px;">la mettant à l’abri</text>
+<text x="718.0" y="391.2" class="t c" dominant-baseline="central" style="font-size: 10.5px;">des pressions du privé.</text>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="200" viewBox="0 0 520 200" style="background: transparent; color-scheme: light dark;">
+<style>
+.t { font-family: Inter, Helvetica, Arial, sans-serif; font-size: 13px; fill: light-dark(#000000, #ffffff); }
+.m { font-family: 'Fira Code', Menlo, Consolas, monospace; font-size: 12px; fill: light-dark(#000000, #ffffff); }
+.s { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; }
+.d { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; stroke-dasharray: 4 3; }
+.f { fill: light-dark(#000000, #ffffff); }
+.g { fill: light-dark(#d9d9d9, #444444); }
+.b { font-weight: 700; }
+.i { font-style: italic; }
+.c { text-anchor: middle; }
+.r { text-anchor: end; }
+</style>
+<defs><marker id="fl" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="6" refX="0" refY="3.0" orient="auto"><path d="M0,0 L11,3.0 L0,6 Z" style="fill: light-dark(#000000, #ffffff);"/></marker><marker id="flr" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="6" refX="11" refY="3.0" orient="auto"><path d="M11,0 L0,3.0 L11,6 Z" style="fill: light-dark(#000000, #ffffff);"/></marker></defs>
+<rect x="10.0" y="20.0" width="170.0" height="138.0" rx="0" class="s"/>
+<line x1="10.0" y1="50.0" x2="180.0" y2="50.0" class="s"/>
+<text x="95.0" y="35.0" class="m b c" dominant-baseline="central" >station</text>
+<text x="22.0" y="65.0" class="m" dominant-baseline="central" text-decoration="underline">idStat : INT</text>
+<text x="22.0" y="85.0" class="m" dominant-baseline="central" >nom : TEXT</text>
+<text x="22.0" y="105.0" class="m" dominant-baseline="central" >latitude : REAL</text>
+<text x="22.0" y="125.0" class="m" dominant-baseline="central" >longitude : REAL</text>
+<text x="22.0" y="145.0" class="m" dominant-baseline="central" >hauteur : REAL</text>
+<rect x="290.0" y="10.0" width="220.0" height="178.0" rx="0" class="s"/>
+<line x1="290.0" y1="40.0" x2="510.0" y2="40.0" class="s"/>
+<text x="400.0" y="25.0" class="m b c" dominant-baseline="central" >observation</text>
+<text x="302.0" y="55.0" class="m" dominant-baseline="central" text-decoration="underline">idObs : INT</text>
+<text x="302.0" y="75.0" class="m" dominant-baseline="central" >#idStat : INT</text>
+<text x="302.0" y="95.0" class="m" dominant-baseline="central" >date : TEXT(&#x27;AAAAMMJJHH&#x27;)</text>
+<text x="302.0" y="115.0" class="m" dominant-baseline="central" >precip : REAL</text>
+<text x="302.0" y="135.0" class="m" dominant-baseline="central" >forceVent : REAL</text>
+<text x="302.0" y="155.0" class="m" dominant-baseline="central" >dirVent : INT</text>
+<text x="302.0" y="175.0" class="m" dominant-baseline="central" >temp : REAL</text>
+<path d="M290.0,75.0 L235.0,75.0 L235.0,65.0 L191.0,65.0" class="s" marker-end="url(#fl)"/>
+</svg>

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" style="background: transparent; color-scheme: light dark;">
+<style>
+.t { font-family: Inter, Helvetica, Arial, sans-serif; font-size: 13px; fill: light-dark(#000000, #ffffff); }
+.m { font-family: 'Fira Code', Menlo, Consolas, monospace; font-size: 12px; fill: light-dark(#000000, #ffffff); }
+.s { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; }
+.d { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; stroke-dasharray: 4 3; }
+.f { fill: light-dark(#000000, #ffffff); }
+.g { fill: light-dark(#d9d9d9, #444444); }
+.b { font-weight: 700; }
+.i { font-style: italic; }
+.c { text-anchor: middle; }
+.r { text-anchor: end; }
+</style>
+<line x1="180.0" y1="160.0" x2="240.0" y2="50.0" class="s"/>
+<text x="162.0" y="85.0" class="t c" dominant-baseline="central" >WAN1</text>
+<text x="162.0" y="101.0" class="t c" dominant-baseline="central" >cout 10</text>
+<line x1="180.0" y1="160.0" x2="240.0" y2="270.0" class="s"/>
+<text x="160.0" y="215.0" class="t c" dominant-baseline="central" >WAN2</text>
+<text x="160.0" y="231.0" class="t c" dominant-baseline="central" >cout 100</text>
+<line x1="240.0" y1="50.0" x2="400.0" y2="50.0" class="s"/>
+<text x="320.0" y="16.0" class="t c" dominant-baseline="central" >WAN3</text>
+<text x="320.0" y="32.0" class="t c" dominant-baseline="central" >cout 1</text>
+<line x1="240.0" y1="270.0" x2="400.0" y2="50.0" class="s"/>
+<text x="250.0" y="192.0" class="t c" dominant-baseline="central" >WAN4</text>
+<text x="250.0" y="208.0" class="t c" dominant-baseline="central" >cout 10</text>
+<line x1="240.0" y1="50.0" x2="400.0" y2="270.0" class="s"/>
+<text x="390.0" y="192.0" class="t c" dominant-baseline="central" >WAN5</text>
+<text x="390.0" y="208.0" class="t c" dominant-baseline="central" >cout 1</text>
+<line x1="400.0" y1="270.0" x2="460.0" y2="160.0" class="s"/>
+<text x="480.0" y="215.0" class="t c" dominant-baseline="central" >WAN6</text>
+<text x="480.0" y="231.0" class="t c" dominant-baseline="central" >cout 10</text>
+<line x1="400.0" y1="50.0" x2="460.0" y2="160.0" class="s"/>
+<text x="478.0" y="85.0" class="t c" dominant-baseline="central" >WAN7</text>
+<text x="478.0" y="101.0" class="t c" dominant-baseline="central" >cout 100</text>
+<line x1="240.0" y1="270.0" x2="400.0" y2="270.0" class="s"/>
+<text x="320.0" y="236.0" class="t c" dominant-baseline="central" >WAN8</text>
+<text x="320.0" y="252.0" class="t c" dominant-baseline="central" >cout XX</text>
+<line x1="180.0" y1="160.0" x2="80.0" y2="160.0" class="s"/>
+<line x1="80.0" y1="160.0" x2="80.0" y2="270.0" class="s"/>
+<line x1="460.0" y1="160.0" x2="560.0" y2="160.0" class="s"/>
+<line x1="560.0" y1="160.0" x2="560.0" y2="270.0" class="s"/>
+<rect x="218.0" y="37.0" width="44.0" height="26.0" rx="0" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="240.0" y="50.0" class="t c" dominant-baseline="central" >R2</text>
+<rect x="378.0" y="37.0" width="44.0" height="26.0" rx="0" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="400.0" y="50.0" class="t c" dominant-baseline="central" >R4</text>
+<rect x="158.0" y="147.0" width="44.0" height="26.0" rx="0" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="180.0" y="160.0" class="t c" dominant-baseline="central" >R1</text>
+<rect x="438.0" y="147.0" width="44.0" height="26.0" rx="0" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="460.0" y="160.0" class="t c" dominant-baseline="central" >R6</text>
+<rect x="218.0" y="257.0" width="44.0" height="26.0" rx="0" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="240.0" y="270.0" class="t c" dominant-baseline="central" >R3</text>
+<rect x="378.0" y="257.0" width="44.0" height="26.0" rx="0" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="400.0" y="270.0" class="t c" dominant-baseline="central" >R5</text>
+<rect x="58.0" y="147.0" width="44.0" height="26.0" rx="4" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="80.0" y="160.0" class="t c" dominant-baseline="central" >Sw1</text>
+<rect x="538.0" y="147.0" width="44.0" height="26.0" rx="4" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="560.0" y="160.0" class="t c" dominant-baseline="central" >Sw2</text>
+<rect x="58.0" y="257.0" width="44.0" height="26.0" rx="10" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="80.0" y="270.0" class="t c" dominant-baseline="central" >Bob</text>
+<rect x="534.5" y="257.0" width="51.0" height="26.0" rx="10" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="560.0" y="270.0" class="t c" dominant-baseline="central" >Alice</text>
+<text x="80.0" y="112.0" class="t c" dominant-baseline="central" >LAN1</text>
+<text x="80.0" y="128.0" class="t c" dominant-baseline="central" >172.16.1.0/24</text>
+<text x="560.0" y="112.0" class="t c" dominant-baseline="central" >LAN2</text>
+<text x="560.0" y="128.0" class="t c" dominant-baseline="central" >172.16.2.0/24</text>
+</svg>

@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="682" height="95" viewBox="0 0 682 95" style="background: transparent; color-scheme: light dark;">
+<style>
+.t { font-family: Inter, Helvetica, Arial, sans-serif; font-size: 13px; fill: light-dark(#000000, #ffffff); }
+.m { font-family: 'Fira Code', Menlo, Consolas, monospace; font-size: 12px; fill: light-dark(#000000, #ffffff); }
+.s { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; }
+.d { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; stroke-dasharray: 4 3; }
+.f { fill: light-dark(#000000, #ffffff); }
+.g { fill: light-dark(#d9d9d9, #444444); }
+.b { font-weight: 700; }
+.i { font-style: italic; }
+.c { text-anchor: middle; }
+.r { text-anchor: end; }
+</style>
+<defs><marker id="fl" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="6" refX="0" refY="3.0" orient="auto"><path d="M0,0 L11,3.0 L0,6 Z" style="fill: light-dark(#000000, #ffffff);"/></marker><marker id="flr" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="6" refX="11" refY="3.0" orient="auto"><path d="M11,0 L0,3.0 L11,6 Z" style="fill: light-dark(#000000, #ffffff);"/></marker></defs>
+<text x="176.0" y="15.0" class="t c" dominant-baseline="central" >utilisation du processeur</text>
+<line x1="20.0" y1="50.0" x2="596.0" y2="50.0" class="s" marker-end="url(#fl)"/>
+<text x="614.0" y="50.0" class="t" dominant-baseline="central" >temps</text>
+<line x1="20.0" y1="34.0" x2="20.0" y2="50.0" class="s"/>
+<text x="20.0" y="63.0" class="t c" dominant-baseline="central" >0</text>
+<line x1="46.0" y1="34.0" x2="46.0" y2="50.0" class="s"/>
+<line x1="72.0" y1="34.0" x2="72.0" y2="50.0" class="s"/>
+<line x1="98.0" y1="34.0" x2="98.0" y2="50.0" class="s"/>
+<line x1="124.0" y1="34.0" x2="124.0" y2="50.0" class="s"/>
+<line x1="150.0" y1="34.0" x2="150.0" y2="50.0" class="s"/>
+<text x="150.0" y="63.0" class="t c" dominant-baseline="central" >5</text>
+<line x1="176.0" y1="34.0" x2="176.0" y2="50.0" class="s"/>
+<line x1="202.0" y1="34.0" x2="202.0" y2="50.0" class="s"/>
+<line x1="228.0" y1="34.0" x2="228.0" y2="50.0" class="s"/>
+<line x1="254.0" y1="34.0" x2="254.0" y2="50.0" class="s"/>
+<line x1="280.0" y1="34.0" x2="280.0" y2="50.0" class="s"/>
+<text x="280.0" y="63.0" class="t c" dominant-baseline="central" >10</text>
+<line x1="306.0" y1="34.0" x2="306.0" y2="50.0" class="s"/>
+<line x1="332.0" y1="34.0" x2="332.0" y2="50.0" class="s"/>
+<line x1="358.0" y1="34.0" x2="358.0" y2="50.0" class="s"/>
+<line x1="384.0" y1="34.0" x2="384.0" y2="50.0" class="s"/>
+<line x1="410.0" y1="34.0" x2="410.0" y2="50.0" class="s"/>
+<text x="410.0" y="63.0" class="t c" dominant-baseline="central" >15</text>
+<line x1="436.0" y1="34.0" x2="436.0" y2="50.0" class="s"/>
+<line x1="462.0" y1="34.0" x2="462.0" y2="50.0" class="s"/>
+<line x1="488.0" y1="34.0" x2="488.0" y2="50.0" class="s"/>
+<line x1="514.0" y1="34.0" x2="514.0" y2="50.0" class="s"/>
+<line x1="540.0" y1="34.0" x2="540.0" y2="50.0" class="s"/>
+<text x="540.0" y="63.0" class="t c" dominant-baseline="central" >20</text>
+<line x1="566.0" y1="34.0" x2="566.0" y2="50.0" class="s"/>
+<rect x="21.0" y="34.0" width="24.0" height="15.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="33.0" y="42.0" class="t c" dominant-baseline="central" style="font-size: 11px">P1</text>
+<rect x="47.0" y="34.0" width="24.0" height="15.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="59.0" y="42.0" class="t c" dominant-baseline="central" style="font-size: 11px">P1</text>
+<rect x="73.0" y="34.0" width="24.0" height="15.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="85.0" y="42.0" class="t c" dominant-baseline="central" style="font-size: 11px">P1</text>
+<rect x="99.0" y="34.0" width="24.0" height="15.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="111.0" y="42.0" class="t c" dominant-baseline="central" style="font-size: 11px">P2</text>
+<rect x="125.0" y="34.0" width="24.0" height="15.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="137.0" y="42.0" class="t c" dominant-baseline="central" style="font-size: 11px">P2</text>
+<rect x="151.0" y="34.0" width="24.0" height="15.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="163.0" y="42.0" class="t c" dominant-baseline="central" style="font-size: 11px">P2</text>
+<rect x="177.0" y="34.0" width="24.0" height="15.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="189.0" y="42.0" class="t c" dominant-baseline="central" style="font-size: 11px">P2</text>
+<rect x="203.0" y="34.0" width="24.0" height="15.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="215.0" y="42.0" class="t c" dominant-baseline="central" style="font-size: 11px">P2</text>
+<rect x="229.0" y="34.0" width="24.0" height="15.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="241.0" y="42.0" class="t c" dominant-baseline="central" style="font-size: 11px">P2</text>
+<rect x="255.0" y="34.0" width="24.0" height="15.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="267.0" y="42.0" class="t c" dominant-baseline="central" style="font-size: 11px">P3</text>
+<rect x="281.0" y="34.0" width="24.0" height="15.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="293.0" y="42.0" class="t c" dominant-baseline="central" style="font-size: 11px">P3</text>
+<rect x="307.0" y="34.0" width="24.0" height="15.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="319.0" y="42.0" class="t c" dominant-baseline="central" style="font-size: 11px">P3</text>
+<rect x="333.0" y="34.0" width="24.0" height="15.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="345.0" y="42.0" class="t c" dominant-baseline="central" style="font-size: 11px">P3</text>
+<rect x="359.0" y="34.0" width="24.0" height="15.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="371.0" y="42.0" class="t c" dominant-baseline="central" style="font-size: 11px">P4</text>
+<rect x="385.0" y="34.0" width="24.0" height="15.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="397.0" y="42.0" class="t c" dominant-baseline="central" style="font-size: 11px">P4</text>
+<rect x="411.0" y="34.0" width="24.0" height="15.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="423.0" y="42.0" class="t c" dominant-baseline="central" style="font-size: 11px">P5</text>
+</svg>

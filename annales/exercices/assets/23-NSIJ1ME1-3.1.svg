@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="470" viewBox="0 0 640 470" style="background: transparent; color-scheme: light dark;">
+<style>
+.t { font-family: Inter, Helvetica, Arial, sans-serif; font-size: 13px; fill: light-dark(#000000, #ffffff); }
+.m { font-family: 'Fira Code', Menlo, Consolas, monospace; font-size: 12px; fill: light-dark(#000000, #ffffff); }
+.s { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; }
+.d { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; stroke-dasharray: 4 3; }
+.f { fill: light-dark(#000000, #ffffff); }
+.g { fill: light-dark(#d9d9d9, #444444); }
+.b { font-weight: 700; }
+.i { font-style: italic; }
+.c { text-anchor: middle; }
+.r { text-anchor: end; }
+</style>
+<line x1="70.0" y1="150.0" x2="200.0" y2="95.0" class="s"/>
+<line x1="70.0" y1="150.0" x2="130.0" y2="235.0" class="s"/>
+<line x1="200.0" y1="95.0" x2="330.0" y2="40.0" class="s"/>
+<line x1="200.0" y1="95.0" x2="330.0" y2="125.0" class="s"/>
+<line x1="200.0" y1="95.0" x2="290.0" y2="215.0" class="s"/>
+<line x1="200.0" y1="95.0" x2="130.0" y2="235.0" class="s"/>
+<line x1="330.0" y1="40.0" x2="330.0" y2="125.0" class="s"/>
+<line x1="330.0" y1="40.0" x2="500.0" y2="115.0" class="s"/>
+<line x1="330.0" y1="125.0" x2="500.0" y2="115.0" class="s"/>
+<line x1="330.0" y1="125.0" x2="470.0" y2="220.0" class="s"/>
+<line x1="330.0" y1="125.0" x2="290.0" y2="215.0" class="s"/>
+<line x1="500.0" y1="115.0" x2="470.0" y2="220.0" class="s"/>
+<line x1="130.0" y1="235.0" x2="290.0" y2="215.0" class="s"/>
+<line x1="130.0" y1="235.0" x2="180.0" y2="330.0" class="s"/>
+<line x1="290.0" y1="215.0" x2="470.0" y2="220.0" class="s"/>
+<line x1="290.0" y1="215.0" x2="180.0" y2="330.0" class="s"/>
+<line x1="290.0" y1="215.0" x2="430.0" y2="320.0" class="s"/>
+<line x1="470.0" y1="220.0" x2="430.0" y2="320.0" class="s"/>
+<line x1="180.0" y1="330.0" x2="430.0" y2="320.0" class="s"/>
+<line x1="180.0" y1="330.0" x2="290.0" y2="420.0" class="s"/>
+<line x1="430.0" y1="320.0" x2="290.0" y2="420.0" class="s"/>
+<line x1="430.0" y1="320.0" x2="480.0" y2="415.0" class="s"/>
+<line x1="290.0" y1="420.0" x2="480.0" y2="415.0" class="s"/>
+<rect x="35.0" y="137.0" width="70.0" height="26.0" rx="6" style="fill: light-dark(#b8b8b8, #606060); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="70.0" y="150.0" class="t c" dominant-baseline="central" >Bretagne</text>
+<rect x="161.5" y="82.0" width="77.0" height="26.0" rx="6" style="fill: light-dark(#8c8c8c, #8c8c8c); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="200.0" y="95.0" class="t c" dominant-baseline="central" >Normandie</text>
+<rect x="270.5" y="27.0" width="119.0" height="26.0" rx="6" style="fill: light-dark(#b8b8b8, #606060); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="330.0" y="40.0" class="t c" dominant-baseline="central" >Hauts-de-France</text>
+<rect x="277.5" y="112.0" width="105.0" height="26.0" rx="6" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="330.0" y="125.0" class="t c" dominant-baseline="central" >Île-de-France</text>
+<rect x="461.5" y="102.0" width="77.0" height="26.0" rx="6" style="fill: light-dark(#e3e3e3, #3a3a3a); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="500.0" y="115.0" class="t c" dominant-baseline="central" >Grand Est</text>
+<rect x="67.0" y="222.0" width="126.0" height="26.0" rx="6" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="130.0" y="235.0" class="t c" dominant-baseline="central" >Pays de la Loire</text>
+<rect x="241.0" y="193.5" width="98.0" height="43.0" rx="6" style="fill: light-dark(#b8b8b8, #606060); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="290.0" y="206.5" class="t c" dominant-baseline="central" >Centre-</text>
+<text x="290.0" y="223.5" class="t c" dominant-baseline="central" >Val de Loire</text>
+<rect x="417.5" y="198.5" width="105.0" height="43.0" rx="6" style="fill: light-dark(#8c8c8c, #8c8c8c); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="470.0" y="211.5" class="t c" dominant-baseline="central" >Bourgogne-</text>
+<text x="470.0" y="228.5" class="t c" dominant-baseline="central" >Franche-Comté</text>
+<rect x="141.5" y="308.5" width="77.0" height="43.0" rx="6" style="fill: light-dark(#8c8c8c, #8c8c8c); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="180.0" y="321.5" class="t c" dominant-baseline="central" >Nouvelle-</text>
+<text x="180.0" y="338.5" class="t c" dominant-baseline="central" >Aquitaine</text>
+<rect x="384.5" y="298.5" width="91.0" height="43.0" rx="6" style="fill: light-dark(#e3e3e3, #3a3a3a); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="430.0" y="311.5" class="t c" dominant-baseline="central" >Auvergne-</text>
+<text x="430.0" y="328.5" class="t c" dominant-baseline="central" >Rhône-Alpes</text>
+<rect x="251.5" y="407.0" width="77.0" height="26.0" rx="6" style="fill: light-dark(#b8b8b8, #606060); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="290.0" y="420.0" class="t c" dominant-baseline="central" >Occitanie</text>
+<rect x="420.5" y="393.5" width="119.0" height="43.0" rx="6" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="480.0" y="406.5" class="t c" dominant-baseline="central" >Provence-Alpes-</text>
+<text x="480.0" y="423.5" class="t c" dominant-baseline="central" >Côte d’Azur</text>
+<rect x="575.5" y="317.0" width="49.0" height="26.0" rx="6" style="fill: light-dark(#b8b8b8, #606060); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="600.0" y="330.0" class="t c" dominant-baseline="central" >Corse</text>
+</svg>

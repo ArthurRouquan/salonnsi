@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="230" viewBox="0 0 500 230" style="background: transparent; color-scheme: light dark;">
+<style>
+.t { font-family: Inter, Helvetica, Arial, sans-serif; font-size: 13px; fill: light-dark(#000000, #ffffff); }
+.m { font-family: 'Fira Code', Menlo, Consolas, monospace; font-size: 12px; fill: light-dark(#000000, #ffffff); }
+.s { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; }
+.d { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; stroke-dasharray: 4 3; }
+.f { fill: light-dark(#000000, #ffffff); }
+.g { fill: light-dark(#d9d9d9, #444444); }
+.b { font-weight: 700; }
+.i { font-style: italic; }
+.c { text-anchor: middle; }
+.r { text-anchor: end; }
+</style>
+<circle cx="60" cy="55" r="52" style="fill: light-dark(#d9d9d9, #444444); fill-opacity: 0.6;"/>
+<circle cx="170" cy="55" r="52" style="fill: light-dark(#d9d9d9, #444444); fill-opacity: 0.6;"/>
+<circle cx="265" cy="45" r="52" style="fill: light-dark(#d9d9d9, #444444); fill-opacity: 0.6;"/>
+<circle cx="125" cy="120" r="52" style="fill: light-dark(#d9d9d9, #444444); fill-opacity: 0.6;"/>
+<circle cx="230" cy="120" r="52" style="fill: light-dark(#d9d9d9, #444444); fill-opacity: 0.6;"/>
+<circle cx="350" cy="105" r="52" style="fill: light-dark(#d9d9d9, #444444); fill-opacity: 0.6;"/>
+<circle cx="430" cy="70" r="52" style="fill: light-dark(#d9d9d9, #444444); fill-opacity: 0.6;"/>
+<circle cx="60" cy="165" r="52" style="fill: light-dark(#d9d9d9, #444444); fill-opacity: 0.6;"/>
+<circle cx="200" cy="185" r="52" style="fill: light-dark(#d9d9d9, #444444); fill-opacity: 0.6;"/>
+<path d="M51,71 L60,45 L69,71 M55,60 L65,60" class="s"/>
+<circle cx="60" cy="43" r="2.5" class="f"/>
+<path d="M54,38.2 A6,6 0 0,0 54,47.8 M66,38.2 A6,6 0 0,1 66,47.8" class="s"/>
+<path d="M50,35.0 A10,10 0 0,0 50,51.0 M70,35.0 A10,10 0 0,1 70,51.0" class="s"/>
+<path d="M161,71 L170,45 L179,71 M165,60 L175,60" class="s"/>
+<circle cx="170" cy="43" r="2.5" class="f"/>
+<path d="M164,38.2 A6,6 0 0,0 164,47.8 M176,38.2 A6,6 0 0,1 176,47.8" class="s"/>
+<path d="M160,35.0 A10,10 0 0,0 160,51.0 M180,35.0 A10,10 0 0,1 180,51.0" class="s"/>
+<path d="M256,61 L265,35 L274,61 M260,50 L270,50" class="s"/>
+<circle cx="265" cy="33" r="2.5" class="f"/>
+<path d="M259,28.2 A6,6 0 0,0 259,37.8 M271,28.2 A6,6 0 0,1 271,37.8" class="s"/>
+<path d="M255,25.0 A10,10 0 0,0 255,41.0 M275,25.0 A10,10 0 0,1 275,41.0" class="s"/>
+<path d="M116,136 L125,110 L134,136 M120,125 L130,125" class="s"/>
+<circle cx="125" cy="108" r="2.5" class="f"/>
+<path d="M119,103.2 A6,6 0 0,0 119,112.8 M131,103.2 A6,6 0 0,1 131,112.8" class="s"/>
+<path d="M115,100.0 A10,10 0 0,0 115,116.0 M135,100.0 A10,10 0 0,1 135,116.0" class="s"/>
+<path d="M221,136 L230,110 L239,136 M225,125 L235,125" class="s"/>
+<circle cx="230" cy="108" r="2.5" class="f"/>
+<path d="M224,103.2 A6,6 0 0,0 224,112.8 M236,103.2 A6,6 0 0,1 236,112.8" class="s"/>
+<path d="M220,100.0 A10,10 0 0,0 220,116.0 M240,100.0 A10,10 0 0,1 240,116.0" class="s"/>
+<path d="M341,121 L350,95 L359,121 M345,110 L355,110" class="s"/>
+<circle cx="350" cy="93" r="2.5" class="f"/>
+<path d="M344,88.2 A6,6 0 0,0 344,97.8 M356,88.2 A6,6 0 0,1 356,97.8" class="s"/>
+<path d="M340,85.0 A10,10 0 0,0 340,101.0 M360,85.0 A10,10 0 0,1 360,101.0" class="s"/>
+<path d="M421,86 L430,60 L439,86 M425,75 L435,75" class="s"/>
+<circle cx="430" cy="58" r="2.5" class="f"/>
+<path d="M424,53.2 A6,6 0 0,0 424,62.8 M436,53.2 A6,6 0 0,1 436,62.8" class="s"/>
+<path d="M420,50.0 A10,10 0 0,0 420,66.0 M440,50.0 A10,10 0 0,1 440,66.0" class="s"/>
+<path d="M51,181 L60,155 L69,181 M55,170 L65,170" class="s"/>
+<circle cx="60" cy="153" r="2.5" class="f"/>
+<path d="M54,148.2 A6,6 0 0,0 54,157.8 M66,148.2 A6,6 0 0,1 66,157.8" class="s"/>
+<path d="M50,145.0 A10,10 0 0,0 50,161.0 M70,145.0 A10,10 0 0,1 70,161.0" class="s"/>
+<path d="M191,201 L200,175 L209,201 M195,190 L205,190" class="s"/>
+<circle cx="200" cy="173" r="2.5" class="f"/>
+<path d="M194,168.2 A6,6 0 0,0 194,177.8 M206,168.2 A6,6 0 0,1 206,177.8" class="s"/>
+<path d="M190,165.0 A10,10 0 0,0 190,181.0 M210,165.0 A10,10 0 0,1 210,181.0" class="s"/>
+</svg>

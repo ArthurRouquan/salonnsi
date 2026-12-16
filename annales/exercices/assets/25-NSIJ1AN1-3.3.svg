@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="638" height="334" viewBox="0 0 638 334" style="background: transparent; color-scheme: light dark;">
+<style>
+.t { font-family: Inter, Helvetica, Arial, sans-serif; font-size: 13px; fill: light-dark(#000000, #ffffff); }
+.m { font-family: 'Fira Code', Menlo, Consolas, monospace; font-size: 12px; fill: light-dark(#000000, #ffffff); }
+.s { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; }
+.d { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; stroke-dasharray: 4 3; }
+.f { fill: light-dark(#000000, #ffffff); }
+.g { fill: light-dark(#d9d9d9, #444444); }
+.b { font-weight: 700; }
+.i { font-style: italic; }
+.c { text-anchor: middle; }
+.r { text-anchor: end; }
+</style>
+<defs><pattern id="p0" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0,0 L6,6 M6,0 L0,6" style="stroke: light-dark(#9a9a9a, #777777); stroke-width: 1;"/></pattern><pattern id="p1" width="6" height="6" patternUnits="userSpaceOnUse"><rect width="6" height="6" style="fill: light-dark(#d9d9d9, #444444);"/></pattern><pattern id="p2" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0,5 L5,0" style="stroke: light-dark(#9a9a9a, #777777); stroke-width: 1.2;"/></pattern><pattern id="p3" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M2.5,0 L2.5,5" style="stroke: light-dark(#9a9a9a, #777777); stroke-width: 1.2;"/></pattern><pattern id="p4" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0,0 L5,5" style="stroke: light-dark(#9a9a9a, #777777); stroke-width: 1.2;"/></pattern><pattern id="p5" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0,2.5 L5,2.5" style="stroke: light-dark(#9a9a9a, #777777); stroke-width: 1.2;"/></pattern></defs>
+<line x1="266.0" y1="50.0" x2="384.0" y2="50.0" class="s"/>
+<line x1="199.3" y1="68.8" x2="80.7" y2="141.2" class="s"/>
+<line x1="231.6" y1="86.0" x2="238.4" y2="234.0" class="s"/>
+<line x1="81.2" y1="178.0" x2="208.8" y2="252.0" class="s"/>
+<line x1="450.2" y1="69.6" x2="559.8" y2="140.4" class="s"/>
+<line x1="555.7" y1="170.8" x2="274.3" y2="259.2" class="s"/>
+<circle cx="230" cy="50" r="36" style="fill: url(#p1); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<rect x="200.5" y="40" width="59.0" height="20" style="fill: light-dark(#ffffff, #000000);"/>
+<text x="230.0" y="50.0" class="t c" dominant-baseline="central" >Octavie</text>
+<rect x="222" y="89" width="16" height="18" style="fill: light-dark(#ffffff, #000000);"/>
+<text x="230.0" y="98.0" class="t c" dominant-baseline="central" >1</text>
+<circle cx="420" cy="50" r="36" style="fill: url(#p2); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<rect x="394.0" y="40" width="52.0" height="20" style="fill: light-dark(#ffffff, #000000);"/>
+<text x="420.0" y="50.0" class="t c" dominant-baseline="central" >Pierre</text>
+<rect x="412" y="89" width="16" height="18" style="fill: light-dark(#ffffff, #000000);"/>
+<text x="420.0" y="98.0" class="t c" dominant-baseline="central" >2</text>
+<circle cx="50" cy="160" r="36" style="fill: url(#p0); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<rect x="27.5" y="150" width="45.0" height="20" style="fill: light-dark(#ffffff, #000000);"/>
+<text x="50.0" y="160.0" class="t c" dominant-baseline="central" >Elise</text>
+<rect x="42" y="199" width="16" height="18" style="fill: light-dark(#ffffff, #000000);"/>
+<text x="50.0" y="208.0" class="t c" dominant-baseline="central" >0</text>
+<circle cx="590" cy="160" r="36" style="fill: url(#p3); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<rect x="560.5" y="150" width="59.0" height="20" style="fill: light-dark(#ffffff, #000000);"/>
+<text x="590.0" y="160.0" class="t c" dominant-baseline="central" >Raphael</text>
+<rect x="582" y="199" width="16" height="18" style="fill: light-dark(#ffffff, #000000);"/>
+<text x="590.0" y="208.0" class="t c" dominant-baseline="central" >3</text>
+<circle cx="240" cy="270" r="36" style="fill: url(#p5); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<rect x="210.5" y="260" width="59.0" height="20" style="fill: light-dark(#ffffff, #000000);"/>
+<text x="240.0" y="270.0" class="t c" dominant-baseline="central" >Virgile</text>
+<rect x="232" y="309" width="16" height="18" style="fill: light-dark(#ffffff, #000000);"/>
+<text x="240.0" y="318.0" class="t c" dominant-baseline="central" >5</text>
+<circle cx="430" cy="270" r="36" style="fill: url(#p4); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<rect x="400.5" y="260" width="59.0" height="20" style="fill: light-dark(#ffffff, #000000);"/>
+<text x="430.0" y="270.0" class="t c" dominant-baseline="central" >Sixtine</text>
+<rect x="422" y="309" width="16" height="18" style="fill: light-dark(#ffffff, #000000);"/>
+<text x="430.0" y="318.0" class="t c" dominant-baseline="central" >4</text>
+</svg>

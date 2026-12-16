@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="470" height="272" viewBox="0 0 470 272" style="background: transparent; color-scheme: light dark;">
+<style>
+.t { font-family: Inter, Helvetica, Arial, sans-serif; font-size: 13px; fill: light-dark(#000000, #ffffff); }
+.m { font-family: 'Fira Code', Menlo, Consolas, monospace; font-size: 12px; fill: light-dark(#000000, #ffffff); }
+.s { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; }
+.d { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; stroke-dasharray: 4 3; }
+.f { fill: light-dark(#000000, #ffffff); }
+.g { fill: light-dark(#d9d9d9, #444444); }
+.b { font-weight: 700; }
+.i { font-style: italic; }
+.c { text-anchor: middle; }
+.r { text-anchor: end; }
+</style>
+<defs><marker id="fl" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="6" refX="0" refY="3.0" orient="auto"><path d="M0,0 L11,3.0 L0,6 Z" style="fill: light-dark(#000000, #ffffff);"/></marker><marker id="flr" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="6" refX="11" refY="3.0" orient="auto"><path d="M11,0 L0,3.0 L11,6 Z" style="fill: light-dark(#000000, #ffffff);"/></marker></defs>
+<rect x="5.0" y="5.0" width="100.0" height="138.0" rx="0" class="s"/>
+<line x1="5.0" y1="35.0" x2="105.0" y2="35.0" class="s"/>
+<text x="55.0" y="20.0" class="m b c" dominant-baseline="central" >spectacle</text>
+<text x="17.0" y="50.0" class="m" dominant-baseline="central" text-decoration="underline">id</text>
+<text x="17.0" y="70.0" class="m" dominant-baseline="central" >jour</text>
+<text x="17.0" y="90.0" class="m" dominant-baseline="central" >lieu</text>
+<text x="17.0" y="110.0" class="m" dominant-baseline="central" >codep</text>
+<text x="17.0" y="130.0" class="m" dominant-baseline="central" >titre</text>
+<rect x="250.0" y="15.0" width="150.0" height="98.0" rx="0" class="s"/>
+<line x1="250.0" y1="45.0" x2="400.0" y2="45.0" class="s"/>
+<text x="325.0" y="30.0" class="m b c" dominant-baseline="central" >participe</text>
+<text x="262.0" y="60.0" class="m" dominant-baseline="central" text-decoration="underline">#idpersonne</text>
+<text x="262.0" y="80.0" class="m" dominant-baseline="central" text-decoration="underline">#idspectacle</text>
+<text x="262.0" y="100.0" class="m" dominant-baseline="central" text-decoration="underline">#idchoregraphie</text>
+<rect x="5.0" y="150.0" width="100.0" height="118.0" rx="0" class="s"/>
+<line x1="5.0" y1="180.0" x2="105.0" y2="180.0" class="s"/>
+<text x="55.0" y="165.0" class="m b c" dominant-baseline="central" >personne</text>
+<text x="17.0" y="195.0" class="m" dominant-baseline="central" text-decoration="underline">id</text>
+<text x="17.0" y="215.0" class="m" dominant-baseline="central" >nom</text>
+<text x="17.0" y="235.0" class="m" dominant-baseline="central" >adresse</text>
+<text x="17.0" y="255.0" class="m" dominant-baseline="central" >codep</text>
+<rect x="260.0" y="150.0" width="130.0" height="98.0" rx="0" class="s"/>
+<line x1="260.0" y1="180.0" x2="390.0" y2="180.0" class="s"/>
+<text x="325.0" y="165.0" class="m b c" dominant-baseline="central" >choregraphie</text>
+<text x="272.0" y="195.0" class="m" dominant-baseline="central" text-decoration="underline">nomchore</text>
+<text x="272.0" y="215.0" class="m" dominant-baseline="central" >annee</text>
+<text x="272.0" y="235.0" class="m" dominant-baseline="central" >#choregraphe</text>
+<path d="M250,80 C200,80 155,50 116,50" class="s" marker-end="url(#fl)"/>
+<path d="M250,60 C180,60 165,195 116,195" class="s" marker-end="url(#fl)"/>
+<path d="M400,100 C460,100 450,195 401,195" class="s" marker-end="url(#fl)"/>
+<path d="M260,235 C200,235 175,195 116,195" class="s" marker-end="url(#fl)"/>
+</svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="345" viewBox="0 0 560 345" style="background: transparent; color-scheme: light dark;">
+<style>
+.t { font-family: Inter, Helvetica, Arial, sans-serif; font-size: 13px; fill: light-dark(#000000, #ffffff); }
+.m { font-family: 'Fira Code', Menlo, Consolas, monospace; font-size: 12px; fill: light-dark(#000000, #ffffff); }
+.s { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; }
+.d { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; stroke-dasharray: 4 3; }
+.f { fill: light-dark(#000000, #ffffff); }
+.g { fill: light-dark(#d9d9d9, #444444); }
+.b { font-weight: 700; }
+.i { font-style: italic; }
+.c { text-anchor: middle; }
+.r { text-anchor: end; }
+</style>
+<defs><marker id="fl" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="6" refX="0" refY="3.0" orient="auto"><path d="M0,0 L11,3.0 L0,6 Z" style="fill: light-dark(#000000, #ffffff);"/></marker><marker id="flr" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="6" refX="11" refY="3.0" orient="auto"><path d="M11,0 L0,3.0 L11,6 Z" style="fill: light-dark(#000000, #ffffff);"/></marker></defs>
+<rect x="60.0" y="10.0" width="150.0" height="138.0" rx="0" class="s"/>
+<line x1="60.0" y1="40.0" x2="210.0" y2="40.0" class="s"/>
+<text x="135.0" y="25.0" class="m b c" dominant-baseline="central" >jeu</text>
+<text x="72.0" y="55.0" class="m" dominant-baseline="central" text-decoration="underline">nomJeu</text>
+<text x="72.0" y="75.0" class="m" dominant-baseline="central" >editeur</text>
+<text x="72.0" y="95.0" class="m" dominant-baseline="central" >anneeSortie</text>
+<text x="72.0" y="115.0" class="m" dominant-baseline="central" >ageMinimum</text>
+<text x="72.0" y="135.0" class="m" dominant-baseline="central" >categorie</text>
+<rect x="330.0" y="10.0" width="150.0" height="118.0" rx="0" class="s"/>
+<line x1="330.0" y1="40.0" x2="480.0" y2="40.0" class="s"/>
+<text x="405.0" y="25.0" class="m b c" dominant-baseline="central" >avis</text>
+<text x="342.0" y="55.0" class="m" dominant-baseline="central" text-decoration="underline">idAvis</text>
+<text x="342.0" y="75.0" class="m" dominant-baseline="central" >#nomJeu</text>
+<text x="342.0" y="95.0" class="m" dominant-baseline="central" >#idAdherent</text>
+<text x="342.0" y="115.0" class="m" dominant-baseline="central" >commentaire</text>
+<rect x="60.0" y="190.0" width="150.0" height="138.0" rx="0" class="s"/>
+<line x1="60.0" y1="220.0" x2="210.0" y2="220.0" class="s"/>
+<text x="135.0" y="205.0" class="m b c" dominant-baseline="central" >emprunt</text>
+<text x="72.0" y="235.0" class="m" dominant-baseline="central" text-decoration="underline">idEmprunt</text>
+<text x="72.0" y="255.0" class="m" dominant-baseline="central" >#nomJeu</text>
+<text x="72.0" y="275.0" class="m" dominant-baseline="central" >#idAdherent</text>
+<text x="72.0" y="295.0" class="m" dominant-baseline="central" >dateEmprunt</text>
+<text x="72.0" y="315.0" class="m" dominant-baseline="central" >dateRendu</text>
+<rect x="330.0" y="190.0" width="150.0" height="138.0" rx="0" class="s"/>
+<line x1="330.0" y1="220.0" x2="480.0" y2="220.0" class="s"/>
+<text x="405.0" y="205.0" class="m b c" dominant-baseline="central" >adherent</text>
+<text x="342.0" y="235.0" class="m" dominant-baseline="central" text-decoration="underline">idAdherent</text>
+<text x="342.0" y="255.0" class="m" dominant-baseline="central" >nom</text>
+<text x="342.0" y="275.0" class="m" dominant-baseline="central" >prenom</text>
+<text x="342.0" y="295.0" class="m" dominant-baseline="central" >dateNaissance</text>
+<text x="342.0" y="315.0" class="m" dominant-baseline="central" >adresse</text>
+<path d="M330,75 C280,75 260,55 221,55" class="s" marker-end="url(#fl)"/>
+<path d="M330,95 C260,95 260,235 319,235" class="s" marker-end="url(#fl)"/>
+<path d="M60,255 C5,255 5,55 49,55" class="s" marker-end="url(#fl)"/>
+<path d="M210,275 C250,275 290,235 319,235" class="s" marker-end="url(#fl)"/>
+</svg>

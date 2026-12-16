@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="190" viewBox="0 0 600 190" style="background: transparent; color-scheme: light dark;">
+<style>
+.t { font-family: Inter, Helvetica, Arial, sans-serif; font-size: 13px; fill: light-dark(#000000, #ffffff); }
+.m { font-family: 'Fira Code', Menlo, Consolas, monospace; font-size: 12px; fill: light-dark(#000000, #ffffff); }
+.s { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; }
+.d { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; stroke-dasharray: 4 3; }
+.f { fill: light-dark(#000000, #ffffff); }
+.g { fill: light-dark(#d9d9d9, #444444); }
+.b { font-weight: 700; }
+.i { font-style: italic; }
+.c { text-anchor: middle; }
+.r { text-anchor: end; }
+</style>
+<defs><marker id="fl" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="6" refX="0" refY="3.0" orient="auto"><path d="M0,0 L11,3.0 L0,6 Z" style="fill: light-dark(#000000, #ffffff);"/></marker><marker id="flr" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="6" refX="11" refY="3.0" orient="auto"><path d="M11,0 L0,3.0 L11,6 Z" style="fill: light-dark(#000000, #ffffff);"/></marker></defs>
+<circle cx="60" cy="68" r="16" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<path d="M44,64 C26,50 20,80 30,90" class="s"/>
+<line x1="60.0" y1="84.0" x2="60.0" y2="190.0" class="s"/>
+<path d="M60,120 L72,160 L100,160" class="s"/>
+<rect x="100.0" y="149.0" width="22.0" height="22.0" rx="0" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<circle cx="111.0" cy="160.0" r="6" style="fill: light-dark(#d9d9d9, #444444); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<rect x="100.0" y="127.0" width="22.0" height="22.0" rx="0" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<rect x="100.0" y="105.0" width="22.0" height="22.0" rx="0" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<rect x="100.0" y="83.0" width="22.0" height="22.0" rx="0" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<circle cx="111.0" cy="94.0" r="6" style="fill: light-dark(#d9d9d9, #444444); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<rect x="100.0" y="61.0" width="22.0" height="22.0" rx="0" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<circle cx="111.0" cy="72.0" r="6" style="fill: light-dark(#d9d9d9, #444444); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<rect x="100.0" y="39.0" width="22.0" height="22.0" rx="0" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<circle cx="255" cy="68" r="16" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<path d="M239,64 C221,50 215,80 225,90" class="s"/>
+<line x1="255.0" y1="84.0" x2="255.0" y2="190.0" class="s"/>
+<path d="M255,120 L267,160 L295,160" class="s"/>
+<rect x="295.0" y="149.0" width="22.0" height="22.0" rx="0" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<rect x="295.0" y="127.0" width="22.0" height="22.0" rx="0" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<rect x="295.0" y="105.0" width="22.0" height="22.0" rx="0" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<circle cx="306.0" cy="116.0" r="6" style="fill: light-dark(#d9d9d9, #444444); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<rect x="295.0" y="83.0" width="22.0" height="22.0" rx="0" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<circle cx="306.0" cy="94.0" r="6" style="fill: light-dark(#d9d9d9, #444444); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<rect x="295.0" y="61.0" width="22.0" height="22.0" rx="0" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<circle cx="306.0" cy="72.0" r="6" style="fill: light-dark(#d9d9d9, #444444); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<rect x="295.0" y="39.0" width="22.0" height="22.0" rx="0" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<path d="M317,160 C357,160 357,116 330,116" class="s" marker-end="url(#fl)"/>
+<circle cx="450" cy="68" r="16" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<path d="M434,64 C416,50 410,80 420,90" class="s"/>
+<line x1="450.0" y1="84.0" x2="450.0" y2="190.0" class="s"/>
+<path d="M450,120 L462,160 L490,160" class="s"/>
+<rect x="490.0" y="149.0" width="22.0" height="22.0" rx="0" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<rect x="490.0" y="127.0" width="22.0" height="22.0" rx="0" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<circle cx="501.0" cy="138.0" r="6" style="fill: light-dark(#d9d9d9, #444444); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<rect x="490.0" y="105.0" width="22.0" height="22.0" rx="0" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<circle cx="501.0" cy="116.0" r="6" style="fill: light-dark(#d9d9d9, #444444); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<rect x="490.0" y="83.0" width="22.0" height="22.0" rx="0" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<circle cx="501.0" cy="94.0" r="6" style="fill: light-dark(#d9d9d9, #444444); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<rect x="490.0" y="61.0" width="22.0" height="22.0" rx="0" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<rect x="490.0" y="39.0" width="22.0" height="22.0" rx="0" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<line x1="526.0" y1="64.0" x2="526.0" y2="69.0" class="s" marker-end="url(#fl)"/>
+<line x1="526.0" y1="86.0" x2="526.0" y2="91.0" class="s" marker-end="url(#fl)"/>
+<line x1="526.0" y1="108.0" x2="526.0" y2="113.0" class="s" marker-end="url(#fl)"/>
+</svg>

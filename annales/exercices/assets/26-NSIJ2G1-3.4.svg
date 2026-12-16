@@ -1,0 +1,274 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="345" viewBox="0 0 820 345" style="background: transparent; color-scheme: light dark;">
+<style>
+.t { font-family: Inter, Helvetica, Arial, sans-serif; font-size: 13px; fill: light-dark(#000000, #ffffff); }
+.m { font-family: 'Fira Code', Menlo, Consolas, monospace; font-size: 12px; fill: light-dark(#000000, #ffffff); }
+.s { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; }
+.d { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; stroke-dasharray: 4 3; }
+.f { fill: light-dark(#000000, #ffffff); }
+.g { fill: light-dark(#d9d9d9, #444444); }
+.b { font-weight: 700; }
+.i { font-style: italic; }
+.c { text-anchor: middle; }
+.r { text-anchor: end; }
+</style>
+<text x="100.0" y="10.0" class="t c" dominant-baseline="central" >État initial</text>
+<rect x="5.0" y="22.0" width="38.0" height="24.0" rx="0" class="s"/>
+<text x="24.0" y="34.0" class="m c" dominant-baseline="central" style="font-size: 11px;">None</text>
+<text x="24.0" y="56.0" class="t c" dominant-baseline="central" >0</text>
+<rect x="43.0" y="22.0" width="38.0" height="24.0" rx="0" class="s"/>
+<text x="62.0" y="34.0" class="m c" dominant-baseline="central" style="font-size: 11px;">None</text>
+<text x="62.0" y="56.0" class="t c" dominant-baseline="central" >1</text>
+<rect x="81.0" y="22.0" width="38.0" height="24.0" rx="0" class="s"/>
+<text x="100.0" y="34.0" class="m c" dominant-baseline="central" style="font-size: 11px;">None</text>
+<text x="100.0" y="56.0" class="t c" dominant-baseline="central" >2</text>
+<rect x="119.0" y="22.0" width="38.0" height="24.0" rx="0" class="s"/>
+<text x="138.0" y="34.0" class="m c" dominant-baseline="central" style="font-size: 11px;">None</text>
+<text x="138.0" y="56.0" class="t c" dominant-baseline="central" >3</text>
+<rect x="157.0" y="22.0" width="38.0" height="24.0" rx="0" class="s"/>
+<text x="176.0" y="34.0" class="m c" dominant-baseline="central" style="font-size: 11px;">None</text>
+<text x="176.0" y="56.0" class="t c" dominant-baseline="central" >4</text>
+<line x1="24.0" y1="80" x2="24.0" y2="73" style="stroke: light-dark(#1f5fbf, #7fb0ff); stroke-width: 1.2;"/>
+<path d="M21.0,74 L24.0,66 L27.0,74 Z" style="fill: light-dark(#1f5fbf, #7fb0ff);"/>
+<text x="24.0" y="88" class="t c" dominant-baseline="central" style="fill: light-dark(#1f5fbf, #7fb0ff); font-size: 12px;">debut</text>
+<text x="24.0" y="102" class="t c" dominant-baseline="central" style="fill: light-dark(#c0392b, #ff8a7a); font-size: 12px;">fin</text>
+<text x="305.0" y="10.0" class="t c" dominant-baseline="central" >Ajout de l’élément 1</text>
+<rect x="210.0" y="22.0" width="38.0" height="24.0" rx="0" class="s"/>
+<text x="229.0" y="34.0" class="m c" dominant-baseline="central" style="font-size: 12px;">1</text>
+<text x="229.0" y="56.0" class="t c" dominant-baseline="central" >0</text>
+<rect x="248.0" y="22.0" width="38.0" height="24.0" rx="0" class="s"/>
+<text x="267.0" y="34.0" class="m c" dominant-baseline="central" style="font-size: 11px;">None</text>
+<text x="267.0" y="56.0" class="t c" dominant-baseline="central" >1</text>
+<rect x="286.0" y="22.0" width="38.0" height="24.0" rx="0" class="s"/>
+<text x="305.0" y="34.0" class="m c" dominant-baseline="central" style="font-size: 11px;">None</text>
+<text x="305.0" y="56.0" class="t c" dominant-baseline="central" >2</text>
+<rect x="324.0" y="22.0" width="38.0" height="24.0" rx="0" class="s"/>
+<text x="343.0" y="34.0" class="m c" dominant-baseline="central" style="font-size: 11px;">None</text>
+<text x="343.0" y="56.0" class="t c" dominant-baseline="central" >3</text>
+<rect x="362.0" y="22.0" width="38.0" height="24.0" rx="0" class="s"/>
+<text x="381.0" y="34.0" class="m c" dominant-baseline="central" style="font-size: 11px;">None</text>
+<text x="381.0" y="56.0" class="t c" dominant-baseline="central" >4</text>
+<line x1="229.0" y1="80" x2="229.0" y2="73" style="stroke: light-dark(#1f5fbf, #7fb0ff); stroke-width: 1.2;"/>
+<path d="M226.0,74 L229.0,66 L232.0,74 Z" style="fill: light-dark(#1f5fbf, #7fb0ff);"/>
+<text x="229.0" y="88" class="t c" dominant-baseline="central" style="fill: light-dark(#1f5fbf, #7fb0ff); font-size: 12px;">debut</text>
+<line x1="267.0" y1="94" x2="267.0" y2="73" style="stroke: light-dark(#c0392b, #ff8a7a); stroke-width: 1.2;"/>
+<path d="M264.0,74 L267.0,66 L270.0,74 Z" style="fill: light-dark(#c0392b, #ff8a7a);"/>
+<text x="267.0" y="102" class="t c" dominant-baseline="central" style="fill: light-dark(#c0392b, #ff8a7a); font-size: 12px;">fin</text>
+<text x="510.0" y="10.0" class="t c" dominant-baseline="central" >Ajout de l’élément 2</text>
+<rect x="415.0" y="22.0" width="38.0" height="24.0" rx="0" class="s"/>
+<text x="434.0" y="34.0" class="m c" dominant-baseline="central" style="font-size: 12px;">1</text>
+<text x="434.0" y="56.0" class="t c" dominant-baseline="central" >0</text>
+<rect x="453.0" y="22.0" width="38.0" height="24.0" rx="0" class="s"/>
+<text x="472.0" y="34.0" class="m c" dominant-baseline="central" style="font-size: 12px;">2</text>
+<text x="472.0" y="56.0" class="t c" dominant-baseline="central" >1</text>
+<rect x="491.0" y="22.0" width="38.0" height="24.0" rx="0" class="s"/>
+<text x="510.0" y="34.0" class="m c" dominant-baseline="central" style="font-size: 11px;">None</text>
+<text x="510.0" y="56.0" class="t c" dominant-baseline="central" >2</text>
+<rect x="529.0" y="22.0" width="38.0" height="24.0" rx="0" class="s"/>
+<text x="548.0" y="34.0" class="m c" dominant-baseline="central" style="font-size: 11px;">None</text>
+<text x="548.0" y="56.0" class="t c" dominant-baseline="central" >3</text>
+<rect x="567.0" y="22.0" width="38.0" height="24.0" rx="0" class="s"/>
+<text x="586.0" y="34.0" class="m c" dominant-baseline="central" style="font-size: 11px;">None</text>
+<text x="586.0" y="56.0" class="t c" dominant-baseline="central" >4</text>
+<line x1="434.0" y1="80" x2="434.0" y2="73" style="stroke: light-dark(#1f5fbf, #7fb0ff); stroke-width: 1.2;"/>
+<path d="M431.0,74 L434.0,66 L437.0,74 Z" style="fill: light-dark(#1f5fbf, #7fb0ff);"/>
+<text x="434.0" y="88" class="t c" dominant-baseline="central" style="fill: light-dark(#1f5fbf, #7fb0ff); font-size: 12px;">debut</text>
+<line x1="510.0" y1="94" x2="510.0" y2="73" style="stroke: light-dark(#c0392b, #ff8a7a); stroke-width: 1.2;"/>
+<path d="M507.0,74 L510.0,66 L513.0,74 Z" style="fill: light-dark(#c0392b, #ff8a7a);"/>
+<text x="510.0" y="102" class="t c" dominant-baseline="central" style="fill: light-dark(#c0392b, #ff8a7a); font-size: 12px;">fin</text>
+<text x="715.0" y="10.0" class="t c" dominant-baseline="central" >Ajout de l’élément 3</text>
+<rect x="620.0" y="22.0" width="38.0" height="24.0" rx="0" class="s"/>
+<text x="639.0" y="34.0" class="m c" dominant-baseline="central" style="font-size: 12px;">1</text>
+<text x="639.0" y="56.0" class="t c" dominant-baseline="central" >0</text>
+<rect x="658.0" y="22.0" width="38.0" height="24.0" rx="0" class="s"/>
+<text x="677.0" y="34.0" class="m c" dominant-baseline="central" style="font-size: 12px;">2</text>
+<text x="677.0" y="56.0" class="t c" dominant-baseline="central" >1</text>
+<rect x="696.0" y="22.0" width="38.0" height="24.0" rx="0" class="s"/>
+<text x="715.0" y="34.0" class="m c" dominant-baseline="central" style="font-size: 12px;">3</text>
+<text x="715.0" y="56.0" class="t c" dominant-baseline="central" >2</text>
+<rect x="734.0" y="22.0" width="38.0" height="24.0" rx="0" class="s"/>
+<text x="753.0" y="34.0" class="m c" dominant-baseline="central" style="font-size: 11px;">None</text>
+<text x="753.0" y="56.0" class="t c" dominant-baseline="central" >3</text>
+<rect x="772.0" y="22.0" width="38.0" height="24.0" rx="0" class="s"/>
+<text x="791.0" y="34.0" class="m c" dominant-baseline="central" style="font-size: 11px;">None</text>
+<text x="791.0" y="56.0" class="t c" dominant-baseline="central" >4</text>
+<line x1="639.0" y1="80" x2="639.0" y2="73" style="stroke: light-dark(#1f5fbf, #7fb0ff); stroke-width: 1.2;"/>
+<path d="M636.0,74 L639.0,66 L642.0,74 Z" style="fill: light-dark(#1f5fbf, #7fb0ff);"/>
+<text x="639.0" y="88" class="t c" dominant-baseline="central" style="fill: light-dark(#1f5fbf, #7fb0ff); font-size: 12px;">debut</text>
+<line x1="753.0" y1="94" x2="753.0" y2="73" style="stroke: light-dark(#c0392b, #ff8a7a); stroke-width: 1.2;"/>
+<path d="M750.0,74 L753.0,66 L756.0,74 Z" style="fill: light-dark(#c0392b, #ff8a7a);"/>
+<text x="753.0" y="102" class="t c" dominant-baseline="central" style="fill: light-dark(#c0392b, #ff8a7a); font-size: 12px;">fin</text>
+<text x="100.0" y="125.0" class="t c" dominant-baseline="central" >Retrait (qui renvoie 1)</text>
+<rect x="5.0" y="137.0" width="38.0" height="24.0" rx="0" class="s"/>
+<text x="24.0" y="149.0" class="m c" dominant-baseline="central" style="font-size: 12px;">1</text>
+<text x="24.0" y="171.0" class="t c" dominant-baseline="central" >0</text>
+<rect x="43.0" y="137.0" width="38.0" height="24.0" rx="0" class="s"/>
+<text x="62.0" y="149.0" class="m c" dominant-baseline="central" style="font-size: 12px;">2</text>
+<text x="62.0" y="171.0" class="t c" dominant-baseline="central" >1</text>
+<rect x="81.0" y="137.0" width="38.0" height="24.0" rx="0" class="s"/>
+<text x="100.0" y="149.0" class="m c" dominant-baseline="central" style="font-size: 12px;">3</text>
+<text x="100.0" y="171.0" class="t c" dominant-baseline="central" >2</text>
+<rect x="119.0" y="137.0" width="38.0" height="24.0" rx="0" class="s"/>
+<text x="138.0" y="149.0" class="m c" dominant-baseline="central" style="font-size: 11px;">None</text>
+<text x="138.0" y="171.0" class="t c" dominant-baseline="central" >3</text>
+<rect x="157.0" y="137.0" width="38.0" height="24.0" rx="0" class="s"/>
+<text x="176.0" y="149.0" class="m c" dominant-baseline="central" style="font-size: 11px;">None</text>
+<text x="176.0" y="171.0" class="t c" dominant-baseline="central" >4</text>
+<line x1="62.0" y1="195" x2="62.0" y2="188" style="stroke: light-dark(#1f5fbf, #7fb0ff); stroke-width: 1.2;"/>
+<path d="M59.0,189 L62.0,181 L65.0,189 Z" style="fill: light-dark(#1f5fbf, #7fb0ff);"/>
+<text x="62.0" y="203" class="t c" dominant-baseline="central" style="fill: light-dark(#1f5fbf, #7fb0ff); font-size: 12px;">debut</text>
+<line x1="138.0" y1="209" x2="138.0" y2="188" style="stroke: light-dark(#c0392b, #ff8a7a); stroke-width: 1.2;"/>
+<path d="M135.0,189 L138.0,181 L141.0,189 Z" style="fill: light-dark(#c0392b, #ff8a7a);"/>
+<text x="138.0" y="217" class="t c" dominant-baseline="central" style="fill: light-dark(#c0392b, #ff8a7a); font-size: 12px;">fin</text>
+<text x="305.0" y="125.0" class="t c" dominant-baseline="central" >Retrait (qui renvoie 2)</text>
+<rect x="210.0" y="137.0" width="38.0" height="24.0" rx="0" class="s"/>
+<text x="229.0" y="149.0" class="m c" dominant-baseline="central" style="font-size: 12px;">1</text>
+<text x="229.0" y="171.0" class="t c" dominant-baseline="central" >0</text>
+<rect x="248.0" y="137.0" width="38.0" height="24.0" rx="0" class="s"/>
+<text x="267.0" y="149.0" class="m c" dominant-baseline="central" style="font-size: 12px;">2</text>
+<text x="267.0" y="171.0" class="t c" dominant-baseline="central" >1</text>
+<rect x="286.0" y="137.0" width="38.0" height="24.0" rx="0" class="s"/>
+<text x="305.0" y="149.0" class="m c" dominant-baseline="central" style="font-size: 12px;">3</text>
+<text x="305.0" y="171.0" class="t c" dominant-baseline="central" >2</text>
+<rect x="324.0" y="137.0" width="38.0" height="24.0" rx="0" class="s"/>
+<text x="343.0" y="149.0" class="m c" dominant-baseline="central" style="font-size: 11px;">None</text>
+<text x="343.0" y="171.0" class="t c" dominant-baseline="central" >3</text>
+<rect x="362.0" y="137.0" width="38.0" height="24.0" rx="0" class="s"/>
+<text x="381.0" y="149.0" class="m c" dominant-baseline="central" style="font-size: 11px;">None</text>
+<text x="381.0" y="171.0" class="t c" dominant-baseline="central" >4</text>
+<line x1="305.0" y1="195" x2="305.0" y2="188" style="stroke: light-dark(#1f5fbf, #7fb0ff); stroke-width: 1.2;"/>
+<path d="M302.0,189 L305.0,181 L308.0,189 Z" style="fill: light-dark(#1f5fbf, #7fb0ff);"/>
+<text x="305.0" y="203" class="t c" dominant-baseline="central" style="fill: light-dark(#1f5fbf, #7fb0ff); font-size: 12px;">debut</text>
+<line x1="343.0" y1="209" x2="343.0" y2="188" style="stroke: light-dark(#c0392b, #ff8a7a); stroke-width: 1.2;"/>
+<path d="M340.0,189 L343.0,181 L346.0,189 Z" style="fill: light-dark(#c0392b, #ff8a7a);"/>
+<text x="343.0" y="217" class="t c" dominant-baseline="central" style="fill: light-dark(#c0392b, #ff8a7a); font-size: 12px;">fin</text>
+<text x="510.0" y="125.0" class="t c" dominant-baseline="central" >Retrait (qui renvoie 3)</text>
+<rect x="415.0" y="137.0" width="38.0" height="24.0" rx="0" class="s"/>
+<text x="434.0" y="149.0" class="m c" dominant-baseline="central" style="font-size: 12px;">1</text>
+<text x="434.0" y="171.0" class="t c" dominant-baseline="central" >0</text>
+<rect x="453.0" y="137.0" width="38.0" height="24.0" rx="0" class="s"/>
+<text x="472.0" y="149.0" class="m c" dominant-baseline="central" style="font-size: 12px;">2</text>
+<text x="472.0" y="171.0" class="t c" dominant-baseline="central" >1</text>
+<rect x="491.0" y="137.0" width="38.0" height="24.0" rx="0" class="s"/>
+<text x="510.0" y="149.0" class="m c" dominant-baseline="central" style="font-size: 12px;">3</text>
+<text x="510.0" y="171.0" class="t c" dominant-baseline="central" >2</text>
+<rect x="529.0" y="137.0" width="38.0" height="24.0" rx="0" class="s"/>
+<text x="548.0" y="149.0" class="m c" dominant-baseline="central" style="font-size: 11px;">None</text>
+<text x="548.0" y="171.0" class="t c" dominant-baseline="central" >3</text>
+<rect x="567.0" y="137.0" width="38.0" height="24.0" rx="0" class="s"/>
+<text x="586.0" y="149.0" class="m c" dominant-baseline="central" style="font-size: 11px;">None</text>
+<text x="586.0" y="171.0" class="t c" dominant-baseline="central" >4</text>
+<line x1="548.0" y1="195" x2="548.0" y2="188" style="stroke: light-dark(#1f5fbf, #7fb0ff); stroke-width: 1.2;"/>
+<path d="M545.0,189 L548.0,181 L551.0,189 Z" style="fill: light-dark(#1f5fbf, #7fb0ff);"/>
+<text x="548.0" y="203" class="t c" dominant-baseline="central" style="fill: light-dark(#1f5fbf, #7fb0ff); font-size: 12px;">debut</text>
+<text x="548.0" y="217" class="t c" dominant-baseline="central" style="fill: light-dark(#c0392b, #ff8a7a); font-size: 12px;">fin</text>
+<text x="715.0" y="125.0" class="t c" dominant-baseline="central" >Ajout de l’élément 4</text>
+<rect x="620.0" y="137.0" width="38.0" height="24.0" rx="0" class="s"/>
+<text x="639.0" y="149.0" class="m c" dominant-baseline="central" style="font-size: 12px;">1</text>
+<text x="639.0" y="171.0" class="t c" dominant-baseline="central" >0</text>
+<rect x="658.0" y="137.0" width="38.0" height="24.0" rx="0" class="s"/>
+<text x="677.0" y="149.0" class="m c" dominant-baseline="central" style="font-size: 12px;">2</text>
+<text x="677.0" y="171.0" class="t c" dominant-baseline="central" >1</text>
+<rect x="696.0" y="137.0" width="38.0" height="24.0" rx="0" class="s"/>
+<text x="715.0" y="149.0" class="m c" dominant-baseline="central" style="font-size: 12px;">3</text>
+<text x="715.0" y="171.0" class="t c" dominant-baseline="central" >2</text>
+<rect x="734.0" y="137.0" width="38.0" height="24.0" rx="0" class="s"/>
+<text x="753.0" y="149.0" class="m c" dominant-baseline="central" style="font-size: 12px;">4</text>
+<text x="753.0" y="171.0" class="t c" dominant-baseline="central" >3</text>
+<rect x="772.0" y="137.0" width="38.0" height="24.0" rx="0" class="s"/>
+<text x="791.0" y="149.0" class="m c" dominant-baseline="central" style="font-size: 11px;">None</text>
+<text x="791.0" y="171.0" class="t c" dominant-baseline="central" >4</text>
+<line x1="753.0" y1="195" x2="753.0" y2="188" style="stroke: light-dark(#1f5fbf, #7fb0ff); stroke-width: 1.2;"/>
+<path d="M750.0,189 L753.0,181 L756.0,189 Z" style="fill: light-dark(#1f5fbf, #7fb0ff);"/>
+<text x="753.0" y="203" class="t c" dominant-baseline="central" style="fill: light-dark(#1f5fbf, #7fb0ff); font-size: 12px;">debut</text>
+<line x1="791.0" y1="209" x2="791.0" y2="188" style="stroke: light-dark(#c0392b, #ff8a7a); stroke-width: 1.2;"/>
+<path d="M788.0,189 L791.0,181 L794.0,189 Z" style="fill: light-dark(#c0392b, #ff8a7a);"/>
+<text x="791.0" y="217" class="t c" dominant-baseline="central" style="fill: light-dark(#c0392b, #ff8a7a); font-size: 12px;">fin</text>
+<text x="100.0" y="240.0" class="t c" dominant-baseline="central" >Ajout de l’élément 5</text>
+<rect x="5.0" y="252.0" width="38.0" height="24.0" rx="0" class="s"/>
+<text x="24.0" y="264.0" class="m c" dominant-baseline="central" style="font-size: 12px;">1</text>
+<text x="24.0" y="286.0" class="t c" dominant-baseline="central" >0</text>
+<rect x="43.0" y="252.0" width="38.0" height="24.0" rx="0" class="s"/>
+<text x="62.0" y="264.0" class="m c" dominant-baseline="central" style="font-size: 12px;">2</text>
+<text x="62.0" y="286.0" class="t c" dominant-baseline="central" >1</text>
+<rect x="81.0" y="252.0" width="38.0" height="24.0" rx="0" class="s"/>
+<text x="100.0" y="264.0" class="m c" dominant-baseline="central" style="font-size: 12px;">3</text>
+<text x="100.0" y="286.0" class="t c" dominant-baseline="central" >2</text>
+<rect x="119.0" y="252.0" width="38.0" height="24.0" rx="0" class="s"/>
+<text x="138.0" y="264.0" class="m c" dominant-baseline="central" style="font-size: 12px;">4</text>
+<text x="138.0" y="286.0" class="t c" dominant-baseline="central" >3</text>
+<rect x="157.0" y="252.0" width="38.0" height="24.0" rx="0" class="s"/>
+<text x="176.0" y="264.0" class="m c" dominant-baseline="central" style="font-size: 12px;">5</text>
+<text x="176.0" y="286.0" class="t c" dominant-baseline="central" >4</text>
+<line x1="138.0" y1="310" x2="138.0" y2="303" style="stroke: light-dark(#1f5fbf, #7fb0ff); stroke-width: 1.2;"/>
+<path d="M135.0,304 L138.0,296 L141.0,304 Z" style="fill: light-dark(#1f5fbf, #7fb0ff);"/>
+<text x="138.0" y="318" class="t c" dominant-baseline="central" style="fill: light-dark(#1f5fbf, #7fb0ff); font-size: 12px;">debut</text>
+<line x1="24.0" y1="324" x2="24.0" y2="303" style="stroke: light-dark(#c0392b, #ff8a7a); stroke-width: 1.2;"/>
+<path d="M21.0,304 L24.0,296 L27.0,304 Z" style="fill: light-dark(#c0392b, #ff8a7a);"/>
+<text x="24.0" y="332" class="t c" dominant-baseline="central" style="fill: light-dark(#c0392b, #ff8a7a); font-size: 12px;">fin</text>
+<text x="305.0" y="240.0" class="t c" dominant-baseline="central" >Ajout de l’élément 6</text>
+<rect x="210.0" y="252.0" width="38.0" height="24.0" rx="0" class="s"/>
+<text x="229.0" y="264.0" class="m c" dominant-baseline="central" style="font-size: 12px;">6</text>
+<text x="229.0" y="286.0" class="t c" dominant-baseline="central" >0</text>
+<rect x="248.0" y="252.0" width="38.0" height="24.0" rx="0" class="s"/>
+<text x="267.0" y="264.0" class="m c" dominant-baseline="central" style="font-size: 12px;">2</text>
+<text x="267.0" y="286.0" class="t c" dominant-baseline="central" >1</text>
+<rect x="286.0" y="252.0" width="38.0" height="24.0" rx="0" class="s"/>
+<text x="305.0" y="264.0" class="m c" dominant-baseline="central" style="font-size: 12px;">3</text>
+<text x="305.0" y="286.0" class="t c" dominant-baseline="central" >2</text>
+<rect x="324.0" y="252.0" width="38.0" height="24.0" rx="0" class="s"/>
+<text x="343.0" y="264.0" class="m c" dominant-baseline="central" style="font-size: 12px;">4</text>
+<text x="343.0" y="286.0" class="t c" dominant-baseline="central" >3</text>
+<rect x="362.0" y="252.0" width="38.0" height="24.0" rx="0" class="s"/>
+<text x="381.0" y="264.0" class="m c" dominant-baseline="central" style="font-size: 12px;">5</text>
+<text x="381.0" y="286.0" class="t c" dominant-baseline="central" >4</text>
+<line x1="343.0" y1="310" x2="343.0" y2="303" style="stroke: light-dark(#1f5fbf, #7fb0ff); stroke-width: 1.2;"/>
+<path d="M340.0,304 L343.0,296 L346.0,304 Z" style="fill: light-dark(#1f5fbf, #7fb0ff);"/>
+<text x="343.0" y="318" class="t c" dominant-baseline="central" style="fill: light-dark(#1f5fbf, #7fb0ff); font-size: 12px;">debut</text>
+<line x1="267.0" y1="324" x2="267.0" y2="303" style="stroke: light-dark(#c0392b, #ff8a7a); stroke-width: 1.2;"/>
+<path d="M264.0,304 L267.0,296 L270.0,304 Z" style="fill: light-dark(#c0392b, #ff8a7a);"/>
+<text x="267.0" y="332" class="t c" dominant-baseline="central" style="fill: light-dark(#c0392b, #ff8a7a); font-size: 12px;">fin</text>
+<text x="510.0" y="240.0" class="t c" dominant-baseline="central" >Retrait (qui renvoie 4)</text>
+<rect x="415.0" y="252.0" width="38.0" height="24.0" rx="0" class="s"/>
+<text x="434.0" y="264.0" class="m c" dominant-baseline="central" style="font-size: 12px;">6</text>
+<text x="434.0" y="286.0" class="t c" dominant-baseline="central" >0</text>
+<rect x="453.0" y="252.0" width="38.0" height="24.0" rx="0" class="s"/>
+<text x="472.0" y="264.0" class="m c" dominant-baseline="central" style="font-size: 12px;">2</text>
+<text x="472.0" y="286.0" class="t c" dominant-baseline="central" >1</text>
+<rect x="491.0" y="252.0" width="38.0" height="24.0" rx="0" class="s"/>
+<text x="510.0" y="264.0" class="m c" dominant-baseline="central" style="font-size: 12px;">3</text>
+<text x="510.0" y="286.0" class="t c" dominant-baseline="central" >2</text>
+<rect x="529.0" y="252.0" width="38.0" height="24.0" rx="0" class="s"/>
+<text x="548.0" y="264.0" class="m c" dominant-baseline="central" style="font-size: 12px;">4</text>
+<text x="548.0" y="286.0" class="t c" dominant-baseline="central" >3</text>
+<rect x="567.0" y="252.0" width="38.0" height="24.0" rx="0" class="s"/>
+<text x="586.0" y="264.0" class="m c" dominant-baseline="central" style="font-size: 12px;">5</text>
+<text x="586.0" y="286.0" class="t c" dominant-baseline="central" >4</text>
+<line x1="586.0" y1="310" x2="586.0" y2="303" style="stroke: light-dark(#1f5fbf, #7fb0ff); stroke-width: 1.2;"/>
+<path d="M583.0,304 L586.0,296 L589.0,304 Z" style="fill: light-dark(#1f5fbf, #7fb0ff);"/>
+<text x="586.0" y="318" class="t c" dominant-baseline="central" style="fill: light-dark(#1f5fbf, #7fb0ff); font-size: 12px;">debut</text>
+<line x1="472.0" y1="324" x2="472.0" y2="303" style="stroke: light-dark(#c0392b, #ff8a7a); stroke-width: 1.2;"/>
+<path d="M469.0,304 L472.0,296 L475.0,304 Z" style="fill: light-dark(#c0392b, #ff8a7a);"/>
+<text x="472.0" y="332" class="t c" dominant-baseline="central" style="fill: light-dark(#c0392b, #ff8a7a); font-size: 12px;">fin</text>
+<text x="715.0" y="240.0" class="t c" dominant-baseline="central" >Retrait (qui renvoie 5)</text>
+<rect x="620.0" y="252.0" width="38.0" height="24.0" rx="0" class="s"/>
+<text x="639.0" y="264.0" class="m c" dominant-baseline="central" style="font-size: 12px;">6</text>
+<text x="639.0" y="286.0" class="t c" dominant-baseline="central" >0</text>
+<rect x="658.0" y="252.0" width="38.0" height="24.0" rx="0" class="s"/>
+<text x="677.0" y="264.0" class="m c" dominant-baseline="central" style="font-size: 12px;">2</text>
+<text x="677.0" y="286.0" class="t c" dominant-baseline="central" >1</text>
+<rect x="696.0" y="252.0" width="38.0" height="24.0" rx="0" class="s"/>
+<text x="715.0" y="264.0" class="m c" dominant-baseline="central" style="font-size: 12px;">3</text>
+<text x="715.0" y="286.0" class="t c" dominant-baseline="central" >2</text>
+<rect x="734.0" y="252.0" width="38.0" height="24.0" rx="0" class="s"/>
+<text x="753.0" y="264.0" class="m c" dominant-baseline="central" style="font-size: 12px;">4</text>
+<text x="753.0" y="286.0" class="t c" dominant-baseline="central" >3</text>
+<rect x="772.0" y="252.0" width="38.0" height="24.0" rx="0" class="s"/>
+<text x="791.0" y="264.0" class="m c" dominant-baseline="central" style="font-size: 12px;">5</text>
+<text x="791.0" y="286.0" class="t c" dominant-baseline="central" >4</text>
+<line x1="639.0" y1="310" x2="639.0" y2="303" style="stroke: light-dark(#1f5fbf, #7fb0ff); stroke-width: 1.2;"/>
+<path d="M636.0,304 L639.0,296 L642.0,304 Z" style="fill: light-dark(#1f5fbf, #7fb0ff);"/>
+<text x="639.0" y="318" class="t c" dominant-baseline="central" style="fill: light-dark(#1f5fbf, #7fb0ff); font-size: 12px;">debut</text>
+<line x1="677.0" y1="324" x2="677.0" y2="303" style="stroke: light-dark(#c0392b, #ff8a7a); stroke-width: 1.2;"/>
+<path d="M674.0,304 L677.0,296 L680.0,304 Z" style="fill: light-dark(#c0392b, #ff8a7a);"/>
+<text x="677.0" y="332" class="t c" dominant-baseline="central" style="fill: light-dark(#c0392b, #ff8a7a); font-size: 12px;">fin</text>
+</svg>

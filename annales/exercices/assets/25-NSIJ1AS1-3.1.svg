@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="230" viewBox="0 0 460 230" style="background: transparent; color-scheme: light dark;">
+<style>
+.t { font-family: Inter, Helvetica, Arial, sans-serif; font-size: 13px; fill: light-dark(#000000, #ffffff); }
+.m { font-family: 'Fira Code', Menlo, Consolas, monospace; font-size: 12px; fill: light-dark(#000000, #ffffff); }
+.s { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; }
+.d { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; stroke-dasharray: 4 3; }
+.f { fill: light-dark(#000000, #ffffff); }
+.g { fill: light-dark(#d9d9d9, #444444); }
+.b { font-weight: 700; }
+.i { font-style: italic; }
+.c { text-anchor: middle; }
+.r { text-anchor: end; }
+</style>
+<rect x="1.0" y="1.0" width="458.0" height="228.0" rx="0" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="20" y="32" class="t" style="font-family: Georgia, serif; font-size: 20px; font-weight: 700;">Échange un rosier bicolore "Léo Ferré"</text>
+<text x="20" y="66" class="t" style="font-family: Georgia, serif; font-size: 15px; font-weight: 700;">Proposition de troc</text>
+<text x="20" y="88" class="t" style="font-family: Georgia, serif; font-size: 11px;">Nom :</text>
+<text x="75" y="88" class="t" style="font-family: Georgia, serif; font-size: 11px; ">Abi</text>
+<text x="20" y="105" class="t" style="font-family: Georgia, serif; font-size: 11px;">Plante :</text>
+<text x="75" y="105" class="t" style="font-family: Georgia, serif; font-size: 11px; ">Rosier Léo Ferré</text>
+<text x="20" y="122" class="t" style="font-family: Georgia, serif; font-size: 11px;">Lien :</text>
+<text x="75" y="122" class="t" style="font-family: Georgia, serif; font-size: 11px; fill: light-dark(#1f5fbf, #7fb0ff); text-decoration: underline;">Photo du rosier</text>
+<text x="20" y="152" class="t" style="font-family: Georgia, serif; font-size: 15px; font-weight: 700;">En échange de</text>
+<text x="20" y="174" class="t" style="font-family: Georgia, serif; font-size: 11px;">Nom :</text>
+<text x="75" y="174" class="t" style="font-family: Georgia, serif; font-size: 11px;"></text>
+<text x="20" y="191" class="t" style="font-family: Georgia, serif; font-size: 11px;">Plante :</text>
+<text x="75" y="191" class="t" style="font-family: Georgia, serif; font-size: 11px;">Orchidée</text>
+<text x="20" y="208" class="t" style="font-family: Georgia, serif; font-size: 11px;">Lien :</text>
+<text x="75" y="208" class="t" style="font-family: Georgia, serif; font-size: 11px;"></text>
+</svg>

@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="520" viewBox="0 0 780 520" style="background: transparent; color-scheme: light dark;">
+<style>
+.t { font-family: Inter, Helvetica, Arial, sans-serif; font-size: 13px; fill: light-dark(#000000, #ffffff); }
+.m { font-family: 'Fira Code', Menlo, Consolas, monospace; font-size: 12px; fill: light-dark(#000000, #ffffff); }
+.s { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; }
+.d { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; stroke-dasharray: 4 3; }
+.f { fill: light-dark(#000000, #ffffff); }
+.g { fill: light-dark(#d9d9d9, #444444); }
+.b { font-weight: 700; }
+.i { font-style: italic; }
+.c { text-anchor: middle; }
+.r { text-anchor: end; }
+</style>
+<line x1="380.0" y1="130.0" x2="180.0" y2="240.0" class="s"/>
+<text x="275.2" y="176.2" class="m c" dominant-baseline="central" transform="rotate(-28.8 275.2 176.2)">50.50.50.8/30</text>
+<text x="359.5" y="155.0" class="m c" dominant-baseline="central" >G3</text>
+<text x="200.5" y="215.0" class="m c" dominant-baseline="central" >G3</text>
+<line x1="380.0" y1="130.0" x2="580.0" y2="240.0" class="s"/>
+<text x="484.8" y="176.2" class="m c" dominant-baseline="central" transform="rotate(28.8 484.8 176.2)">50.50.50.0/30</text>
+<text x="412.1" y="133.9" class="m c" dominant-baseline="central" >G1</text>
+<text x="559.5" y="215.0" class="m c" dominant-baseline="central" >G2</text>
+<line x1="380.0" y1="130.0" x2="380.0" y2="350.0" class="s"/>
+<text x="370.0" y="240.0" class="m c" dominant-baseline="central" transform="rotate(90.0 370.0 240.0)">50.50.50.4/30</text>
+<text x="392.0" y="160.0" class="m c" dominant-baseline="central" >G2</text>
+<text x="368.0" y="320.0" class="m c" dominant-baseline="central" >G0</text>
+<line x1="180.0" y1="240.0" x2="380.0" y2="350.0" class="s"/>
+<text x="284.8" y="286.2" class="m c" dominant-baseline="central" transform="rotate(28.8 284.8 286.2)">50.50.50.12/30</text>
+<text x="200.5" y="265.0" class="m c" dominant-baseline="central" >G2</text>
+<text x="347.9" y="346.1" class="m c" dominant-baseline="central" >G1</text>
+<line x1="180.0" y1="240.0" x2="180.0" y2="470.0" class="s"/>
+<text x="170.0" y="355.0" class="m c" dominant-baseline="central" transform="rotate(90.0 170.0 355.0)">50.50.50.16/30</text>
+<text x="168.0" y="270.0" class="m c" dominant-baseline="central" >G1</text>
+<text x="192.0" y="440.0" class="m c" dominant-baseline="central" >G1</text>
+<line x1="380.0" y1="350.0" x2="580.0" y2="240.0" class="s"/>
+<text x="475.2" y="286.2" class="m c" dominant-baseline="central" transform="rotate(-28.8 475.2 286.2)">50.50.50.20/30</text>
+<text x="400.5" y="325.0" class="m c" dominant-baseline="central" >G3</text>
+<text x="547.9" y="243.9" class="m c" dominant-baseline="central" >G1</text>
+<line x1="380.0" y1="350.0" x2="590.0" y2="470.0" class="s"/>
+<text x="490.0" y="401.3" class="m c" dominant-baseline="central" transform="rotate(29.7 490.0 401.3)">50.50.50.24/30</text>
+<text x="412.0" y="354.5" class="m c" dominant-baseline="central" >G2</text>
+<text x="569.9" y="444.7" class="m c" dominant-baseline="central" >G1</text>
+<line x1="380.0" y1="130.0" x2="380.0" y2="30.0" class="s"/>
+<text x="390.0" y="100.0" class="m c" dominant-baseline="central" >G0</text>
+<line x1="180.0" y1="240.0" x2="65.0" y2="240.0" class="s"/>
+<text x="150.0" y="230.0" class="m c" dominant-baseline="central" >G0</text>
+<line x1="180.0" y1="470.0" x2="65.0" y2="470.0" class="s"/>
+<text x="150.0" y="460.0" class="m c" dominant-baseline="central" >G0</text>
+<line x1="580.0" y1="240.0" x2="710.0" y2="240.0" class="s"/>
+<text x="610.0" y="250.0" class="m c" dominant-baseline="central" >G0</text>
+<line x1="590.0" y1="470.0" x2="720.0" y2="470.0" class="s"/>
+<text x="620.0" y="480.0" class="m c" dominant-baseline="central" >G0</text>
+<rect x="317.9" y="15.0" width="124.2" height="30.0" rx="15" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="380.0" y="30.0" class="m c" dominant-baseline="central" >192.168.1.0/24</text>
+<rect x="2.9" y="225.0" width="124.2" height="30.0" rx="15" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="65.0" y="240.0" class="m c" dominant-baseline="central" >192.168.2.0/24</text>
+<rect x="2.9" y="455.0" width="124.2" height="30.0" rx="15" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="65.0" y="470.0" class="m c" dominant-baseline="central" >192.168.3.0/24</text>
+<rect x="662.5" y="225.0" width="95.0" height="30.0" rx="15" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="710.0" y="240.0" class="m c" dominant-baseline="central" >10.0.0.0/8</text>
+<rect x="661.5" y="455.0" width="116.9" height="30.0" rx="15" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="720.0" y="470.0" class="m c" dominant-baseline="central" >172.16.0.0/16</text>
+<circle cx="380.0" cy="130.0" r="17" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="380.0" y="130.0" class="t c" dominant-baseline="central" >R1</text>
+<circle cx="180.0" cy="240.0" r="17" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="180.0" y="240.0" class="t c" dominant-baseline="central" >R2</text>
+<circle cx="580.0" cy="240.0" r="17" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="580.0" y="240.0" class="t c" dominant-baseline="central" >R5</text>
+<circle cx="380.0" cy="350.0" r="17" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="380.0" y="350.0" class="t c" dominant-baseline="central" >R4</text>
+<circle cx="180.0" cy="470.0" r="17" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="180.0" y="470.0" class="t c" dominant-baseline="central" >R3</text>
+<circle cx="590.0" cy="470.0" r="17" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="590.0" y="470.0" class="t c" dominant-baseline="central" >R6</text>
+</svg>

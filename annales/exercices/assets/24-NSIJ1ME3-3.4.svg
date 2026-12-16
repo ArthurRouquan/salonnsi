@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="180" viewBox="0 0 640 180" style="background: transparent; color-scheme: light dark;">
+<style>
+.t { font-family: Inter, Helvetica, Arial, sans-serif; font-size: 13px; fill: light-dark(#000000, #ffffff); }
+.m { font-family: 'Fira Code', Menlo, Consolas, monospace; font-size: 12px; fill: light-dark(#000000, #ffffff); }
+.s { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; }
+.d { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; stroke-dasharray: 4 3; }
+.f { fill: light-dark(#000000, #ffffff); }
+.g { fill: light-dark(#d9d9d9, #444444); }
+.b { font-weight: 700; }
+.i { font-style: italic; }
+.c { text-anchor: middle; }
+.r { text-anchor: end; }
+</style>
+<rect x="10.0" y="10.0" width="630.0" height="168.0" rx="0" class="s"/>
+<line x1="10.0" y1="40.0" x2="640.0" y2="40.0" class="s"/>
+<line x1="10.0" y1="86.0" x2="640.0" y2="86.0" class="s"/>
+<line x1="10.0" y1="132.0" x2="640.0" y2="132.0" class="s"/>
+<line x1="70.0" y1="10.0" x2="70.0" y2="178.0" class="s"/>
+<line x1="180.0" y1="10.0" x2="180.0" y2="178.0" class="s"/>
+<line x1="410.0" y1="10.0" x2="410.0" y2="178.0" class="s"/>
+<text x="40.0" y="25.0" class="t b c" dominant-baseline="central" >Étage</text>
+<text x="125.0" y="25.0" class="t b c" dominant-baseline="central" >Écriture Maya</text>
+<text x="295.0" y="25.0" class="t b c" dominant-baseline="central" >Valeur du “chiffre” de l’étage</text>
+<text x="525.0" y="25.0" class="t b c" dominant-baseline="central" >Valeur dans la conversion</text>
+<text x="40.0" y="63.0" class="t c" dominant-baseline="central" >3</text>
+<rect x="108.0" y="72.0" width="34.0" height="5.0" style="fill: light-dark(#000000, #ffffff);"/>
+<circle cx="116.0" cy="65.0" r="3.5" class="f"/>
+<circle cx="125.0" cy="65.0" r="3.5" class="f"/>
+<circle cx="134.0" cy="65.0" r="3.5" class="f"/>
+<text x="295.0" y="63.0" class="t c" dominant-baseline="central" >1 × 5 + 3 × 1 = 8</text>
+<text x="525.0" y="63.0" class="t c" dominant-baseline="central" >8 × 20² = 3200</text>
+<text x="40.0" y="109.0" class="t c" dominant-baseline="central" >2</text>
+<rect x="108.0" y="118.0" width="34.0" height="5.0" style="fill: light-dark(#000000, #ffffff);"/>
+<rect x="108.0" y="110.0" width="34.0" height="5.0" style="fill: light-dark(#000000, #ffffff);"/>
+<circle cx="125.0" cy="103.0" r="3.5" class="f"/>
+<text x="40.0" y="155.0" class="t c" dominant-baseline="central" >1</text>
+<rect x="108.0" y="164.0" width="34.0" height="5.0" style="fill: light-dark(#000000, #ffffff);"/>
+<rect x="108.0" y="156.0" width="34.0" height="5.0" style="fill: light-dark(#000000, #ffffff);"/>
+<rect x="108.0" y="148.0" width="34.0" height="5.0" style="fill: light-dark(#000000, #ffffff);"/>
+</svg>

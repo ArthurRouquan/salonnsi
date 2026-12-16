@@ -1,0 +1,243 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="330" height="646" viewBox="0 0 330 646" style="background: transparent; color-scheme: light dark;">
+<style>
+.t { font-family: Inter, Helvetica, Arial, sans-serif; font-size: 13px; fill: light-dark(#000000, #ffffff); }
+.m { font-family: 'Fira Code', Menlo, Consolas, monospace; font-size: 12px; fill: light-dark(#000000, #ffffff); }
+.s { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; }
+.d { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; stroke-dasharray: 4 3; }
+.f { fill: light-dark(#000000, #ffffff); }
+.g { fill: light-dark(#d9d9d9, #444444); }
+.b { font-weight: 700; }
+.i { font-style: italic; }
+.c { text-anchor: middle; }
+.r { text-anchor: end; }
+</style>
+<text x="37.0" y="15.0" class="t b c" dominant-baseline="central" >Nom</text>
+<text x="142.0" y="15.0" class="t b c" dominant-baseline="central" >Symbole</text>
+<text x="270.0" y="15.0" class="t b c" dominant-baseline="central" >Table de vérité</text>
+<rect x="2.0" y="2.0" width="326.0" height="26.0" rx="0" class="s"/>
+<line x1="72.0" y1="2.0" x2="72.0" y2="28.0" class="s"/>
+<line x1="212.0" y1="2.0" x2="212.0" y2="28.0" class="s"/>
+<rect x="2.0" y="28.0" width="70.0" height="62.0" rx="0" class="s"/>
+<rect x="72.0" y="28.0" width="140.0" height="62.0" rx="0" class="s"/>
+<rect x="212.0" y="28.0" width="116.0" height="62.0" rx="0" class="s"/>
+<text x="37.0" y="59.0" class="t c" dominant-baseline="central" >NOT</text>
+<path d="M125,47.0 L153.8,59.0 L125,71.0 Z" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<circle cx="157.3" cy="59.0" r="3.5" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<line x1="95.0" y1="59.0" x2="125.0" y2="59.0" class="s"/>
+<line x1="160.8" y1="59.0" x2="185.0" y2="59.0" class="s"/>
+<text x="88.0" y="59.0" class="t i c" dominant-baseline="central" >a</text>
+<text x="193.0" y="59.0" class="t i c" dominant-baseline="central" >S</text>
+<text x="258.0" y="41.7" class="t i c" dominant-baseline="central" >a</text>
+<text x="282.0" y="41.7" class="t i c" dominant-baseline="central" >S</text>
+<text x="258.0" y="59.0" class="t c" dominant-baseline="central" >0</text>
+<text x="282.0" y="59.0" class="t c" dominant-baseline="central" >1</text>
+<text x="258.0" y="76.3" class="t c" dominant-baseline="central" >1</text>
+<text x="282.0" y="76.3" class="t c" dominant-baseline="central" >0</text>
+<rect x="246.0" y="33.0" width="48.0" height="52.0" rx="0" class="s"/>
+<line x1="246.0" y1="50.3" x2="294.0" y2="50.3" class="s"/>
+<line x1="246.0" y1="67.7" x2="294.0" y2="67.7" class="s"/>
+<line x1="270.0" y1="33.0" x2="270.0" y2="85.0" class="s"/>
+<rect x="2.0" y="90.0" width="70.0" height="92.0" rx="0" class="s"/>
+<rect x="72.0" y="90.0" width="140.0" height="92.0" rx="0" class="s"/>
+<rect x="212.0" y="90.0" width="116.0" height="92.0" rx="0" class="s"/>
+<text x="37.0" y="136.0" class="t c" dominant-baseline="central" >AND</text>
+<path d="M120,120.0 L140.0,120.0 A16.0,16.0 0 0 1 140.0,152.0 L120,152.0 Z" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<line x1="95.0" y1="128.0" x2="120.0" y2="128.0" class="s"/>
+<line x1="95.0" y1="144.0" x2="120.0" y2="144.0" class="s"/>
+<line x1="156.0" y1="136.0" x2="185.0" y2="136.0" class="s"/>
+<text x="88.0" y="128.0" class="t i c" dominant-baseline="central" >a</text>
+<text x="88.0" y="144.0" class="t i c" dominant-baseline="central" >b</text>
+<text x="193.0" y="136.0" class="t i c" dominant-baseline="central" >S</text>
+<text x="248.0" y="103.2" class="t i c" dominant-baseline="central" >a</text>
+<text x="270.0" y="103.2" class="t i c" dominant-baseline="central" >b</text>
+<text x="292.0" y="103.2" class="t i c" dominant-baseline="central" >S</text>
+<text x="248.0" y="119.6" class="t c" dominant-baseline="central" >0</text>
+<text x="270.0" y="119.6" class="t c" dominant-baseline="central" >0</text>
+<text x="292.0" y="119.6" class="t c" dominant-baseline="central" >0</text>
+<text x="248.0" y="136.0" class="t c" dominant-baseline="central" >0</text>
+<text x="270.0" y="136.0" class="t c" dominant-baseline="central" >1</text>
+<text x="292.0" y="136.0" class="t c" dominant-baseline="central" >0</text>
+<text x="248.0" y="152.4" class="t c" dominant-baseline="central" >1</text>
+<text x="270.0" y="152.4" class="t c" dominant-baseline="central" >0</text>
+<text x="292.0" y="152.4" class="t c" dominant-baseline="central" >0</text>
+<text x="248.0" y="168.8" class="t c" dominant-baseline="central" >1</text>
+<text x="270.0" y="168.8" class="t c" dominant-baseline="central" >1</text>
+<text x="292.0" y="168.8" class="t c" dominant-baseline="central" >1</text>
+<rect x="237.0" y="95.0" width="66.0" height="82.0" rx="0" class="s"/>
+<line x1="237.0" y1="111.4" x2="303.0" y2="111.4" class="s"/>
+<line x1="237.0" y1="127.8" x2="303.0" y2="127.8" class="s"/>
+<line x1="237.0" y1="144.2" x2="303.0" y2="144.2" class="s"/>
+<line x1="237.0" y1="160.6" x2="303.0" y2="160.6" class="s"/>
+<line x1="259.0" y1="95.0" x2="259.0" y2="177.0" class="s"/>
+<line x1="281.0" y1="95.0" x2="281.0" y2="177.0" class="s"/>
+<rect x="2.0" y="182.0" width="70.0" height="92.0" rx="0" class="s"/>
+<rect x="72.0" y="182.0" width="140.0" height="92.0" rx="0" class="s"/>
+<rect x="212.0" y="182.0" width="116.0" height="92.0" rx="0" class="s"/>
+<text x="37.0" y="228.0" class="t c" dominant-baseline="central" >NAND</text>
+<path d="M120,212.0 L140.0,212.0 A16.0,16.0 0 0 1 140.0,244.0 L120,244.0 Z" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<circle cx="159.5" cy="228.0" r="3.5" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<line x1="95.0" y1="220.0" x2="120.0" y2="220.0" class="s"/>
+<line x1="95.0" y1="236.0" x2="120.0" y2="236.0" class="s"/>
+<line x1="163.0" y1="228.0" x2="185.0" y2="228.0" class="s"/>
+<text x="88.0" y="220.0" class="t i c" dominant-baseline="central" >a</text>
+<text x="88.0" y="236.0" class="t i c" dominant-baseline="central" >b</text>
+<text x="193.0" y="228.0" class="t i c" dominant-baseline="central" >S</text>
+<text x="248.0" y="195.2" class="t i c" dominant-baseline="central" >a</text>
+<text x="270.0" y="195.2" class="t i c" dominant-baseline="central" >b</text>
+<text x="292.0" y="195.2" class="t i c" dominant-baseline="central" >S</text>
+<text x="248.0" y="211.6" class="t c" dominant-baseline="central" >0</text>
+<text x="270.0" y="211.6" class="t c" dominant-baseline="central" >0</text>
+<text x="292.0" y="211.6" class="t c" dominant-baseline="central" >1</text>
+<text x="248.0" y="228.0" class="t c" dominant-baseline="central" >0</text>
+<text x="270.0" y="228.0" class="t c" dominant-baseline="central" >1</text>
+<text x="292.0" y="228.0" class="t c" dominant-baseline="central" >1</text>
+<text x="248.0" y="244.4" class="t c" dominant-baseline="central" >1</text>
+<text x="270.0" y="244.4" class="t c" dominant-baseline="central" >0</text>
+<text x="292.0" y="244.4" class="t c" dominant-baseline="central" >1</text>
+<text x="248.0" y="260.8" class="t c" dominant-baseline="central" >1</text>
+<text x="270.0" y="260.8" class="t c" dominant-baseline="central" >1</text>
+<text x="292.0" y="260.8" class="t c" dominant-baseline="central" >0</text>
+<rect x="237.0" y="187.0" width="66.0" height="82.0" rx="0" class="s"/>
+<line x1="237.0" y1="203.4" x2="303.0" y2="203.4" class="s"/>
+<line x1="237.0" y1="219.8" x2="303.0" y2="219.8" class="s"/>
+<line x1="237.0" y1="236.2" x2="303.0" y2="236.2" class="s"/>
+<line x1="237.0" y1="252.6" x2="303.0" y2="252.6" class="s"/>
+<line x1="259.0" y1="187.0" x2="259.0" y2="269.0" class="s"/>
+<line x1="281.0" y1="187.0" x2="281.0" y2="269.0" class="s"/>
+<rect x="2.0" y="274.0" width="70.0" height="92.0" rx="0" class="s"/>
+<rect x="72.0" y="274.0" width="140.0" height="92.0" rx="0" class="s"/>
+<rect x="212.0" y="274.0" width="116.0" height="92.0" rx="0" class="s"/>
+<text x="37.0" y="320.0" class="t c" dominant-baseline="central" >OR</text>
+<path d="M120,304.0 Q144.0,304.0 160,320.0 Q144.0,336.0 120,336.0 Q132.0,320.0 120,304.0 Z" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<line x1="95.0" y1="312.0" x2="120.0" y2="312.0" class="s"/>
+<line x1="95.0" y1="328.0" x2="120.0" y2="328.0" class="s"/>
+<line x1="160.0" y1="320.0" x2="185.0" y2="320.0" class="s"/>
+<text x="88.0" y="312.0" class="t i c" dominant-baseline="central" >a</text>
+<text x="88.0" y="328.0" class="t i c" dominant-baseline="central" >b</text>
+<text x="193.0" y="320.0" class="t i c" dominant-baseline="central" >S</text>
+<text x="248.0" y="287.2" class="t i c" dominant-baseline="central" >a</text>
+<text x="270.0" y="287.2" class="t i c" dominant-baseline="central" >b</text>
+<text x="292.0" y="287.2" class="t i c" dominant-baseline="central" >S</text>
+<text x="248.0" y="303.6" class="t c" dominant-baseline="central" >0</text>
+<text x="270.0" y="303.6" class="t c" dominant-baseline="central" >0</text>
+<text x="292.0" y="303.6" class="t c" dominant-baseline="central" >0</text>
+<text x="248.0" y="320.0" class="t c" dominant-baseline="central" >0</text>
+<text x="270.0" y="320.0" class="t c" dominant-baseline="central" >1</text>
+<text x="292.0" y="320.0" class="t c" dominant-baseline="central" >1</text>
+<text x="248.0" y="336.4" class="t c" dominant-baseline="central" >1</text>
+<text x="270.0" y="336.4" class="t c" dominant-baseline="central" >0</text>
+<text x="292.0" y="336.4" class="t c" dominant-baseline="central" >1</text>
+<text x="248.0" y="352.8" class="t c" dominant-baseline="central" >1</text>
+<text x="270.0" y="352.8" class="t c" dominant-baseline="central" >1</text>
+<text x="292.0" y="352.8" class="t c" dominant-baseline="central" >1</text>
+<rect x="237.0" y="279.0" width="66.0" height="82.0" rx="0" class="s"/>
+<line x1="237.0" y1="295.4" x2="303.0" y2="295.4" class="s"/>
+<line x1="237.0" y1="311.8" x2="303.0" y2="311.8" class="s"/>
+<line x1="237.0" y1="328.2" x2="303.0" y2="328.2" class="s"/>
+<line x1="237.0" y1="344.6" x2="303.0" y2="344.6" class="s"/>
+<line x1="259.0" y1="279.0" x2="259.0" y2="361.0" class="s"/>
+<line x1="281.0" y1="279.0" x2="281.0" y2="361.0" class="s"/>
+<rect x="2.0" y="366.0" width="70.0" height="92.0" rx="0" class="s"/>
+<rect x="72.0" y="366.0" width="140.0" height="92.0" rx="0" class="s"/>
+<rect x="212.0" y="366.0" width="116.0" height="92.0" rx="0" class="s"/>
+<text x="37.0" y="412.0" class="t c" dominant-baseline="central" >NOR</text>
+<path d="M120,396.0 Q144.0,396.0 160,412.0 Q144.0,428.0 120,428.0 Q132.0,412.0 120,396.0 Z" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<circle cx="163.5" cy="412.0" r="3.5" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<line x1="95.0" y1="404.0" x2="120.0" y2="404.0" class="s"/>
+<line x1="95.0" y1="420.0" x2="120.0" y2="420.0" class="s"/>
+<line x1="167.0" y1="412.0" x2="185.0" y2="412.0" class="s"/>
+<text x="88.0" y="404.0" class="t i c" dominant-baseline="central" >a</text>
+<text x="88.0" y="420.0" class="t i c" dominant-baseline="central" >b</text>
+<text x="193.0" y="412.0" class="t i c" dominant-baseline="central" >S</text>
+<text x="248.0" y="379.2" class="t i c" dominant-baseline="central" >a</text>
+<text x="270.0" y="379.2" class="t i c" dominant-baseline="central" >b</text>
+<text x="292.0" y="379.2" class="t i c" dominant-baseline="central" >S</text>
+<text x="248.0" y="395.6" class="t c" dominant-baseline="central" >0</text>
+<text x="270.0" y="395.6" class="t c" dominant-baseline="central" >0</text>
+<text x="292.0" y="395.6" class="t c" dominant-baseline="central" >1</text>
+<text x="248.0" y="412.0" class="t c" dominant-baseline="central" >0</text>
+<text x="270.0" y="412.0" class="t c" dominant-baseline="central" >1</text>
+<text x="292.0" y="412.0" class="t c" dominant-baseline="central" >0</text>
+<text x="248.0" y="428.4" class="t c" dominant-baseline="central" >1</text>
+<text x="270.0" y="428.4" class="t c" dominant-baseline="central" >0</text>
+<text x="292.0" y="428.4" class="t c" dominant-baseline="central" >0</text>
+<text x="248.0" y="444.8" class="t c" dominant-baseline="central" >1</text>
+<text x="270.0" y="444.8" class="t c" dominant-baseline="central" >1</text>
+<text x="292.0" y="444.8" class="t c" dominant-baseline="central" >0</text>
+<rect x="237.0" y="371.0" width="66.0" height="82.0" rx="0" class="s"/>
+<line x1="237.0" y1="387.4" x2="303.0" y2="387.4" class="s"/>
+<line x1="237.0" y1="403.8" x2="303.0" y2="403.8" class="s"/>
+<line x1="237.0" y1="420.2" x2="303.0" y2="420.2" class="s"/>
+<line x1="237.0" y1="436.6" x2="303.0" y2="436.6" class="s"/>
+<line x1="259.0" y1="371.0" x2="259.0" y2="453.0" class="s"/>
+<line x1="281.0" y1="371.0" x2="281.0" y2="453.0" class="s"/>
+<rect x="2.0" y="458.0" width="70.0" height="92.0" rx="0" class="s"/>
+<rect x="72.0" y="458.0" width="140.0" height="92.0" rx="0" class="s"/>
+<rect x="212.0" y="458.0" width="116.0" height="92.0" rx="0" class="s"/>
+<text x="37.0" y="504.0" class="t c" dominant-baseline="central" >XOR</text>
+<path d="M120,488.0 Q144.0,488.0 160,504.0 Q144.0,520.0 120,520.0 Q132.0,504.0 120,488.0 Z" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<path d="M114,488.0 Q126.0,504.0 114,520.0" class="s"/>
+<line x1="95.0" y1="496.0" x2="117.0" y2="496.0" class="s"/>
+<line x1="95.0" y1="512.0" x2="117.0" y2="512.0" class="s"/>
+<line x1="160.0" y1="504.0" x2="185.0" y2="504.0" class="s"/>
+<text x="88.0" y="496.0" class="t i c" dominant-baseline="central" >a</text>
+<text x="88.0" y="512.0" class="t i c" dominant-baseline="central" >b</text>
+<text x="193.0" y="504.0" class="t i c" dominant-baseline="central" >S</text>
+<text x="248.0" y="471.2" class="t i c" dominant-baseline="central" >a</text>
+<text x="270.0" y="471.2" class="t i c" dominant-baseline="central" >b</text>
+<text x="292.0" y="471.2" class="t i c" dominant-baseline="central" >S</text>
+<text x="248.0" y="487.6" class="t c" dominant-baseline="central" >0</text>
+<text x="270.0" y="487.6" class="t c" dominant-baseline="central" >0</text>
+<text x="292.0" y="487.6" class="t c" dominant-baseline="central" >0</text>
+<text x="248.0" y="504.0" class="t c" dominant-baseline="central" >0</text>
+<text x="270.0" y="504.0" class="t c" dominant-baseline="central" >1</text>
+<text x="292.0" y="504.0" class="t c" dominant-baseline="central" >1</text>
+<text x="248.0" y="520.4" class="t c" dominant-baseline="central" >1</text>
+<text x="270.0" y="520.4" class="t c" dominant-baseline="central" >0</text>
+<text x="292.0" y="520.4" class="t c" dominant-baseline="central" >1</text>
+<text x="248.0" y="536.8" class="t c" dominant-baseline="central" >1</text>
+<text x="270.0" y="536.8" class="t c" dominant-baseline="central" >1</text>
+<text x="292.0" y="536.8" class="t c" dominant-baseline="central" >0</text>
+<rect x="237.0" y="463.0" width="66.0" height="82.0" rx="0" class="s"/>
+<line x1="237.0" y1="479.4" x2="303.0" y2="479.4" class="s"/>
+<line x1="237.0" y1="495.8" x2="303.0" y2="495.8" class="s"/>
+<line x1="237.0" y1="512.2" x2="303.0" y2="512.2" class="s"/>
+<line x1="237.0" y1="528.6" x2="303.0" y2="528.6" class="s"/>
+<line x1="259.0" y1="463.0" x2="259.0" y2="545.0" class="s"/>
+<line x1="281.0" y1="463.0" x2="281.0" y2="545.0" class="s"/>
+<rect x="2.0" y="550.0" width="70.0" height="92.0" rx="0" class="s"/>
+<rect x="72.0" y="550.0" width="140.0" height="92.0" rx="0" class="s"/>
+<rect x="212.0" y="550.0" width="116.0" height="92.0" rx="0" class="s"/>
+<text x="37.0" y="596.0" class="t c" dominant-baseline="central" >NXOR</text>
+<path d="M120,580.0 Q144.0,580.0 160,596.0 Q144.0,612.0 120,612.0 Q132.0,596.0 120,580.0 Z" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<path d="M114,580.0 Q126.0,596.0 114,612.0" class="s"/>
+<circle cx="163.5" cy="596.0" r="3.5" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<line x1="95.0" y1="588.0" x2="117.0" y2="588.0" class="s"/>
+<line x1="95.0" y1="604.0" x2="117.0" y2="604.0" class="s"/>
+<line x1="167.0" y1="596.0" x2="185.0" y2="596.0" class="s"/>
+<text x="88.0" y="588.0" class="t i c" dominant-baseline="central" >a</text>
+<text x="88.0" y="604.0" class="t i c" dominant-baseline="central" >b</text>
+<text x="193.0" y="596.0" class="t i c" dominant-baseline="central" >S</text>
+<text x="248.0" y="563.2" class="t i c" dominant-baseline="central" >a</text>
+<text x="270.0" y="563.2" class="t i c" dominant-baseline="central" >b</text>
+<text x="292.0" y="563.2" class="t i c" dominant-baseline="central" >S</text>
+<text x="248.0" y="579.6" class="t c" dominant-baseline="central" >0</text>
+<text x="270.0" y="579.6" class="t c" dominant-baseline="central" >0</text>
+<text x="292.0" y="579.6" class="t c" dominant-baseline="central" >1</text>
+<text x="248.0" y="596.0" class="t c" dominant-baseline="central" >0</text>
+<text x="270.0" y="596.0" class="t c" dominant-baseline="central" >1</text>
+<text x="292.0" y="596.0" class="t c" dominant-baseline="central" >0</text>
+<text x="248.0" y="612.4" class="t c" dominant-baseline="central" >1</text>
+<text x="270.0" y="612.4" class="t c" dominant-baseline="central" >0</text>
+<text x="292.0" y="612.4" class="t c" dominant-baseline="central" >0</text>
+<text x="248.0" y="628.8" class="t c" dominant-baseline="central" >1</text>
+<text x="270.0" y="628.8" class="t c" dominant-baseline="central" >1</text>
+<text x="292.0" y="628.8" class="t c" dominant-baseline="central" >1</text>
+<rect x="237.0" y="555.0" width="66.0" height="82.0" rx="0" class="s"/>
+<line x1="237.0" y1="571.4" x2="303.0" y2="571.4" class="s"/>
+<line x1="237.0" y1="587.8" x2="303.0" y2="587.8" class="s"/>
+<line x1="237.0" y1="604.2" x2="303.0" y2="604.2" class="s"/>
+<line x1="237.0" y1="620.6" x2="303.0" y2="620.6" class="s"/>
+<line x1="259.0" y1="555.0" x2="259.0" y2="637.0" class="s"/>
+<line x1="281.0" y1="555.0" x2="281.0" y2="637.0" class="s"/>
+</svg>

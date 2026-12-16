@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="240" viewBox="0 0 420 240" style="background: transparent; color-scheme: light dark;">
+<style>
+.t { font-family: Inter, Helvetica, Arial, sans-serif; font-size: 13px; fill: light-dark(#000000, #ffffff); }
+.m { font-family: 'Fira Code', Menlo, Consolas, monospace; font-size: 12px; fill: light-dark(#000000, #ffffff); }
+.s { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; }
+.d { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; stroke-dasharray: 4 3; }
+.f { fill: light-dark(#000000, #ffffff); }
+.g { fill: light-dark(#d9d9d9, #444444); }
+.b { font-weight: 700; }
+.i { font-style: italic; }
+.c { text-anchor: middle; }
+.r { text-anchor: end; }
+</style>
+<text x="22.0" y="30.0" class="t c" dominant-baseline="central" >E1</text>
+<text x="22.0" y="46.0" class="t c" dominant-baseline="central" >E2</text>
+<text x="22.0" y="75.0" class="t c" dominant-baseline="central" >Re</text>
+<path d="M130,22.0 Q156.4,22.0 174,38 Q156.4,54.0 130,54.0 Q143.2,38 130,22.0 Z" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<path d="M124,22.0 Q137.2,38 124,54.0" class="s"/>
+<line x1="36.0" y1="30.0" x2="127.0" y2="30.0" class="s"/>
+<line x1="36.0" y1="46.0" x2="127.0" y2="46.0" class="s"/>
+<path d="M240,46.0 Q266.4,46.0 284,62 Q266.4,78.0 240,78.0 Q253.2,62 240,46.0 Z" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<path d="M234,46.0 Q247.2,62 234,78.0" class="s"/>
+<polyline points="174.0,38.0 200.0,38.0 200.0,54.0 237.0,54.0" class="s"/>
+<polyline points="36.0,75.0 220.0,75.0 220.0,70.0 237.0,70.0" class="s"/>
+<line x1="284.0" y1="62.0" x2="385.0" y2="62.0" class="s"/>
+<text x="398.0" y="62.0" class="t c" dominant-baseline="central" >S</text>
+<path d="M240,124.0 L260.0,124.0 A16.0,16.0 0 0 1 260.0,156.0 L240,156.0 Z" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<path d="M240,194.0 L260.0,194.0 A16.0,16.0 0 0 1 260.0,226.0 L240,226.0 Z" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<polyline points="200.0,54.0 200.0,132.0 240.0,132.0" class="s"/>
+<circle cx="200" cy="54" r="2.5" class="f"/>
+<polyline points="110.0,75.0 110.0,148.0 240.0,148.0" class="s"/>
+<circle cx="110" cy="75" r="2.5" class="f"/>
+<polyline points="70.0,30.0 70.0,202.0 240.0,202.0" class="s"/>
+<circle cx="70" cy="30" r="2.5" class="f"/>
+<polyline points="88.0,46.0 88.0,218.0 240.0,218.0" class="s"/>
+<circle cx="88" cy="46" r="2.5" class="f"/>
+<path d="M320,157.0 Q346.4,157.0 364,175 Q346.4,193.0 320,193.0 Q333.2,175 320,157.0 Z" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<polyline points="276.0,140.0 300.0,140.0 300.0,166.0 322.0,166.0" class="s"/>
+<polyline points="276.0,210.0 300.0,210.0 300.0,184.0 322.0,184.0" class="s"/>
+<line x1="364.0" y1="175.0" x2="385.0" y2="175.0" class="s"/>
+<text x="400.0" y="175.0" class="t c" dominant-baseline="central" >Rs</text>
+</svg>

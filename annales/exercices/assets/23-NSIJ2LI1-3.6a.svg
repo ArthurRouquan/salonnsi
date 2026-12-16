@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="290" height="184" viewBox="0 0 290 184" style="background: transparent; color-scheme: light dark;">
+<style>
+.t { font-family: Inter, Helvetica, Arial, sans-serif; font-size: 13px; fill: light-dark(#000000, #ffffff); }
+.m { font-family: 'Fira Code', Menlo, Consolas, monospace; font-size: 12px; fill: light-dark(#000000, #ffffff); }
+.s { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; }
+.d { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; stroke-dasharray: 4 3; }
+.f { fill: light-dark(#000000, #ffffff); }
+.g { fill: light-dark(#d9d9d9, #444444); }
+.b { font-weight: 700; }
+.i { font-style: italic; }
+.c { text-anchor: middle; }
+.r { text-anchor: end; }
+</style>
+<line x1="172.0" y1="34.8" x2="96.0" y2="77.2" class="s"/>
+<line x1="71.3" y1="96.9" x2="40.7" y2="131.1" class="s"/>
+<line x1="92.7" y1="96.9" x2="123.3" y2="131.1" class="s"/>
+<line x1="196.7" y1="38.9" x2="227.3" y2="73.1" class="s"/>
+<circle cx="30.0" cy="143.0" r="16" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="30.0" y="143.0" class="t c" dominant-baseline="central" >12</text>
+<circle cx="82.0" cy="85.0" r="16" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="82.0" y="85.0" class="t c" dominant-baseline="central" >15</text>
+<circle cx="134.0" cy="143.0" r="16" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="134.0" y="143.0" class="t c" dominant-baseline="central" >17</text>
+<circle cx="186.0" cy="27.0" r="16" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="186.0" y="27.0" class="t c" dominant-baseline="central" >20</text>
+<circle cx="238.0" cy="85.0" r="16" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="238.0" y="85.0" class="t c" dominant-baseline="central" >30</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="260" viewBox="0 0 520 260" style="background: transparent; color-scheme: light dark;">
+<style>
+.t { font-family: Inter, Helvetica, Arial, sans-serif; font-size: 13px; fill: light-dark(#000000, #ffffff); }
+.m { font-family: 'Fira Code', Menlo, Consolas, monospace; font-size: 12px; fill: light-dark(#000000, #ffffff); }
+.s { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; }
+.d { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; stroke-dasharray: 4 3; }
+.f { fill: light-dark(#000000, #ffffff); }
+.g { fill: light-dark(#d9d9d9, #444444); }
+.b { font-weight: 700; }
+.i { font-style: italic; }
+.c { text-anchor: middle; }
+.r { text-anchor: end; }
+</style>
+<line x1="80.0" y1="40.0" x2="360.0" y2="100.0" class="s"/>
+<line x1="80.0" y1="130.0" x2="360.0" y2="100.0" class="s"/>
+<line x1="80.0" y1="220.0" x2="360.0" y2="100.0" class="s"/>
+<line x1="360.0" y1="100.0" x2="360.0" y2="210.0" class="s"/>
+<rect x="45.0" y="23.0" width="70.0" height="34.0" rx="3" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="80.0" y="40.0" class="t c" dominant-baseline="central" >PC1</text>
+<rect x="45.0" y="113.0" width="70.0" height="34.0" rx="3" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="80.0" y="130.0" class="t c" dominant-baseline="central" >PC2</text>
+<rect x="45.0" y="203.0" width="70.0" height="34.0" rx="3" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="80.0" y="220.0" class="t c" dominant-baseline="central" >PC3</text>
+<rect x="305.0" y="78.0" width="110.0" height="44.0" rx="3" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="360.0" y="91.5" class="t c" dominant-baseline="central" >Switch</text>
+<text x="360.0" y="108.5" class="t c" dominant-baseline="central" >(répartiteur)</text>
+<circle cx="360.0" cy="210.0" r="22" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="360.0" y="210.0" class="t c" dominant-baseline="central" >R1</text>
+<text x="394.0" y="210.0" class="t" dominant-baseline="central" >routeur</text>
+</svg>

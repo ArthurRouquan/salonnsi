@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="380" viewBox="0 0 700 380" style="background: transparent; color-scheme: light dark;">
+<style>
+.t { font-family: Inter, Helvetica, Arial, sans-serif; font-size: 13px; fill: light-dark(#000000, #ffffff); }
+.m { font-family: 'Fira Code', Menlo, Consolas, monospace; font-size: 12px; fill: light-dark(#000000, #ffffff); }
+.s { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; }
+.d { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; stroke-dasharray: 4 3; }
+.f { fill: light-dark(#000000, #ffffff); }
+.g { fill: light-dark(#d9d9d9, #444444); }
+.b { font-weight: 700; }
+.i { font-style: italic; }
+.c { text-anchor: middle; }
+.r { text-anchor: end; }
+</style>
+<defs><marker id="fl" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="6" refX="0" refY="3.0" orient="auto"><path d="M0,0 L11,3.0 L0,6 Z" style="fill: light-dark(#000000, #ffffff);"/></marker><marker id="flr" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="6" refX="11" refY="3.0" orient="auto"><path d="M11,0 L0,3.0 L11,6 Z" style="fill: light-dark(#000000, #ffffff);"/></marker></defs>
+<rect x="10.0" y="10.0" width="180.0" height="158.0" rx="0" class="s"/>
+<line x1="10.0" y1="40.0" x2="190.0" y2="40.0" class="s"/>
+<text x="100.0" y="25.0" class="m b c" dominant-baseline="central" >Produits</text>
+<text x="22.0" y="55.0" class="m" dominant-baseline="central" text-decoration="underline">id_produit (int)</text>
+<text x="22.0" y="75.0" class="m" dominant-baseline="central" >nom (str)</text>
+<text x="22.0" y="95.0" class="m" dominant-baseline="central" >categorie (str)</text>
+<text x="22.0" y="115.0" class="m" dominant-baseline="central" >prix (float)</text>
+<text x="22.0" y="135.0" class="m" dominant-baseline="central" >quantite_stock (int)</text>
+<text x="22.0" y="155.0" class="m" dominant-baseline="central" >#id_fournisseur (int)</text>
+<rect x="260.0" y="10.0" width="170.0" height="138.0" rx="0" class="s"/>
+<line x1="260.0" y1="40.0" x2="430.0" y2="40.0" class="s"/>
+<text x="345.0" y="25.0" class="m b c" dominant-baseline="central" >Details</text>
+<text x="272.0" y="55.0" class="m" dominant-baseline="central" text-decoration="underline">id_details (int)</text>
+<text x="272.0" y="75.0" class="m" dominant-baseline="central" >#id_command (int)</text>
+<text x="272.0" y="95.0" class="m" dominant-baseline="central" >#id_produit (int)</text>
+<text x="272.0" y="115.0" class="m" dominant-baseline="central" >quantite (int)</text>
+<text x="272.0" y="135.0" class="m" dominant-baseline="central" >prix_unitaire (float)</text>
+<rect x="500.0" y="40.0" width="180.0" height="98.0" rx="0" class="s"/>
+<line x1="500.0" y1="70.0" x2="680.0" y2="70.0" class="s"/>
+<text x="590.0" y="55.0" class="m b c" dominant-baseline="central" >Commandes</text>
+<text x="512.0" y="85.0" class="m" dominant-baseline="central" text-decoration="underline">id_commande (int)</text>
+<text x="512.0" y="105.0" class="m" dominant-baseline="central" >date (date)</text>
+<text x="512.0" y="125.0" class="m" dominant-baseline="central" >total (float)</text>
+<rect x="260.0" y="200.0" width="170.0" height="138.0" rx="0" class="s"/>
+<line x1="260.0" y1="230.0" x2="430.0" y2="230.0" class="s"/>
+<text x="345.0" y="215.0" class="m b c" dominant-baseline="central" >Fournisseurs</text>
+<text x="272.0" y="245.0" class="m" dominant-baseline="central" text-decoration="underline">id_fournisseur (int)</text>
+<text x="272.0" y="265.0" class="m" dominant-baseline="central" >nom (str)</text>
+<text x="272.0" y="285.0" class="m" dominant-baseline="central" >adresse (str)</text>
+<text x="272.0" y="305.0" class="m" dominant-baseline="central" >Ville (str)</text>
+<text x="272.0" y="325.0" class="m" dominant-baseline="central" >pays (str)</text>
+<path d="M260.0,95.0 L225.0,95.0 L225.0,55.0 L201.0,55.0" class="s" marker-end="url(#fl)"/>
+<path d="M430.0,75.0 L465.0,75.0 L465.0,85.0 L489.0,85.0" class="s" marker-end="url(#fl)"/>
+<path d="M190.0,155.0 L225.0,155.0 L225.0,245.0 L249.0,245.0" class="s" marker-end="url(#fl)"/>
+</svg>

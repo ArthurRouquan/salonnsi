@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="470" height="150" viewBox="0 0 470 150" style="background: transparent; color-scheme: light dark;">
+<style>
+.t { font-family: Inter, Helvetica, Arial, sans-serif; font-size: 13px; fill: light-dark(#000000, #ffffff); }
+.m { font-family: 'Fira Code', Menlo, Consolas, monospace; font-size: 12px; fill: light-dark(#000000, #ffffff); }
+.s { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; }
+.d { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; stroke-dasharray: 4 3; }
+.f { fill: light-dark(#000000, #ffffff); }
+.g { fill: light-dark(#d9d9d9, #444444); }
+.b { font-weight: 700; }
+.i { font-style: italic; }
+.c { text-anchor: middle; }
+.r { text-anchor: end; }
+</style>
+<rect x="10.0" y="10.0" width="36.0" height="36.0" rx="0" style="fill: light-dark(#d9d9d9, #444444); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="28.0" y="28.0" class="t c" dominant-baseline="central" >3</text>
+<rect x="46.0" y="10.0" width="36.0" height="36.0" rx="0" style="fill: light-dark(#d9d9d9, #444444); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="64.0" y="28.0" class="t c" dominant-baseline="central" >1</text>
+<rect x="82.0" y="10.0" width="36.0" height="36.0" rx="0" style="fill: light-dark(#d9d9d9, #444444); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="100.0" y="28.0" class="t c" dominant-baseline="central" >2</text>
+<rect x="10.0" y="46.0" width="36.0" height="36.0" rx="0" style="fill: light-dark(#d9d9d9, #444444); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="28.0" y="64.0" class="t c" dominant-baseline="central" >7</text>
+<rect x="46.0" y="46.0" width="36.0" height="36.0" rx="0" style="fill: light-dark(#d9d9d9, #444444); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="64.0" y="64.0" class="t c" dominant-baseline="central" >5</text>
+<rect x="82.0" y="46.0" width="36.0" height="36.0" rx="0" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<rect x="10.0" y="82.0" width="36.0" height="36.0" rx="0" style="fill: light-dark(#d9d9d9, #444444); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="28.0" y="100.0" class="t c" dominant-baseline="central" >4</text>
+<rect x="46.0" y="82.0" width="36.0" height="36.0" rx="0" style="fill: light-dark(#d9d9d9, #444444); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="64.0" y="100.0" class="t c" dominant-baseline="central" >6</text>
+<rect x="82.0" y="82.0" width="36.0" height="36.0" rx="0" style="fill: light-dark(#d9d9d9, #444444); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="100.0" y="100.0" class="t c" dominant-baseline="central" >8</text>
+<text x="64.0" y="135.0" class="t c" dominant-baseline="central" >Une position initiale</text>
+<rect x="300.0" y="10.0" width="36.0" height="36.0" rx="0" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<rect x="336.0" y="10.0" width="36.0" height="36.0" rx="0" style="fill: light-dark(#d9d9d9, #444444); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="354.0" y="28.0" class="t c" dominant-baseline="central" >1</text>
+<rect x="372.0" y="10.0" width="36.0" height="36.0" rx="0" style="fill: light-dark(#d9d9d9, #444444); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="390.0" y="28.0" class="t c" dominant-baseline="central" >2</text>
+<rect x="300.0" y="46.0" width="36.0" height="36.0" rx="0" style="fill: light-dark(#d9d9d9, #444444); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="318.0" y="64.0" class="t c" dominant-baseline="central" >3</text>
+<rect x="336.0" y="46.0" width="36.0" height="36.0" rx="0" style="fill: light-dark(#d9d9d9, #444444); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="354.0" y="64.0" class="t c" dominant-baseline="central" >4</text>
+<rect x="372.0" y="46.0" width="36.0" height="36.0" rx="0" style="fill: light-dark(#d9d9d9, #444444); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="390.0" y="64.0" class="t c" dominant-baseline="central" >5</text>
+<rect x="300.0" y="82.0" width="36.0" height="36.0" rx="0" style="fill: light-dark(#d9d9d9, #444444); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="318.0" y="100.0" class="t c" dominant-baseline="central" >6</text>
+<rect x="336.0" y="82.0" width="36.0" height="36.0" rx="0" style="fill: light-dark(#d9d9d9, #444444); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="354.0" y="100.0" class="t c" dominant-baseline="central" >7</text>
+<rect x="372.0" y="82.0" width="36.0" height="36.0" rx="0" style="fill: light-dark(#d9d9d9, #444444); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="390.0" y="100.0" class="t c" dominant-baseline="central" >8</text>
+<text x="354.0" y="135.0" class="t c" dominant-baseline="central" >La position finale</text>
+</svg>

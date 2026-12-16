@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="556" height="85" viewBox="0 0 556 85" style="background: transparent; color-scheme: light dark;">
+<style>
+.t { font-family: Inter, Helvetica, Arial, sans-serif; font-size: 13px; fill: light-dark(#000000, #ffffff); }
+.m { font-family: 'Fira Code', Menlo, Consolas, monospace; font-size: 12px; fill: light-dark(#000000, #ffffff); }
+.s { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; }
+.d { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; stroke-dasharray: 4 3; }
+.f { fill: light-dark(#000000, #ffffff); }
+.g { fill: light-dark(#d9d9d9, #444444); }
+.b { font-weight: 700; }
+.i { font-style: italic; }
+.c { text-anchor: middle; }
+.r { text-anchor: end; }
+</style>
+<defs><marker id="fl" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="6" refX="0" refY="3.0" orient="auto"><path d="M0,0 L11,3.0 L0,6 Z" style="fill: light-dark(#000000, #ffffff);"/></marker><marker id="flr" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="6" refX="11" refY="3.0" orient="auto"><path d="M11,0 L0,3.0 L11,6 Z" style="fill: light-dark(#000000, #ffffff);"/></marker></defs>
+<rect x="15.0" y="10.0" width="27.0" height="30.0" rx="0" style="fill: light-dark(#d0d0d0, #555555); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="28.5" y="25.0" class="m b c" dominant-baseline="central" >P1</text>
+<rect x="42.0" y="10.0" width="27.0" height="30.0" rx="0" style="fill: light-dark(#d0d0d0, #555555); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="55.5" y="25.0" class="m b c" dominant-baseline="central" >P1</text>
+<rect x="69.0" y="10.0" width="27.0" height="30.0" rx="0" style="fill: light-dark(#d0d0d0, #555555); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="82.5" y="25.0" class="m b c" dominant-baseline="central" >P1</text>
+<rect x="96.0" y="10.0" width="27.0" height="30.0" rx="0" style="fill: light-dark(#d0d0d0, #555555); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="109.5" y="25.0" class="m b c" dominant-baseline="central" >P1</text>
+<rect x="123.0" y="10.0" width="27.0" height="30.0" rx="0" style="fill: light-dark(#d0d0d0, #555555); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="136.5" y="25.0" class="m b c" dominant-baseline="central" >P3</text>
+<rect x="150.0" y="10.0" width="27.0" height="30.0" rx="0" style="fill: light-dark(#d0d0d0, #555555); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="163.5" y="25.0" class="m b c" dominant-baseline="central" >P3</text>
+<rect x="177.0" y="10.0" width="27.0" height="30.0" rx="0" style="fill: light-dark(#d0d0d0, #555555); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="190.5" y="25.0" class="m b c" dominant-baseline="central" >P1</text>
+<rect x="204.0" y="10.0" width="27.0" height="30.0" rx="0" style="fill: light-dark(#d0d0d0, #555555); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="217.5" y="25.0" class="m b c" dominant-baseline="central" >P1</text>
+<rect x="231.0" y="10.0" width="27.0" height="30.0" rx="0" style="fill: light-dark(#d0d0d0, #555555); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="244.5" y="25.0" class="m b c" dominant-baseline="central" >P1</text>
+<rect x="258.0" y="10.0" width="27.0" height="30.0" rx="0" style="fill: light-dark(#d0d0d0, #555555); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="271.5" y="25.0" class="m b c" dominant-baseline="central" >P1</text>
+<rect x="285.0" y="10.0" width="27.0" height="30.0" rx="0" style="fill: light-dark(#d0d0d0, #555555); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="298.5" y="25.0" class="m b c" dominant-baseline="central" >P4</text>
+<rect x="312.0" y="10.0" width="27.0" height="30.0" rx="0" style="fill: light-dark(#d0d0d0, #555555); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="325.5" y="25.0" class="m b c" dominant-baseline="central" >P4</text>
+<rect x="339.0" y="10.0" width="27.0" height="30.0" rx="0" style="fill: light-dark(#d0d0d0, #555555); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="352.5" y="25.0" class="m b c" dominant-baseline="central" >P2</text>
+<rect x="366.0" y="10.0" width="27.0" height="30.0" rx="0" style="fill: light-dark(#d0d0d0, #555555); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="379.5" y="25.0" class="m b c" dominant-baseline="central" >P2</text>
+<rect x="393.0" y="10.0" width="27.0" height="30.0" rx="0" style="fill: light-dark(#d0d0d0, #555555); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="406.5" y="25.0" class="m b c" dominant-baseline="central" >P2</text>
+<rect x="420.0" y="10.0" width="27.0" height="30.0" rx="0" style="fill: light-dark(#d0d0d0, #555555); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="433.5" y="25.0" class="m b c" dominant-baseline="central" >P2</text>
+<rect x="447.0" y="10.0" width="27.0" height="30.0" rx="0" style="fill: light-dark(#d0d0d0, #555555); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="460.5" y="25.0" class="m b c" dominant-baseline="central" >P2</text>
+<rect x="474.0" y="10.0" width="27.0" height="30.0" rx="0" style="fill: light-dark(#d0d0d0, #555555); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="487.5" y="25.0" class="m b c" dominant-baseline="central" >P2</text>
+<line x1="15.0" y1="40.0" x2="530.0" y2="40.0" class="s" marker-end="url(#fl)"/>
+<text x="15.0" y="55.0" class="m c" dominant-baseline="central" >0</text>
+<text x="69.0" y="55.0" class="m c" dominant-baseline="central" >2</text>
+<text x="123.0" y="55.0" class="m c" dominant-baseline="central" >4</text>
+<text x="177.0" y="55.0" class="m c" dominant-baseline="central" >6</text>
+<text x="231.0" y="55.0" class="m c" dominant-baseline="central" >8</text>
+<text x="285.0" y="55.0" class="m c" dominant-baseline="central" >10</text>
+<text x="339.0" y="55.0" class="m c" dominant-baseline="central" >12</text>
+<text x="393.0" y="55.0" class="m c" dominant-baseline="central" >14</text>
+<text x="447.0" y="55.0" class="m c" dominant-baseline="central" >16</text>
+<text x="501.0" y="55.0" class="m c" dominant-baseline="central" >18</text>
+<text x="541.0" y="72.0" class="m r" dominant-baseline="central" >Temps (en nombre de cycles)</text>
+</svg>

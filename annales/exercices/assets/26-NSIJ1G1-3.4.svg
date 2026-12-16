@@ -1,0 +1,200 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="170" viewBox="0 0 780 170" style="background: transparent; color-scheme: light dark;">
+<style>
+.t { font-family: Inter, Helvetica, Arial, sans-serif; font-size: 13px; fill: light-dark(#000000, #ffffff); }
+.m { font-family: 'Fira Code', Menlo, Consolas, monospace; font-size: 12px; fill: light-dark(#000000, #ffffff); }
+.s { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; }
+.d { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; stroke-dasharray: 4 3; }
+.f { fill: light-dark(#000000, #ffffff); }
+.g { fill: light-dark(#d9d9d9, #444444); }
+.b { font-weight: 700; }
+.i { font-style: italic; }
+.c { text-anchor: middle; }
+.r { text-anchor: end; }
+</style>
+<text x="53.0" y="15.0" class="t c" dominant-baseline="central" >0</text>
+<text x="109.0" y="15.0" class="t c" dominant-baseline="central" >1</text>
+<text x="165.0" y="15.0" class="t c" dominant-baseline="central" >2</text>
+<text x="221.0" y="15.0" class="t c" dominant-baseline="central" >3</text>
+<text x="277.0" y="15.0" class="t c" dominant-baseline="central" >4</text>
+<text x="333.0" y="15.0" class="t c" dominant-baseline="central" >5</text>
+<text x="15.0" y="35.0" class="t c" dominant-baseline="central" >0</text>
+<text x="15.0" y="55.0" class="t c" dominant-baseline="central" >1</text>
+<text x="15.0" y="75.0" class="t c" dominant-baseline="central" >2</text>
+<text x="15.0" y="95.0" class="t c" dominant-baseline="central" >3</text>
+<text x="15.0" y="115.0" class="t c" dominant-baseline="central" >4</text>
+<text x="15.0" y="135.0" class="t c" dominant-baseline="central" >5</text>
+<rect x="25.0" y="25.0" width="56.0" height="20.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="53.0" y="35.0" class="t c" dominant-baseline="central" style="font-size: 11px;">False</text>
+<rect x="81.0" y="25.0" width="56.0" height="20.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="109.0" y="35.0" class="t c" dominant-baseline="central" style="font-size: 11px;">False</text>
+<rect x="137.0" y="25.0" width="56.0" height="20.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="165.0" y="35.0" class="t c" dominant-baseline="central" style="font-size: 11px;">False</text>
+<rect x="193.0" y="25.0" width="56.0" height="20.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="221.0" y="35.0" class="t c" dominant-baseline="central" style="font-size: 11px;">False</text>
+<rect x="249.0" y="25.0" width="56.0" height="20.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="277.0" y="35.0" class="t c" dominant-baseline="central" style="font-size: 11px;">False</text>
+<rect x="305.0" y="25.0" width="56.0" height="20.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="333.0" y="35.0" class="t c" dominant-baseline="central" style="font-size: 11px;">False</text>
+<rect x="25.0" y="45.0" width="56.0" height="20.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="53.0" y="55.0" class="t c" dominant-baseline="central" style="font-size: 11px;">False</text>
+<rect x="81.0" y="45.0" width="56.0" height="20.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="109.0" y="55.0" class="t c" dominant-baseline="central" style="font-size: 11px;">False</text>
+<rect x="137.0" y="45.0" width="56.0" height="20.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="165.0" y="55.0" class="t c" dominant-baseline="central" style="font-size: 11px;">False</text>
+<rect x="193.0" y="45.0" width="56.0" height="20.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="221.0" y="55.0" class="t c" dominant-baseline="central" style="font-size: 11px;">False</text>
+<rect x="249.0" y="45.0" width="56.0" height="20.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="277.0" y="55.0" class="t c" dominant-baseline="central" style="font-size: 11px;">False</text>
+<rect x="305.0" y="45.0" width="56.0" height="20.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="333.0" y="55.0" class="t c" dominant-baseline="central" style="font-size: 11px;">False</text>
+<rect x="25.0" y="65.0" width="56.0" height="20.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="53.0" y="75.0" class="t c" dominant-baseline="central" style="font-size: 11px;">False</text>
+<rect x="81.0" y="65.0" width="56.0" height="20.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="109.0" y="75.0" class="t c" dominant-baseline="central" style="font-size: 11px;">False</text>
+<rect x="137.0" y="65.0" width="56.0" height="20.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="165.0" y="75.0" class="t c" dominant-baseline="central" style="font-size: 11px;">False</text>
+<rect x="193.0" y="65.0" width="56.0" height="20.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="221.0" y="75.0" class="t c" dominant-baseline="central" style="font-size: 11px;">False</text>
+<rect x="249.0" y="65.0" width="56.0" height="20.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="277.0" y="75.0" class="t c" dominant-baseline="central" style="font-size: 11px;">False</text>
+<rect x="305.0" y="65.0" width="56.0" height="20.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="333.0" y="75.0" class="t c" dominant-baseline="central" style="font-size: 11px;">False</text>
+<rect x="25.0" y="85.0" width="56.0" height="20.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="53.0" y="95.0" class="t c" dominant-baseline="central" style="font-size: 11px;">False</text>
+<rect x="81.0" y="85.0" width="56.0" height="20.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="109.0" y="95.0" class="t c" dominant-baseline="central" style="font-size: 11px;">False</text>
+<rect x="137.0" y="85.0" width="56.0" height="20.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="165.0" y="95.0" class="t c" dominant-baseline="central" style="font-size: 11px;">False</text>
+<rect x="193.0" y="85.0" width="56.0" height="20.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="221.0" y="95.0" class="t c" dominant-baseline="central" style="font-size: 11px;">False</text>
+<rect x="249.0" y="85.0" width="56.0" height="20.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="277.0" y="95.0" class="t c" dominant-baseline="central" style="font-size: 11px;">False</text>
+<rect x="305.0" y="85.0" width="56.0" height="20.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="333.0" y="95.0" class="t c" dominant-baseline="central" style="font-size: 11px;">False</text>
+<rect x="25.0" y="105.0" width="56.0" height="20.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="53.0" y="115.0" class="t c" dominant-baseline="central" style="font-size: 11px;">False</text>
+<rect x="81.0" y="105.0" width="56.0" height="20.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="109.0" y="115.0" class="t c" dominant-baseline="central" style="font-size: 11px;">False</text>
+<rect x="137.0" y="105.0" width="56.0" height="20.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="165.0" y="115.0" class="t c" dominant-baseline="central" style="font-size: 11px;">False</text>
+<rect x="193.0" y="105.0" width="56.0" height="20.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="221.0" y="115.0" class="t c" dominant-baseline="central" style="font-size: 11px;">False</text>
+<rect x="249.0" y="105.0" width="56.0" height="20.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="277.0" y="115.0" class="t c" dominant-baseline="central" style="font-size: 11px;">False</text>
+<rect x="305.0" y="105.0" width="56.0" height="20.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="333.0" y="115.0" class="t c" dominant-baseline="central" style="font-size: 11px;">False</text>
+<rect x="25.0" y="125.0" width="56.0" height="20.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="53.0" y="135.0" class="t c" dominant-baseline="central" style="font-size: 11px;">False</text>
+<rect x="81.0" y="125.0" width="56.0" height="20.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="109.0" y="135.0" class="t c" dominant-baseline="central" style="font-size: 11px;">False</text>
+<rect x="137.0" y="125.0" width="56.0" height="20.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="165.0" y="135.0" class="t c" dominant-baseline="central" style="font-size: 11px;">False</text>
+<rect x="193.0" y="125.0" width="56.0" height="20.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="221.0" y="135.0" class="t c" dominant-baseline="central" style="font-size: 11px;">False</text>
+<rect x="249.0" y="125.0" width="56.0" height="20.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="277.0" y="135.0" class="t c" dominant-baseline="central" style="font-size: 11px;">False</text>
+<rect x="305.0" y="125.0" width="56.0" height="20.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="333.0" y="135.0" class="t c" dominant-baseline="central" style="font-size: 11px;">False</text>
+<line x1="25.0" y1="25.0" x2="361.0" y2="25.0" class="s"/>
+<line x1="25.0" y1="45.0" x2="361.0" y2="45.0" class="s"/>
+<line x1="25.0" y1="65.0" x2="361.0" y2="65.0" class="s"/>
+<line x1="25.0" y1="85.0" x2="361.0" y2="85.0" class="s"/>
+<line x1="25.0" y1="105.0" x2="361.0" y2="105.0" class="s"/>
+<line x1="25.0" y1="125.0" x2="361.0" y2="125.0" class="s"/>
+<line x1="25.0" y1="145.0" x2="361.0" y2="145.0" class="s"/>
+<line x1="25.0" y1="25.0" x2="25.0" y2="145.0" class="s"/>
+<line x1="81.0" y1="25.0" x2="81.0" y2="145.0" class="s"/>
+<line x1="137.0" y1="25.0" x2="137.0" y2="145.0" class="s"/>
+<line x1="193.0" y1="25.0" x2="193.0" y2="145.0" class="s"/>
+<line x1="249.0" y1="25.0" x2="249.0" y2="145.0" class="s"/>
+<line x1="305.0" y1="25.0" x2="305.0" y2="145.0" class="s"/>
+<line x1="361.0" y1="25.0" x2="361.0" y2="145.0" class="s"/>
+<text x="193.0" y="158.0" class="t c" dominant-baseline="central" >Initialisation de la grille de visibilité</text>
+<text x="453.0" y="15.0" class="t c" dominant-baseline="central" >0</text>
+<text x="509.0" y="15.0" class="t c" dominant-baseline="central" >1</text>
+<text x="565.0" y="15.0" class="t c" dominant-baseline="central" >2</text>
+<text x="621.0" y="15.0" class="t c" dominant-baseline="central" >3</text>
+<text x="677.0" y="15.0" class="t c" dominant-baseline="central" >4</text>
+<text x="733.0" y="15.0" class="t c" dominant-baseline="central" >5</text>
+<text x="415.0" y="35.0" class="t c" dominant-baseline="central" >0</text>
+<text x="415.0" y="55.0" class="t c" dominant-baseline="central" >1</text>
+<text x="415.0" y="75.0" class="t c" dominant-baseline="central" >2</text>
+<text x="415.0" y="95.0" class="t c" dominant-baseline="central" >3</text>
+<text x="415.0" y="115.0" class="t c" dominant-baseline="central" >4</text>
+<text x="415.0" y="135.0" class="t c" dominant-baseline="central" >5</text>
+<rect x="425.0" y="25.0" width="56.0" height="20.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="453.0" y="35.0" class="t c" dominant-baseline="central" style="font-size: 11px;">False</text>
+<text x="509.0" y="35.0" class="t c" dominant-baseline="central" style="font-size: 11px;">True</text>
+<text x="565.0" y="35.0" class="t c" dominant-baseline="central" style="font-size: 11px;">True</text>
+<text x="621.0" y="35.0" class="t c" dominant-baseline="central" style="font-size: 11px;">True</text>
+<text x="677.0" y="35.0" class="t c" dominant-baseline="central" style="font-size: 11px;">True</text>
+<text x="733.0" y="35.0" class="t c" dominant-baseline="central" style="font-size: 11px;">True</text>
+<rect x="425.0" y="45.0" width="56.0" height="20.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="453.0" y="55.0" class="t c" dominant-baseline="central" style="font-size: 11px;">False</text>
+<text x="509.0" y="55.0" class="t c" dominant-baseline="central" style="font-size: 11px;">True</text>
+<text x="565.0" y="55.0" class="t c" dominant-baseline="central" style="font-size: 11px;">True</text>
+<text x="621.0" y="55.0" class="t c" dominant-baseline="central" style="font-size: 11px;">True</text>
+<text x="677.0" y="55.0" class="t c" dominant-baseline="central" style="font-size: 11px;">True</text>
+<text x="733.0" y="55.0" class="t c" dominant-baseline="central" style="font-size: 11px;">True</text>
+<rect x="425.0" y="65.0" width="56.0" height="20.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="453.0" y="75.0" class="t c" dominant-baseline="central" style="font-size: 11px;">False</text>
+<rect x="481.0" y="65.0" width="56.0" height="20.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="509.0" y="75.0" class="t c" dominant-baseline="central" style="font-size: 11px;">False</text>
+<text x="565.0" y="75.0" class="t c" dominant-baseline="central" style="font-size: 11px;">True</text>
+<text x="621.0" y="75.0" class="t c" dominant-baseline="central" style="font-size: 11px;">True</text>
+<rect x="649.0" y="65.0" width="56.0" height="20.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="677.0" y="75.0" class="t c" dominant-baseline="central" style="font-size: 11px;">False</text>
+<rect x="705.0" y="65.0" width="56.0" height="20.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="733.0" y="75.0" class="t c" dominant-baseline="central" style="font-size: 11px;">False</text>
+<rect x="425.0" y="85.0" width="56.0" height="20.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="453.0" y="95.0" class="t c" dominant-baseline="central" style="font-size: 11px;">False</text>
+<rect x="481.0" y="85.0" width="56.0" height="20.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="509.0" y="95.0" class="t c" dominant-baseline="central" style="font-size: 11px;">False</text>
+<rect x="537.0" y="85.0" width="56.0" height="20.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="565.0" y="95.0" class="t c" dominant-baseline="central" style="font-size: 11px;">False</text>
+<rect x="593.0" y="85.0" width="56.0" height="20.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="621.0" y="95.0" class="t c" dominant-baseline="central" style="font-size: 11px;">False</text>
+<rect x="649.0" y="85.0" width="56.0" height="20.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="677.0" y="95.0" class="t c" dominant-baseline="central" style="font-size: 11px;">False</text>
+<rect x="705.0" y="85.0" width="56.0" height="20.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="733.0" y="95.0" class="t c" dominant-baseline="central" style="font-size: 11px;">False</text>
+<rect x="425.0" y="105.0" width="56.0" height="20.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="453.0" y="115.0" class="t c" dominant-baseline="central" style="font-size: 11px;">False</text>
+<rect x="481.0" y="105.0" width="56.0" height="20.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="509.0" y="115.0" class="t c" dominant-baseline="central" style="font-size: 11px;">False</text>
+<rect x="537.0" y="105.0" width="56.0" height="20.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="565.0" y="115.0" class="t c" dominant-baseline="central" style="font-size: 11px;">False</text>
+<rect x="593.0" y="105.0" width="56.0" height="20.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="621.0" y="115.0" class="t c" dominant-baseline="central" style="font-size: 11px;">False</text>
+<rect x="649.0" y="105.0" width="56.0" height="20.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="677.0" y="115.0" class="t c" dominant-baseline="central" style="font-size: 11px;">False</text>
+<rect x="705.0" y="105.0" width="56.0" height="20.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="733.0" y="115.0" class="t c" dominant-baseline="central" style="font-size: 11px;">False</text>
+<rect x="425.0" y="125.0" width="56.0" height="20.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="453.0" y="135.0" class="t c" dominant-baseline="central" style="font-size: 11px;">False</text>
+<rect x="481.0" y="125.0" width="56.0" height="20.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="509.0" y="135.0" class="t c" dominant-baseline="central" style="font-size: 11px;">False</text>
+<rect x="537.0" y="125.0" width="56.0" height="20.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="565.0" y="135.0" class="t c" dominant-baseline="central" style="font-size: 11px;">False</text>
+<rect x="593.0" y="125.0" width="56.0" height="20.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="621.0" y="135.0" class="t c" dominant-baseline="central" style="font-size: 11px;">False</text>
+<rect x="649.0" y="125.0" width="56.0" height="20.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="677.0" y="135.0" class="t c" dominant-baseline="central" style="font-size: 11px;">False</text>
+<rect x="705.0" y="125.0" width="56.0" height="20.0" style="fill: light-dark(#d9d9d9, #444444);"/>
+<text x="733.0" y="135.0" class="t c" dominant-baseline="central" style="font-size: 11px;">False</text>
+<line x1="425.0" y1="25.0" x2="761.0" y2="25.0" class="s"/>
+<line x1="425.0" y1="45.0" x2="761.0" y2="45.0" class="s"/>
+<line x1="425.0" y1="65.0" x2="761.0" y2="65.0" class="s"/>
+<line x1="425.0" y1="85.0" x2="761.0" y2="85.0" class="s"/>
+<line x1="425.0" y1="105.0" x2="761.0" y2="105.0" class="s"/>
+<line x1="425.0" y1="125.0" x2="761.0" y2="125.0" class="s"/>
+<line x1="425.0" y1="145.0" x2="761.0" y2="145.0" class="s"/>
+<line x1="425.0" y1="25.0" x2="425.0" y2="145.0" class="s"/>
+<line x1="481.0" y1="25.0" x2="481.0" y2="145.0" class="s"/>
+<line x1="537.0" y1="25.0" x2="537.0" y2="145.0" class="s"/>
+<line x1="593.0" y1="25.0" x2="593.0" y2="145.0" class="s"/>
+<line x1="649.0" y1="25.0" x2="649.0" y2="145.0" class="s"/>
+<line x1="705.0" y1="25.0" x2="705.0" y2="145.0" class="s"/>
+<line x1="761.0" y1="25.0" x2="761.0" y2="145.0" class="s"/>
+<text x="593.0" y="158.0" class="t c" dominant-baseline="central" >Mise à jour de la grille de visibilité</text>
+</svg>

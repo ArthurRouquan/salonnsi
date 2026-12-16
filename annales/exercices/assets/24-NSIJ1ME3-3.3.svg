@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="152" viewBox="0 0 80 152" style="background: transparent; color-scheme: light dark;">
+<style>
+.t { font-family: Inter, Helvetica, Arial, sans-serif; font-size: 13px; fill: light-dark(#000000, #ffffff); }
+.m { font-family: 'Fira Code', Menlo, Consolas, monospace; font-size: 12px; fill: light-dark(#000000, #ffffff); }
+.s { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; }
+.d { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; stroke-dasharray: 4 3; }
+.f { fill: light-dark(#000000, #ffffff); }
+.g { fill: light-dark(#d9d9d9, #444444); }
+.b { font-weight: 700; }
+.i { font-style: italic; }
+.c { text-anchor: middle; }
+.r { text-anchor: end; }
+</style>
+<rect x="2.0" y="2.0" width="76.0" height="148.0" rx="0" class="s"/>
+<rect x="23.0" y="39.0" width="34.0" height="5.0" style="fill: light-dark(#000000, #ffffff);"/>
+<circle cx="31.0" cy="32" r="3.5" class="f"/>
+<circle cx="40.0" cy="32" r="3.5" class="f"/>
+<circle cx="49.0" cy="32" r="3.5" class="f"/>
+<rect x="23.0" y="85.0" width="34.0" height="5.0" style="fill: light-dark(#000000, #ffffff);"/>
+<rect x="23.0" y="77.0" width="34.0" height="5.0" style="fill: light-dark(#000000, #ffffff);"/>
+<circle cx="40.0" cy="70" r="3.5" class="f"/>
+<rect x="23.0" y="131.0" width="34.0" height="5.0" style="fill: light-dark(#000000, #ffffff);"/>
+<rect x="23.0" y="123.0" width="34.0" height="5.0" style="fill: light-dark(#000000, #ffffff);"/>
+<rect x="23.0" y="115.0" width="34.0" height="5.0" style="fill: light-dark(#000000, #ffffff);"/>
+</svg>

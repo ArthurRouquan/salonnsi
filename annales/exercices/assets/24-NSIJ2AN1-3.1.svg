@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="390" viewBox="0 0 600 390" style="background: transparent; color-scheme: light dark;">
+<style>
+.t { font-family: Inter, Helvetica, Arial, sans-serif; font-size: 13px; fill: light-dark(#000000, #ffffff); }
+.m { font-family: 'Fira Code', Menlo, Consolas, monospace; font-size: 12px; fill: light-dark(#000000, #ffffff); }
+.s { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; }
+.d { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; stroke-dasharray: 4 3; }
+.f { fill: light-dark(#000000, #ffffff); }
+.g { fill: light-dark(#d9d9d9, #444444); }
+.b { font-weight: 700; }
+.i { font-style: italic; }
+.c { text-anchor: middle; }
+.r { text-anchor: end; }
+</style>
+<defs><marker id="fl" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="6" refX="0" refY="3.0" orient="auto"><path d="M0,0 L11,3.0 L0,6 Z" style="fill: light-dark(#000000, #ffffff);"/></marker><marker id="flr" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="6" refX="11" refY="3.0" orient="auto"><path d="M11,0 L0,3.0 L11,6 Z" style="fill: light-dark(#000000, #ffffff);"/></marker></defs>
+<rect x="110.0" y="10.0" width="360.0" height="110.0" rx="4" class="s"/>
+<text x="122.0" y="27.0" class="m" dominant-baseline="central" >liste_transactions = [</text>
+<text x="140.0" y="47.0" class="m" dominant-baseline="central" >Transaction(&#x27;Bob&#x27;, &#x27;Charlie&#x27;, 20),</text>
+<text x="140.0" y="67.0" class="m" dominant-baseline="central" >Transaction(&#x27;Bob&#x27;, &#x27;Charlie&#x27;, 20),</text>
+<text x="140.0" y="87.0" class="m" dominant-baseline="central" >Transaction(&#x27;Charlie&#x27;, &#x27;Alice&#x27;, 30)</text>
+<text x="122.0" y="107.0" class="m" dominant-baseline="central" >]</text>
+<text x="510.0" y="65.0" class="t b c" dominant-baseline="central" >bloc2</text>
+<rect x="110.0" y="145.0" width="360.0" height="90.0" rx="4" class="s"/>
+<text x="122.0" y="162.0" class="m" dominant-baseline="central" >liste_transactions = [</text>
+<text x="140.0" y="182.0" class="m" dominant-baseline="central" >Transaction(&#x27;Alice&#x27;, &#x27;Charlie&#x27;, 50),</text>
+<text x="140.0" y="202.0" class="m" dominant-baseline="central" >Transaction(&#x27;Charlie&#x27;, &#x27;Bob&#x27;, 30)</text>
+<text x="122.0" y="222.0" class="m" dominant-baseline="central" >]</text>
+<text x="510.0" y="190.0" class="t b c" dominant-baseline="central" >bloc1</text>
+<line x1="290.0" y1="120.0" x2="290.0" y2="134.0" class="s" marker-end="url(#fl)"/>
+<rect x="110.0" y="260.0" width="360.0" height="110.0" rx="4" class="s"/>
+<text x="122.0" y="277.0" class="m" dominant-baseline="central" >liste_transactions = [</text>
+<text x="140.0" y="297.0" class="m" dominant-baseline="central" >Transaction(&#x27;Genesis&#x27;, &#x27;Alice&#x27;, 100),</text>
+<text x="140.0" y="317.0" class="m" dominant-baseline="central" >Transaction(&#x27;Genesis&#x27;, &#x27;Bob&#x27;, 100),</text>
+<text x="140.0" y="337.0" class="m" dominant-baseline="central" >Transaction(&#x27;Genesis&#x27;, &#x27;Charlie&#x27;, 100)</text>
+<text x="122.0" y="357.0" class="m" dominant-baseline="central" >]</text>
+<text x="510.0" y="315.0" class="t b c" dominant-baseline="central" >bloc0</text>
+<line x1="290.0" y1="235.0" x2="290.0" y2="249.0" class="s" marker-end="url(#fl)"/>
+<text x="40.0" y="30.0" class="t b c" dominant-baseline="central" >tête</text>
+<line x1="60.0" y1="30.0" x2="99.0" y2="30.0" class="s" marker-end="url(#fl)"/>
+</svg>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="330" viewBox="0 0 360 330" style="background: transparent; color-scheme: light dark;">
+<style>
+.t { font-family: Inter, Helvetica, Arial, sans-serif; font-size: 13px; fill: light-dark(#000000, #ffffff); }
+.m { font-family: 'Fira Code', Menlo, Consolas, monospace; font-size: 12px; fill: light-dark(#000000, #ffffff); }
+.s { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; }
+.d { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; stroke-dasharray: 4 3; }
+.f { fill: light-dark(#000000, #ffffff); }
+.g { fill: light-dark(#d9d9d9, #444444); }
+.b { font-weight: 700; }
+.i { font-style: italic; }
+.c { text-anchor: middle; }
+.r { text-anchor: end; }
+</style>
+<defs><marker id="fl" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="6" refX="0" refY="3.0" orient="auto"><path d="M0,0 L11,3.0 L0,6 Z" style="fill: light-dark(#000000, #ffffff);"/></marker><marker id="flr" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="6" refX="11" refY="3.0" orient="auto"><path d="M11,0 L0,3.0 L11,6 Z" style="fill: light-dark(#000000, #ffffff);"/></marker></defs>
+<path d="M270.0,45.0 Q175.0,45.0 91.0,45.0" class="s" marker-end="url(#fl)"/>
+<rect x="167.5" y="36.0" width="15.0" height="18.0" style="fill: light-dark(#ffffff, #000000);"/>
+<text x="175.0" y="45.0" class="t c" dominant-baseline="central" >2</text>
+<path d="M277.9,65.3 Q237.5,102.5 205.2,132.2" class="s" marker-end="url(#fl)"/>
+<rect x="230.0" y="93.5" width="15.0" height="18.0" style="fill: light-dark(#ffffff, #000000);"/>
+<text x="237.5" y="102.5" class="t c" dominant-baseline="central" >4</text>
+<path d="M300.0,75.0 Q300.0,165.0 300.0,244.0" class="s" marker-end="url(#fl)"/>
+<rect x="292.5" y="156.0" width="15.0" height="18.0" style="fill: light-dark(#ffffff, #000000);"/>
+<text x="300.0" y="165.0" class="t c" dominant-baseline="central" >5</text>
+<path d="M50.0,75.0 Q50.0,165.0 50.0,244.0" class="s" marker-end="url(#fl)"/>
+<rect x="42.5" y="156.0" width="15.0" height="18.0" style="fill: light-dark(#ffffff, #000000);"/>
+<text x="50.0" y="165.0" class="t c" dominant-baseline="central" >6</text>
+<path d="M153.8,181.2 Q112.5,222.5 79.0,256.0" class="s" marker-end="url(#fl)"/>
+<rect x="105.0" y="213.5" width="15.0" height="18.0" style="fill: light-dark(#ffffff, #000000);"/>
+<text x="112.5" y="222.5" class="t c" dominant-baseline="central" >2</text>
+<path d="M196.2,181.2 Q237.5,222.5 271.0,256.0" class="s" marker-end="url(#fl)"/>
+<rect x="230.0" y="213.5" width="15.0" height="18.0" style="fill: light-dark(#ffffff, #000000);"/>
+<text x="237.5" y="222.5" class="t c" dominant-baseline="central" >3</text>
+<path d="M66.3,70.2 Q97.6,118.7 138.8,140.7" class="s" marker-end="url(#fl)"/>
+<rect x="95.0" y="104.4" width="15.0" height="18.0" style="fill: light-dark(#ffffff, #000000);"/>
+<text x="102.5" y="113.4" class="t c" dominant-baseline="central" >2</text>
+<path d="M158.7,134.8 Q127.4,86.3 86.2,64.3" class="s" marker-end="url(#fl)"/>
+<rect x="115.0" y="82.6" width="15.0" height="18.0" style="fill: light-dark(#ffffff, #000000);"/>
+<text x="122.5" y="91.6" class="t c" dominant-baseline="central" >1</text>
+<path d="M270.5,279.8 Q175.0,263.0 90.4,277.9" class="s" marker-end="url(#fl)"/>
+<rect x="167.5" y="262.4" width="15.0" height="18.0" style="fill: light-dark(#ffffff, #000000);"/>
+<text x="175.0" y="271.4" class="t c" dominant-baseline="central" >3</text>
+<path d="M79.5,290.2 Q175.0,307.0 259.6,292.1" class="s" marker-end="url(#fl)"/>
+<rect x="167.5" y="289.6" width="15.0" height="18.0" style="fill: light-dark(#ffffff, #000000);"/>
+<text x="175.0" y="298.6" class="t c" dominant-baseline="central" >4</text>
+<circle cx="50.0" cy="45.0" r="30" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="50.0" y="45.0" class="t c" dominant-baseline="central" >site4</text>
+<circle cx="300.0" cy="45.0" r="30" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="300.0" y="45.0" class="t c" dominant-baseline="central" >site2</text>
+<circle cx="175.0" cy="160.0" r="30" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="175.0" y="160.0" class="t c" dominant-baseline="central" >site1</text>
+<circle cx="50.0" cy="285.0" r="30" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="50.0" y="285.0" class="t c" dominant-baseline="central" >site5</text>
+<circle cx="300.0" cy="285.0" r="30" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="300.0" y="285.0" class="t c" dominant-baseline="central" >site3</text>
+</svg>

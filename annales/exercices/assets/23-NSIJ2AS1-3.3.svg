@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="150" viewBox="0 0 780 150" style="background: transparent; color-scheme: light dark;">
+<style>
+.t { font-family: Inter, Helvetica, Arial, sans-serif; font-size: 13px; fill: light-dark(#000000, #ffffff); }
+.m { font-family: 'Fira Code', Menlo, Consolas, monospace; font-size: 12px; fill: light-dark(#000000, #ffffff); }
+.s { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; }
+.d { stroke: light-dark(#000000, #ffffff); stroke-width: 1; fill: none; stroke-dasharray: 4 3; }
+.f { fill: light-dark(#000000, #ffffff); }
+.g { fill: light-dark(#d9d9d9, #444444); }
+.b { font-weight: 700; }
+.i { font-style: italic; }
+.c { text-anchor: middle; }
+.r { text-anchor: end; }
+</style>
+<line x1="85.0" y1="8.0" x2="175.0" y2="8.0" class="s"/>
+<line x1="85.0" y1="26.0" x2="175.0" y2="26.0" class="s"/>
+<line x1="85.0" y1="44.0" x2="175.0" y2="44.0" class="s"/>
+<line x1="85.0" y1="62.0" x2="175.0" y2="62.0" class="s"/>
+<line x1="85.0" y1="80.0" x2="175.0" y2="80.0" class="s"/>
+<line x1="85.0" y1="98.0" x2="175.0" y2="98.0" class="s"/>
+<line x1="85.0" y1="8.0" x2="85.0" y2="98.0" class="s"/>
+<line x1="103.0" y1="8.0" x2="103.0" y2="98.0" class="s"/>
+<line x1="121.0" y1="8.0" x2="121.0" y2="98.0" class="s"/>
+<line x1="139.0" y1="8.0" x2="139.0" y2="98.0" class="s"/>
+<line x1="157.0" y1="8.0" x2="157.0" y2="98.0" class="s"/>
+<line x1="175.0" y1="8.0" x2="175.0" y2="98.0" class="s"/>
+<circle cx="121.0" cy="44.0" r="7.5" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="121.0" y="44.0" class="t c" dominant-baseline="central" ></text>
+<circle cx="121.0" cy="62.0" r="7.5" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="121.0" y="62.0" class="t c" dominant-baseline="central" ></text>
+<circle cx="121.0" cy="80.0" r="7.5" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="121.0" y="80.0" class="t c" dominant-baseline="central" ></text>
+<circle cx="139.0" cy="44.0" r="7.5" style="fill: light-dark(#000000, #ffffff); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="139.0" y="44.0" class="t c" dominant-baseline="central" ></text>
+<circle cx="139.0" cy="62.0" r="7.5" style="fill: light-dark(#000000, #ffffff); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="139.0" y="62.0" class="t c" dominant-baseline="central" ></text>
+<text x="130.0" y="122.0" class="t c" dominant-baseline="central" >La chaîne de pierres noires</text>
+<text x="130.0" y="139.0" class="t c" dominant-baseline="central" >a 4 libertés.</text>
+<line x1="345.0" y1="8.0" x2="435.0" y2="8.0" class="s"/>
+<line x1="345.0" y1="26.0" x2="435.0" y2="26.0" class="s"/>
+<line x1="345.0" y1="44.0" x2="435.0" y2="44.0" class="s"/>
+<line x1="345.0" y1="62.0" x2="435.0" y2="62.0" class="s"/>
+<line x1="345.0" y1="80.0" x2="435.0" y2="80.0" class="s"/>
+<line x1="345.0" y1="98.0" x2="435.0" y2="98.0" class="s"/>
+<line x1="345.0" y1="8.0" x2="345.0" y2="98.0" class="s"/>
+<line x1="363.0" y1="8.0" x2="363.0" y2="98.0" class="s"/>
+<line x1="381.0" y1="8.0" x2="381.0" y2="98.0" class="s"/>
+<line x1="399.0" y1="8.0" x2="399.0" y2="98.0" class="s"/>
+<line x1="417.0" y1="8.0" x2="417.0" y2="98.0" class="s"/>
+<line x1="435.0" y1="8.0" x2="435.0" y2="98.0" class="s"/>
+<circle cx="381.0" cy="26.0" r="7.5" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="381.0" y="26.0" class="t c" dominant-baseline="central" ></text>
+<circle cx="363.0" cy="44.0" r="7.5" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="363.0" y="44.0" class="t c" dominant-baseline="central" ></text>
+<circle cx="363.0" cy="62.0" r="7.5" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="363.0" y="62.0" class="t c" dominant-baseline="central" ></text>
+<circle cx="381.0" cy="80.0" r="7.5" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="381.0" y="80.0" class="t c" dominant-baseline="central" ></text>
+<circle cx="381.0" cy="44.0" r="7.5" style="fill: light-dark(#000000, #ffffff); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="381.0" y="44.0" class="t c" dominant-baseline="central" ></text>
+<circle cx="381.0" cy="62.0" r="7.5" style="fill: light-dark(#000000, #ffffff); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="381.0" y="62.0" class="t c" dominant-baseline="central" ></text>
+<circle cx="399.0" cy="62.0" r="7.5" style="fill: light-dark(#000000, #ffffff); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="399.0" y="62.0" class="t c" dominant-baseline="central" ></text>
+<text x="390.0" y="122.0" class="t c" dominant-baseline="central" >La chaîne de pierres noires</text>
+<text x="390.0" y="139.0" class="t c" dominant-baseline="central" >a 3 libertés.</text>
+<line x1="605.0" y1="8.0" x2="695.0" y2="8.0" class="s"/>
+<line x1="605.0" y1="26.0" x2="695.0" y2="26.0" class="s"/>
+<line x1="605.0" y1="44.0" x2="695.0" y2="44.0" class="s"/>
+<line x1="605.0" y1="62.0" x2="695.0" y2="62.0" class="s"/>
+<line x1="605.0" y1="80.0" x2="695.0" y2="80.0" class="s"/>
+<line x1="605.0" y1="98.0" x2="695.0" y2="98.0" class="s"/>
+<line x1="605.0" y1="8.0" x2="605.0" y2="98.0" class="s"/>
+<line x1="623.0" y1="8.0" x2="623.0" y2="98.0" class="s"/>
+<line x1="641.0" y1="8.0" x2="641.0" y2="98.0" class="s"/>
+<line x1="659.0" y1="8.0" x2="659.0" y2="98.0" class="s"/>
+<line x1="677.0" y1="8.0" x2="677.0" y2="98.0" class="s"/>
+<line x1="695.0" y1="8.0" x2="695.0" y2="98.0" class="s"/>
+<circle cx="623.0" cy="8.0" r="7.5" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="623.0" y="8.0" class="t c" dominant-baseline="central" ></text>
+<circle cx="641.0" cy="8.0" r="7.5" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="641.0" y="8.0" class="t c" dominant-baseline="central" ></text>
+<circle cx="605.0" cy="26.0" r="7.5" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="605.0" y="26.0" class="t c" dominant-baseline="central" ></text>
+<circle cx="659.0" cy="26.0" r="7.5" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="659.0" y="26.0" class="t c" dominant-baseline="central" ></text>
+<circle cx="623.0" cy="44.0" r="7.5" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="623.0" y="44.0" class="t c" dominant-baseline="central" ></text>
+<circle cx="659.0" cy="44.0" r="7.5" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="659.0" y="44.0" class="t c" dominant-baseline="central" ></text>
+<circle cx="623.0" cy="62.0" r="7.5" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="623.0" y="62.0" class="t c" dominant-baseline="central" ></text>
+<circle cx="641.0" cy="80.0" r="7.5" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="641.0" y="80.0" class="t c" dominant-baseline="central" ></text>
+<circle cx="659.0" cy="80.0" r="7.5" style="fill: light-dark(#ffffff, #000000); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="659.0" y="80.0" class="t c" dominant-baseline="central" ></text>
+<circle cx="623.0" cy="26.0" r="7.5" style="fill: light-dark(#000000, #ffffff); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="623.0" y="26.0" class="t c" dominant-baseline="central" ></text>
+<circle cx="641.0" cy="26.0" r="7.5" style="fill: light-dark(#000000, #ffffff); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="641.0" y="26.0" class="t c" dominant-baseline="central" ></text>
+<circle cx="641.0" cy="44.0" r="7.5" style="fill: light-dark(#000000, #ffffff); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="641.0" y="44.0" class="t c" dominant-baseline="central" ></text>
+<circle cx="641.0" cy="62.0" r="7.5" style="fill: light-dark(#000000, #ffffff); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="641.0" y="62.0" class="t c" dominant-baseline="central" ></text>
+<circle cx="659.0" cy="62.0" r="7.5" style="fill: light-dark(#000000, #ffffff); stroke: light-dark(#000000, #ffffff); stroke-width: 1;"/>
+<text x="659.0" y="62.0" class="t c" dominant-baseline="central" ></text>
+<text x="650.0" y="122.0" class="t c" dominant-baseline="central" >La chaîne de pierres noires</text>
+<text x="650.0" y="139.0" class="t c" dominant-baseline="central" >a une seule liberté.</text>
+</svg>
